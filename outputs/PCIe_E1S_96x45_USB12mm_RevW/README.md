@@ -1,10 +1,16 @@
+# E1.S RevW
+
+从 CPU/switch 面看，供电 USB-C 与雷电 USB-C 的中心分别距左板边 12 mm 和 24 mm，均在板高中线 Y = 22.5 mm 上。STEP 和预览已按此位置重新导出。当前 97 个网络仍未连通。见 [USB 坐标验证](USB_POSITION_VERIFICATION.json)、[连通检查](Reports/CURRENT_STATUS.json) 和 [STEP 验证](Reports/STEP_VALIDATION.json)。
+
+## 2026-10-18 至 19 日历史复核
+
 当前重新审查已到第三组：复位区域重布局及上游连通、R725偏置争用修正已合入，最新源与限制见[审查入口](rebuild_review_2026-10-18/README.md)。旧STEP/截图尚未重导。
 
-# 当前重审状态
+### 2026-10-18 重审状态
 
 [最新重审记录](rebuild_review_2026-10-18/README.md)：从保留的第一轮源重新构建；现有107个非NC断网，尚不可生产或上电。后续历史本地成果未发布且快照已丢失，不在本次源中。以下为保留的第一轮设计背景与限制。
 
-# Rev W：按 CPU / switch 面调整 USB-C
+### Rev W 的 USB-C 调整记录
 
 > 2026-10-18 电气复核已更新源文件；下述旧检查数字为历史记录。请先看 [本轮电气复核](ELECTRICAL_REVIEW_2026-10-18.md) 和 `review_2026-10-18/final_native/` 的最新原生报告，旧报告不能证明当前整板通过。STEP/图片未按本轮局部电路 ECO 重导，只能作历史机械参考。
 

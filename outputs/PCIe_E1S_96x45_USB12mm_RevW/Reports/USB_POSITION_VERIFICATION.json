@@ -1,0 +1,28 @@
+{
+  "view": "CPU/switch B face",
+  "board_mm": [
+    96,
+    45
+  ],
+  "native_positions_mm": {
+    "J401": [
+      84,
+      22.5
+    ],
+    "J402": [
+      72,
+      22.5
+    ]
+  },
+  "from_left_edge_mm": {
+    "power_J401": 12,
+    "thunderbolt_J402": 24
+  },
+  "from_top_mm": 22.5,
+  "center_pitch_mm": 12,
+  "orientation_deg": 90,
+  "pcb_sha256": "8051a883d5b1ee1790ca5fadd87a06388b6b02a261b280224de45dc3c4ced58e",
+  "other_footprints_and_copper_restored": true,
+  "all_pad_disconnected_nets": 97,
+  "previous_wrong_placement_reverted": true
+}

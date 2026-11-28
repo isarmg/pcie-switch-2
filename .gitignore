@@ -18,22 +18,9 @@ _autosave-*
 *.kicad_sch-bak
 
 # Release archives can be regenerated; retain CAD sources and accepted STEP files
-/outputs/*.zip
-/outputs/PCIe_3board_RevI/*.zip
-/outputs/PCIe_3board_RevJ/*.zip
 Thumbs.db
 Desktop.ini
 .DS_Store
-/outputs/PCIe_3board_RevK/*.zip
-/outputs/PCIe_Main_RevM/*.zip
-/outputs/PCIe_AllM2_RevN/*.zip
-/outputs/PCIe_AllM2_RevP/*.zip
-/outputs/PCIe_E1S_82x45_TB3Host_RevT/*.zip
-/outputs/PCIe_E1S_96x45_12slot_RevU/*.zip
-/outputs/PCIe_E1S_96x45_12VPower_RevV/*.zip
-/outputs/PCIe_E1S_96x45_USB12mm_RevW/*.zip
-/work/revW/
-/tmp/route_deps/
 # Public source publication: downloaded inputs and local CAD imports stay local
 **/references/
 *.zip
@@ -46,3 +33,15 @@ Desktop.ini
 *.key
 *.SLDASM
 *.sldasm
+
+# Current native export temporary workspace (auto-cleaned)
+/build/
+/tmp/
+
+# Local release copies and working reports
+/CLEANUP_REPORT.json
+/outputs/E1S_USB_12_24mm_center_20261022/
+/outputs/*/Reports/EXPORT.json
+/outputs/PCIe_E1S_96x45_USB12mm_RevW/usb_center_12_24_review_2026-10-22/
+/outputs/PCIe_E1S_96x45_USB12mm_RevW/USB_MATCH_M2_ECO.json
+/outputs/PCIe_E1S_96x45_USB12mm_RevW/usb_match_m2_review_2026-10-22/

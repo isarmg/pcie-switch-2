@@ -1,0 +1,92 @@
+{
+  "kicad_version": "10.0.6",
+  "board_sha256": "63f96e5672b22c72ac05c3503155206c7a11ba218e2cc231bb76d9337942048c",
+  "dimensions_mm": [
+    120.0,
+    45.0
+  ],
+  "copper_layers": 32,
+  "footprints": 647,
+  "dnp_footprints": 11,
+  "assigned_models": 650,
+  "missing_model_files": [],
+  "external_model_files": [],
+  "footprints_without_assigned_models": [
+    {
+      "ref": "J12",
+      "value": "12V 25A FEED / DESIGN TARGET, COPPER AND CABLE TBD",
+      "dnp": false
+    },
+    {
+      "ref": "J11",
+      "value": "12V 25A FEED / DESIGN TARGET, COPPER AND CABLE TBD",
+      "dnp": false
+    },
+    {
+      "ref": "TP705",
+      "value": "PROBE /CPU_SYS_PWROK_1V8",
+      "dnp": false
+    },
+    {
+      "ref": "TP710",
+      "value": "PROBE /CPU_SLP_S3_1V8_N",
+      "dnp": false
+    },
+    {
+      "ref": "TP702",
+      "value": "PROBE /CPU_SVID_DATA_1V25",
+      "dnp": false
+    },
+    {
+      "ref": "TP709",
+      "value": "PROBE /CPU_VCCST_EN_1V8",
+      "dnp": false
+    },
+    {
+      "ref": "TP711",
+      "value": "PROBE /CPU_SLP_S4_1V8_N",
+      "dnp": false
+    },
+    {
+      "ref": "TP703",
+      "value": "PROBE /CPU_SVID_ALERT_1V25_N",
+      "dnp": false
+    },
+    {
+      "ref": "TP707",
+      "value": "PROBE /CPU_SYS_RESET_1V8_N",
+      "dnp": false
+    },
+    {
+      "ref": "Y702",
+      "value": "32.768kHz crystal / load and ESR selection pending",
+      "dnp": false
+    },
+    {
+      "ref": "TP706",
+      "value": "PROBE /CPU_RSMRST_N",
+      "dnp": false
+    },
+    {
+      "ref": "TP712",
+      "value": "PROBE /CPU_SLP_S5_1V8_N",
+      "dnp": false
+    },
+    {
+      "ref": "TP704",
+      "value": "PROBE /CPU_PLT_PWROK",
+      "dnp": false
+    },
+    {
+      "ref": "TP701",
+      "value": "PROBE /CPU_SVID_CLK_1V25",
+      "dnp": false
+    },
+    {
+      "ref": "TP708",
+      "value": "PROBE /CPU_PWRBTN_1V8_N",
+      "dnp": false
+    }
+  ],
+  "geometry_only_not_mechanical_qualification": true
+}
