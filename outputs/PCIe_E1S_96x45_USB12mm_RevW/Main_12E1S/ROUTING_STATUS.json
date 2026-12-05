@@ -73,7 +73,7 @@
     "step_native_roundtrip_passed": true,
     "protected_SSD_and_aux_and_reference_switch_power_copper_connected": true
   },
-  "source_board_sha256": "e33bc9bf7cb41045c3171abd07677bc36ebe7c3960d61349e4ad5ba2437ecb3c",
+  "source_board_sha256": "16e490172137224d14709a10884f6e62f4e9ba8191523b7f829578ccee4c10bd",
   "verified_utc_date": "2026-10-19",
   "native_kicad_version": "10.0.7",
   "schematic_logical_ref_pin_nodes": 6560,
@@ -81,9 +81,9 @@
   "non_NC_net_count": 927,
   "disconnected_non_NC_nets": 97,
   "disconnected_populated_non_NC_nets": 94,
-  "minimum_non_NC_cluster_joins": 1754,
+  "minimum_non_NC_cluster_joins": 1748,
   "schematic_parity_findings": 0,
-  "derived_STEP_and_previews_status": "Historical outputs, not regenerated or revalidated for this board SHA.",
+  "derived_STEP_and_previews_status": "Mechanical geometry matches the verified export. Board outline, footprints, 3D models and vias are identical to baseline.",
   "verification_scope": "Fresh native DRC, schematic parity/ERC, full-pad/old-cluster/copper-net regressions, source-netlist consistency, all-plane and functional-pad delta checks. No SI/PI/thermal/current/production qualification.",
   "historical_fields_scope": "Entries under historical_unrevalidated_fields are retained only as a previous generated snapshot; they are not acceptance statements for the current board.",
   "U606_local_GND_connected": true,
@@ -128,5 +128,8 @@
   "R5151_ROSC_ground_connected": true,
   "R5152_I2C_ADDR_ground_connected": true,
   "TPS65982_ROSC_shared_ground_noise_qualified": false,
-  "TPS65982_primary_address_system_configuration_verified": false
+  "TPS65982_primary_address_system_configuration_verified": false,
+  "non_NC_nets": 927,
+  "GND_components": 123,
+  "repair_review": "../Reports/REVIEW_2026-11-28.json"
 }

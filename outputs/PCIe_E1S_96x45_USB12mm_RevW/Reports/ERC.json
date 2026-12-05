@@ -1,6 +1,6 @@
 {
   "coordinate_units": "mm",
-  "date": "2026-10-22T16:44:05",
+  "date": "2026-11-28T18:55:04",
   "ignored_checks": [
     {
       "description": "Global label only appears once in the schematic",
@@ -3460,21 +3460,6 @@
           "description": "Input Power pin not driven by any Output Power pins",
           "items": [
             {
-              "description": "Symbol U502 引脚 A4 [VSS, Power input, Line]",
-              "pos": {
-                "x": 2.032,
-                "y": 1.651
-              },
-              "uuid": "571dd997-bb36-4939-950e-dce96c9801ca"
-            }
-          ],
-          "severity": "error",
-          "type": "power_pin_not_driven"
-        },
-        {
-          "description": "Input Power pin not driven by any Output Power pins",
-          "items": [
-            {
               "description": "Symbol U502 引脚 A34 [VCCGT, Power input, Line]",
               "pos": {
                 "x": 2.032,
@@ -4094,44 +4079,12 @@
     {
       "path": "/Connectivity 53/",
       "uuid_path": "/c33a6c5d-1a9e-4453-a37d-d3058a6ae0e3/f99d0751-d0da-49c1-874f-c2eb8166ff19",
-      "violations": [
-        {
-          "description": "Input Power pin not driven by any Output Power pins",
-          "items": [
-            {
-              "description": "Symbol U510 引脚 6 [6, Power input, Line]",
-              "pos": {
-                "x": 3.7592,
-                "y": 3.3274
-              },
-              "uuid": "60439eb2-df40-4aef-a251-1fe1a7b3c5a0"
-            }
-          ],
-          "severity": "error",
-          "type": "power_pin_not_driven"
-        }
-      ]
+      "violations": []
     },
     {
       "path": "/Connectivity 54/",
       "uuid_path": "/c33a6c5d-1a9e-4453-a37d-d3058a6ae0e3/4713fd16-f2bf-49a2-84a4-e44d648d003c",
-      "violations": [
-        {
-          "description": "Input Power pin not driven by any Output Power pins",
-          "items": [
-            {
-              "description": "Symbol U901 引脚 21 [PVIN, Power input, Line]",
-              "pos": {
-                "x": 3.4544,
-                "y": 3.556
-              },
-              "uuid": "e6aee96c-5a7a-4e3f-aea6-f66257737461"
-            }
-          ],
-          "severity": "error",
-          "type": "power_pin_not_driven"
-        }
-      ]
+      "violations": []
     },
     {
       "path": "/Connectivity 55/",

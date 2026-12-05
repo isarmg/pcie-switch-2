@@ -1,6 +1,6 @@
 {
   "kicad_version": "10.0.6",
-  "board_sha256": "8051a883d5b1ee1790ca5fadd87a06388b6b02a261b280224de45dc3c4ced58e",
+  "board_sha256": "16e490172137224d14709a10884f6e62f4e9ba8191523b7f829578ccee4c10bd",
   "method": "All numbered native pad shapes, KiCad 10 GetConnectedItems physical clusters; saved zone fills",
   "all_numbered_pad_shapes": 6626,
   "all_unique_ref_pin_count": 6560,
@@ -15007,7 +15007,7 @@
     },
     {
       "net": "{slash}GND",
-      "connected_components": 129,
+      "connected_components": 123,
       "unique_ref_pin_count": 2019,
       "physical_pad_shapes": 2025,
       "groups": [
@@ -15416,6 +15416,12 @@
             "R302.2",
             "R304.2",
             "R305.2",
+            "R5104.2",
+            "R5105.2",
+            "R5111.2",
+            "R5112.2",
+            "R5113.2",
+            "R5114.2",
             "R5151.2",
             "R5152.2",
             "R708.2",
@@ -16905,7 +16911,7 @@
             "Y501.2",
             "Y501.4"
           ],
-          "physical_pad_shapes": 1897,
+          "physical_pad_shapes": 1903,
           "dnp_ref_pin": [
             "U607.25",
             "U607.9"
@@ -17036,13 +17042,6 @@
         },
         {
           "unique_ref_pin": [
-            "R5114.2"
-          ],
-          "physical_pad_shapes": 1,
-          "dnp_ref_pin": []
-        },
-        {
-          "unique_ref_pin": [
             "C5138.2"
           ],
           "physical_pad_shapes": 1,
@@ -17143,13 +17142,6 @@
         },
         {
           "unique_ref_pin": [
-            "R5112.2"
-          ],
-          "physical_pad_shapes": 1,
-          "dnp_ref_pin": []
-        },
-        {
-          "unique_ref_pin": [
             "C928.2"
           ],
           "physical_pad_shapes": 1,
@@ -17172,13 +17164,6 @@
         {
           "unique_ref_pin": [
             "C907.2"
-          ],
-          "physical_pad_shapes": 1,
-          "dnp_ref_pin": []
-        },
-        {
-          "unique_ref_pin": [
-            "R5104.2"
           ],
           "physical_pad_shapes": 1,
           "dnp_ref_pin": []
@@ -17469,13 +17454,6 @@
         },
         {
           "unique_ref_pin": [
-            "R5111.2"
-          ],
-          "physical_pad_shapes": 1,
-          "dnp_ref_pin": []
-        },
-        {
-          "unique_ref_pin": [
             "R5167.2"
           ],
           "physical_pad_shapes": 1,
@@ -17533,13 +17511,6 @@
         {
           "unique_ref_pin": [
             "R745.2"
-          ],
-          "physical_pad_shapes": 1,
-          "dnp_ref_pin": []
-        },
-        {
-          "unique_ref_pin": [
-            "R5113.2"
           ],
           "physical_pad_shapes": 1,
           "dnp_ref_pin": []
@@ -17777,13 +17748,6 @@
         {
           "unique_ref_pin": [
             "C958.2"
-          ],
-          "physical_pad_shapes": 1,
-          "dnp_ref_pin": []
-        },
-        {
-          "unique_ref_pin": [
-            "R5105.2"
           ],
           "physical_pad_shapes": 1,
           "dnp_ref_pin": []
@@ -31280,12 +31244,5 @@
         }
       ]
     }
-  ],
-  "artifact_adapter_note": "Repository all-pad method unchanged; only board/input metadata paths adapted. Historical pair metrics are not SI qualification.",
-  "audit_source_sha256": "bb3d513ee3311073219204b984c2d0609462403fc02494db97a1541ae3c9d703",
-  "historical_metadata_sources": {
-    "POWER_CONNECTIVITY.json": "eca6db95dccd6023ad7dbf0f96b814962665e47445354adb88b59ef2a0104ee9",
-    "SIGNAL_ROUTES.json": "56fdebb8194d34979b580a13fd323c55c84dfa5e52891cb90d7b601105ce9bd1",
-    "SIGNAL_ROUTE_LENGTHS.json": "5727a44521eccb13f1f82b5346d269c256eaa2dbf26d0b8d01c569b0befe38cb"
-  }
+  ]
 }

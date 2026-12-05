@@ -1,0 +1,294 @@
+{
+  "baseline_pcb_sha256": "8051a883d5b1ee1790ca5fadd87a06388b6b02a261b280224de45dc3c4ced58e",
+  "pcb_sha256": "16e490172137224d14709a10884f6e62f4e9ba8191523b7f829578ccee4c10bd",
+  "project_sha256": "bd5dab92de088a0b8d4bf2dfdb94b865daee60748dcdc64222d6188499e31011",
+  "before": {
+    "non_NC_nets": 927,
+    "disconnected_non_NC_nets": 97,
+    "disconnected_populated_non_NC_nets": 94,
+    "minimum_non_NC_cluster_joins": 1754,
+    "GND_components": 129
+  },
+  "after": {
+    "non_NC_nets": 927,
+    "disconnected_non_NC_nets": 97,
+    "disconnected_populated_non_NC_nets": 94,
+    "minimum_non_NC_cluster_joins": 1748,
+    "GND_components": 123
+  },
+  "existing_board_objects_preserved_except_changed_tracks": true,
+  "unchanged_numbered_pad_shapes": 6626,
+  "all_old_pad_connections_preserved": true,
+  "slot11_power_pad_group_preserved": true,
+  "reset_connected_pad_group": [
+    "R9040.1",
+    "U501.L4",
+    "U511.4",
+    "U605.3"
+  ],
+  "reset_route": {
+    "net": "/TBT_PCIE_PERST_3V3_N",
+    "layer": "In23.Cu",
+    "old_turn_mm": [
+      76.1,
+      29.85
+    ],
+    "new_turn_mm": [
+      76.406944,
+      27.25
+    ],
+    "start_mm": [
+      77.8,
+      15.45
+    ],
+    "end_mm": [
+      75.8375,
+      28.15
+    ],
+    "width_mm": 0.08,
+    "changed_uuids": [
+      "8318f57f-4ee7-4ed8-ada7-6058d06180be",
+      "5718a9f3-a0af-4119-9371-beb28779f51e"
+    ],
+    "old_length_mm": 16.22014715940236,
+    "new_length_mm": 12.946963965451713
+  },
+  "new_ground_tracks": 8,
+  "ground_routes": [
+    {
+      "net": "/GND",
+      "source": "R5104.2",
+      "target": "U501.A22",
+      "width_mm": 0.15,
+      "length_mm": 1.5415900881881668,
+      "points_mm": [
+        [
+          70.57,
+          5.3
+        ],
+        [
+          70.5,
+          6.84
+        ]
+      ],
+      "segments": [
+        "83881417-ce07-54c1-8604-9c713551fb29"
+      ]
+    },
+    {
+      "net": "/GND",
+      "source": "R5105.2",
+      "target": "U501.A22",
+      "width_mm": 0.15,
+      "length_mm": 0.8927485648266258,
+      "points_mm": [
+        [
+          70.57,
+          5.95
+        ],
+        [
+          70.5,
+          6.84
+        ]
+      ],
+      "segments": [
+        "e0311e9c-7a87-5ac0-9c14-afe11a699a7e"
+      ]
+    },
+    {
+      "net": "/GND",
+      "source": "R5111.2",
+      "target": "U501.A8",
+      "width_mm": 0.15,
+      "length_mm": 1.0435516278555652,
+      "points_mm": [
+        [
+          77.27,
+          5.85
+        ],
+        [
+          76.94,
+          6.84
+        ]
+      ],
+      "segments": [
+        "533a5dce-5729-54e3-ac74-229baca5a7c1"
+      ]
+    },
+    {
+      "net": "/GND",
+      "source": "R5112.2",
+      "target": "U501.A6",
+      "width_mm": 0.15,
+      "length_mm": 1.162841347734075,
+      "points_mm": [
+        [
+          78.47,
+          5.85
+        ],
+        [
+          77.86,
+          6.84
+        ]
+      ],
+      "segments": [
+        "40593443-591d-50be-8b03-ae9ddac8e245"
+      ]
+    },
+    {
+      "net": "/GND",
+      "source": "R5113.2",
+      "target": "U501.A1",
+      "width_mm": 0.15,
+      "length_mm": 1.1046266337545911,
+      "points_mm": [
+        [
+          79.67,
+          5.85
+        ],
+        [
+          80.16,
+          6.84
+        ]
+      ],
+      "segments": [
+        "ee2e6827-d18d-5488-92c6-8c14475ebbd6"
+      ]
+    },
+    {
+      "net": "/GND",
+      "source": "R5114.2",
+      "target": "U501.A1",
+      "width_mm": 0.15,
+      "length_mm": 1.68849836811756,
+      "points_mm": [
+        [
+          80.3,
+          5.38
+        ],
+        [
+          79.88,
+          5.8
+        ],
+        [
+          79.95,
+          6.43
+        ],
+        [
+          80.16,
+          6.84
+        ]
+      ],
+      "segments": [
+        "c90ca7e8-a45a-5cdd-8222-790ad3d5a507",
+        "f396d2ea-bb24-52fc-8c2c-77da02d1e779",
+        "45dcb368-972d-5e7b-b068-f95ba10aa2cb"
+      ]
+    }
+  ],
+  "unresolved_bias_returns": [
+    {
+      "source": "R5102.2",
+      "reason": "no tested safe path within the local window"
+    },
+    {
+      "source": "R5103.2",
+      "reason": "no tested safe path within the local window"
+    },
+    {
+      "source": "R5106.2",
+      "reason": "no tested safe path within the local window"
+    },
+    {
+      "source": "R5107.2",
+      "reason": "no tested safe path within the local window"
+    },
+    {
+      "source": "R5108.2",
+      "reason": "no tested safe path within the local window"
+    }
+  ],
+  "verified_source_markers": [
+    "/VBANK_B",
+    "/GND",
+    "/P3V3_AUX"
+  ],
+  "production_ready": false,
+  "schematic_component_and_pin_netlist_equivalent": true,
+  "visible_components": 584,
+  "schematic_nets": 1713,
+  "geometric_drc_issues": {
+    "before": 1,
+    "after": 0
+  },
+  "schematic_parity_issues": 0,
+  "erc_errors": {
+    "before": 43,
+    "after": 40
+  },
+  "erc_warnings": {
+    "before": 212,
+    "after": 212
+  },
+  "reported_DRC_unconnected_items": 499,
+  "mechanical_step_sha256": "a730f1f86f1ba3ee2e7799074ee99cd34684a03e8feaeed8de79deb27147b3fc",
+  "schematic_sha256": {
+    "Connectivity_01.kicad_sch": "ff18c8db1581850806530c79ec8dfe700d16aa4d4a3c12800435a83ea618501c",
+    "Connectivity_02.kicad_sch": "044b587573eb118f3a70290baa787729df90533ae069361a8aa94ca5276e4b15",
+    "Connectivity_03.kicad_sch": "5f24777ef0519dccb0133bba450b98113cadbb1d57eafd2e200353bfdef45336",
+    "Connectivity_04.kicad_sch": "899d4804e2687aace9ab769d360094d03441ff9985cffaeed41bd953746dd235",
+    "Connectivity_05.kicad_sch": "939389b674a02177e9f2eed1837d98a0864286052f774e01c054b60a41c0801d",
+    "Connectivity_06.kicad_sch": "e76557146a5cb8d49d1a8b660d0a72ae0a3442501fbeaf6c525d3c8d17fbd12f",
+    "Connectivity_07.kicad_sch": "919bb97c122d386a14697a010a6922433cf4f3390aefd1544d749fae2de8a9cd",
+    "Connectivity_08.kicad_sch": "ecea7207b8de82c80f36e28b755ff491834e5de1bb5c790702e8a6f6b8677418",
+    "Connectivity_09.kicad_sch": "02a1fb4e3b132122c68a6fa2e3025c1c4bb363bd1a7cb2086805ebd3048fc91e",
+    "Connectivity_10.kicad_sch": "a410da4234c4d07ca4aafef8e57c447d6b2083a8526aa5c509a7f5eeb6db5cbc",
+    "Connectivity_11.kicad_sch": "a2e32605f3888daee3e76a8f8d828fc5eac56553d1dafa00c45a38b47a07a830",
+    "Connectivity_12.kicad_sch": "aa1a09c54dae17af26cb53b1e03f264fbf18772b2f101a49154f6fa8302f5a58",
+    "Connectivity_13.kicad_sch": "044ac72b7ba48bb883cb753eb1f4243fc247ec623fe083986294a6279338c9ab",
+    "Connectivity_14.kicad_sch": "4c503a8138bc0c1dd92e691cb7a86131c0e2f34aaf95f1f7de304bf3bdfa3d6c",
+    "Connectivity_15.kicad_sch": "404566000da9af2ceeb92a946b1da84f4535b4d4ac5ea2996d713db5002e0ac8",
+    "Connectivity_16.kicad_sch": "b0ec8894ec10eb734f890a2f23561a4d5df378f57043887b136d9336512bfe94",
+    "Connectivity_17.kicad_sch": "4154d8527b0c78d9ba4461f12114071500818f4eec07c364bf936e0161bb1e36",
+    "Connectivity_18.kicad_sch": "a60a90597c9bfd553fe5051f5a9a823122617888f9f825f16e33d0b8a21b5ec0",
+    "Connectivity_19.kicad_sch": "e70ae7397b2be8370323c0728ebbbda767df22171a1dfc5bf9ceb03ad81725f9",
+    "Connectivity_20.kicad_sch": "ab7bd745e9bdefe9eaeecdc822943c64011325c9a01b39af960bc14333eb51c9",
+    "Connectivity_21.kicad_sch": "9595a03cd29da1a639cdfcdc51012d824349e3314fc8870a68374e2394a441d7",
+    "Connectivity_22.kicad_sch": "a4a79ef3b5bcc8c8326d449cd0ce91e209ec36ef333c99c874234cb953b6f85c",
+    "Connectivity_23.kicad_sch": "49f663439af2ef7b5b2a77181ab1b983f66c43c204c87d06713ae48d51b703d4",
+    "Connectivity_24.kicad_sch": "f89cbb4a8922f7fc8b0ef3e7a322d48f4413d1b755403a44cd0694202dde17e0",
+    "Connectivity_25.kicad_sch": "f8924a4d889f22b6bdb6737a817ea1a821bd752d5944127604b6e0030cccca14",
+    "Connectivity_26.kicad_sch": "38b815d66401a1e3f385ba8fe6972ca54cc55e9ae0ae37cc042e5f4247e090ce",
+    "Connectivity_27.kicad_sch": "bdcdf9924a9cf8de3c42af15a352c5d6687925f575cec0b3da981ac0d9b5374e",
+    "Connectivity_28.kicad_sch": "c68e3fce1dbe9a1da409226dbbc917ad23eaeaf9e69fcaa2251c256d7561b929",
+    "Connectivity_29.kicad_sch": "542f6b635c53f2527dfbcd9bd6ad5c1b1b681cf6eb78de511668e2c6e1681d41",
+    "Connectivity_30.kicad_sch": "ac8f4039504315059a5f6f232c8638842031fcdc82719c3b1b880ca7da41bb72",
+    "Connectivity_31.kicad_sch": "7d99aa22a38e45e8f1b6e5bec69600d36af385a42d39057e11bccaab6e9ed7e6",
+    "Connectivity_32.kicad_sch": "6007d1f13a6b6e7e48ec17193d3caf7d7cc2fc9605b880dd40c14f95aa2067ee",
+    "Connectivity_33.kicad_sch": "bdda36b50fd7bbe84ee138c6f4372db5b9c15c355c1e094f38c42d1d2c37382e",
+    "Connectivity_34.kicad_sch": "d639263905e32cf4d5638c86f24051aaa8e566f0208d26afc7406e63737ae0f5",
+    "Connectivity_35.kicad_sch": "0676b0039c17bd98b8346024ebc1b5aa183730312cd66a3af159d55e12607f13",
+    "Connectivity_36.kicad_sch": "79b77d7a695c1266ee0a066d0bdf235ab62fd002d1751cb60bf2ec8cb0ae9798",
+    "Connectivity_37.kicad_sch": "f271eded12e24696cd96dc1c672a3f6defd3d98ce201b8f6ec721aa5be1045db",
+    "Connectivity_38.kicad_sch": "051adc96ad1603fb64d205595e9e647bca9754b65a4950853c540f56fc826366",
+    "Connectivity_39.kicad_sch": "4e3409b11344fde6ec59bd062617cfc46adf9002e42e99591eee93b034934a68",
+    "Connectivity_40.kicad_sch": "0385f75d2f2d1fea25f1ed1db09824632a8908642b7e425b8729d19dcae08a74",
+    "Connectivity_41.kicad_sch": "7c4eb48495d1e1948ec436c92a64f8862dc97ff9e6dd50d943e69871515f7110",
+    "Connectivity_42.kicad_sch": "f24c28ec23045b922158c2a253805745096c95e83c2ea479087618e5a59e8313",
+    "Connectivity_43.kicad_sch": "100ba52ae93b32952568d031be04c029eb720f2ceffbfed6f44ad891e943152f",
+    "Connectivity_44.kicad_sch": "b9259c67126c3c7f45809c8a091dbb91b05a93fd2d5424316543c59389a9dc69",
+    "Connectivity_45.kicad_sch": "f82f99c31f2fe25a571d14088fd20fa6ef2fc66bc7f7f84e08389d97c79b2be3",
+    "Connectivity_46.kicad_sch": "c2d2abe3ea5845fc720de7d63545c7a8b59e7edea3540e3629437b57a078d203",
+    "Connectivity_47.kicad_sch": "ad2781a10e45fa207b533b4f67456b4d26a40a9c29f8b34ed97540bcb9fb49af",
+    "Connectivity_48.kicad_sch": "536943f72d83f5b18ce0580499657e6e517f140e33ab8e0aeb4cfa5ba1fab772",
+    "Connectivity_49.kicad_sch": "8b7b9a3592d5b32c642552757c2fe0c4ea334921cae7dd977b24202fd490f900",
+    "Connectivity_50.kicad_sch": "8f33d5bac5e04e77053c8d74187d412f9e5ef2adba63e28feb4158e93bbddb78",
+    "Connectivity_51.kicad_sch": "68376ab812219d59c825bfebaf8ae4f18cb4196d4a5d4b03165129f39503f930",
+    "Connectivity_52.kicad_sch": "f4dab951ebd6858ca9a4b20e2d9de259ebba61de05f768bc61c7adb91c381a3d",
+    "Connectivity_53.kicad_sch": "92b11153bd8e5b072188862fe4e599f16168d1991f8e3d6a860fde3a364402d1",
+    "Connectivity_54.kicad_sch": "15f415429551010f0a7ed3167ff089aaea1049e921b516a70d292e33aedf1284",
+    "Connectivity_55.kicad_sch": "3c491c9bd68b398dbedf0749bb14715f39bdbfc3717d22369ca6049e90d2e2d8",
+    "Connectivity_56.kicad_sch": "db2be5d5e5ad6bff0192b8d74546ed6b96211aad8325c6b00a2367a9599bd24e",
+    "Main_12E1S.kicad_sch": "0b9706392e7c756bb9e27dc2000499d9f48a6a37bfc0a89cf2fe711135e09f7f"
+  }
+}

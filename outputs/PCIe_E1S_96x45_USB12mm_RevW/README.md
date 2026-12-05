@@ -2,6 +2,8 @@
 
 从 CPU/switch 面看，供电 USB-C 与雷电 USB-C 的中心分别距左板边 12 mm 和 24 mm，均在板高中线 Y = 22.5 mm 上。STEP 和预览已按此位置重新导出。当前 97 个网络仍未连通。见 [USB 坐标验证](USB_POSITION_VERIFICATION.json)、[连通检查](Reports/CURRENT_STATUS.json) 和 [STEP 验证](Reports/STEP_VALIDATION.json)。
 
+本轮修复了 In23 复位线折返、六处偏置及下拉回地和三处电源标记。最新状态见 [2026-11-28 审查报告](Reports/REVIEW_2026-11-28.md)。
+
 ## 2026-10-18 至 19 日历史复核
 
 当前重新审查已到第三组：复位区域重布局及上游连通、R725偏置争用修正已合入，最新源与限制见[审查入口](rebuild_review_2026-10-18/README.md)。旧STEP/截图尚未重导。

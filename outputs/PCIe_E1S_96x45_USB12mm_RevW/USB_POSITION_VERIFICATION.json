@@ -21,8 +21,7 @@
   "from_top_mm": 22.5,
   "center_pitch_mm": 12,
   "orientation_deg": 90,
-  "pcb_sha256": "8051a883d5b1ee1790ca5fadd87a06388b6b02a261b280224de45dc3c4ced58e",
-  "other_footprints_and_copper_restored": true,
+  "pcb_sha256": "16e490172137224d14709a10884f6e62f4e9ba8191523b7f829578ccee4c10bd",
   "all_pad_disconnected_nets": 97,
   "previous_wrong_placement_reverted": true
 }

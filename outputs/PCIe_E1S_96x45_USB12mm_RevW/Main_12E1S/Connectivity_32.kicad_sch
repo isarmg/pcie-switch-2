@@ -204,7 +204,123 @@
 (symbol "Local:PART_L903" (pin_names (offset .5)) (in_bom yes) (on_board yes) (property "Datasheet" "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xel/xel4020/" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))(property "Reference" "L" (at 0 0 0) (effects (font (size 1 1))))(property "Value" "XEL4020-101MEC / 0.1uH / DCRmax2.5mOhm" (at 0 0 0) (effects (font (size 1 1))))(property "Footprint" "Local:L_XEL4020_Land_4p5x4p1" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
 (symbol "PART_L903_1_1" (rectangle (start -12.7 3.81) (end 12.7 -3.81) (stroke (width .254) (type default)) (fill (type background)))
 (pin passive line (at -15.24 0.0 0) (length 2.54) (name "1" (effects (font (size 0.8 0.8)))) (number "1" (effects (font (size 0.8 0.8)))))
-(pin passive line (at 15.24 0.0 180) (length 2.54) (name "2" (effects (font (size 0.8 0.8)))) (number "2" (effects (font (size 0.8 0.8))))))))
+(pin passive line (at 15.24 0.0 180) (length 2.54) (name "2" (effects (font (size 0.8 0.8)))) (number "2" (effects (font (size 0.8 0.8)))))))
+(symbol "power:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)
 (symbol (lib_id "Local:PART_J11") (at 74.93 73.66 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "34905461-62ff-4781-bbd8-7061178234b3") (property "Datasheet" "https://www.samtec.com/products/hsec6-028-01-s-dv-wt-tr" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))(property "Reference" "J11" (at 74.93 31.83 0) (effects (font (size 1 1))))(property "Value" "HSEC6-028-01-S-DV-WT-TR" (at 74.93 28.83 0) (effects (font (size 1 1))))(property "Footprint" "Local:Samtec_HSEC6-028-01-S-DV-WT" (at 74.93 73.66 0) (effects (font (size 1 1)) (hide yes)))(pin "A1" (uuid "917d7ffa-612d-4c83-a646-688d463a2657"))(pin "A2" (uuid "e0c15ecb-1369-4d94-a755-b132d4ccaeb7"))(pin "A3" (uuid "36d5db82-be35-4bb2-8334-36a417db4ed1"))(pin "A4" (uuid "096c624e-b7f3-4128-91cf-f14bf227c218"))(pin "A5" (uuid "693ac510-957a-4686-8b27-2799bc0e3bdb"))(pin "A6" (uuid "44c4312f-c617-4297-b5c7-dca6de0a6872"))(pin "A7" (uuid "f0d7b17e-1d47-4010-926d-a2608f59d0d8"))(pin "A8" (uuid "1eec649a-5d3c-49de-9aa0-80a50c1bf1d5"))(pin "A9" (uuid "22814036-da0e-4743-8368-ab3a19e55b81"))(pin "A10" (uuid "1423e2f1-4b1b-4d9c-938e-d82bc18f9e73"))(pin "A11" (uuid "9fa6d27c-ee7f-4a4f-9827-2a9d8d8de647"))(pin "A12" (uuid "a6bf56fd-e560-4aa9-8674-89b0b0251f71"))(pin "A13" (uuid "b1747c95-2378-4d14-a9c5-5c7ac27ec57a"))(pin "A14" (uuid "54f4367b-0366-42ef-99fe-b7f566ea2947"))(pin "A15" (uuid "618fdc46-6844-4d03-99f5-e423dfb54b92"))(pin "A16" (uuid "d769251d-4820-4727-81e9-9f2f6f3ea067"))(pin "A17" (uuid "67e5d0aa-64a1-4987-bb8f-2b345b0dbe82"))(pin "A18" (uuid "f6008f1e-7807-4e18-9240-de740b485958"))(pin "A19" (uuid "3abb26e7-8130-4fa7-859e-c8cc2456beda"))(pin "A20" (uuid "0a32423c-84ad-4367-8689-70833b29fce4"))(pin "A21" (uuid "875fefb0-1559-4ea4-aa3b-3343222d462a"))(pin "A22" (uuid "49fb061b-8423-4613-94f6-224ce2e0f00c"))(pin "A23" (uuid "46882da5-5969-4677-b455-04569373d3a0"))(pin "A24" (uuid "e05ce3da-42a4-4205-afd4-6a4887f76c5d"))(pin "A25" (uuid "8044c102-6e06-4225-83d8-fd5d701ca7b5"))(pin "A26" (uuid "2e772b39-bfae-48ab-a677-a3b9a5e9ac7b"))(pin "A27" (uuid "6bd3dde0-a434-41e2-8319-889bf52fa8a4"))(pin "A28" (uuid "d1f47bed-5ac7-4a1c-88d9-62602bdb7a12"))(pin "B1" (uuid "4960f9c5-5a52-467e-b6d8-fcd5989e2a74"))(pin "B2" (uuid "90a4becb-189d-4dc4-a01c-a3848f88fc4e"))(pin "B3" (uuid "a9bde492-8174-4ebc-afe8-1167d51cfbb6"))(pin "B4" (uuid "b890b921-6853-47a1-a488-b78c8d65086e"))(pin "B5" (uuid "4a70a651-16f2-4232-861e-61045ca2f2cd"))(pin "B6" (uuid "46cfa409-0ac4-4272-b8ed-1684dbe437a8"))(pin "B7" (uuid "8b50de02-6afb-4520-9db8-a166e16a40fb"))(pin "B8" (uuid "33eacc16-08f0-4258-86da-503f69cb1bc9"))(pin "B9" (uuid "bd1dec2e-64d1-4cc0-86e7-62ad2e349c7a"))(pin "B10" (uuid "8651b2b8-d08b-4f22-a4e0-0688010e488b"))(pin "B11" (uuid "cb87e953-9c6c-4afb-a416-1f3be5b4958d"))(pin "B12" (uuid "cc437ed3-3350-4aed-8a85-445b09372ab2"))(pin "B13" (uuid "b0ed71ea-d8e2-4a9d-bfde-2136d6f2188a"))(pin "B14" (uuid "85913abe-f777-4286-8730-75c7848fe0d3"))(pin "B15" (uuid "365ad21d-8f17-4dc9-966a-b9d6d4cd8f99"))(pin "B16" (uuid "3a266e7d-4455-4400-a45e-4874305a822e"))(pin "B17" (uuid "d2bd5c83-5b92-46a9-811f-f53f598dff0c"))(pin "B18" (uuid "6bfb66f1-826f-4323-bed5-35a0fb51d764"))(pin "B19" (uuid "8ab11de1-d9c1-40d3-8ebf-9bc48e4336d9"))(pin "B20" (uuid "cee3dacd-151a-4cde-8948-db95054b2e4d"))(pin "B21" (uuid "86d5013e-8e3a-4552-bd89-e3e130ee0da1"))(pin "B22" (uuid "940a47f8-5d0d-4f41-a00b-ff5b699a6d81"))(pin "B23" (uuid "b95d47e6-7f31-45d9-86b3-104385c2dcfc"))(pin "B24" (uuid "e0d65cf4-6b35-4ebd-9ecb-83403ced245b"))(pin "B25" (uuid "057f9dbb-e4ed-4ad5-a450-3a3f66a018a9"))(pin "B26" (uuid "ede4fbd2-f8d1-4c61-8127-6fc5509577b4"))(pin "B27" (uuid "26f843fa-bdd0-4194-b3e8-cc48eee8ddd9"))(pin "B28" (uuid "0e36579b-9462-4450-9236-a838f96f0aa7"))(pin "MP1" (uuid "680af572-ce5b-4141-8422-b37c4d621ce2"))(pin "MP2" (uuid "51f12a77-f1a0-4da7-8aa0-558107de868e"))(instances (project "Main_12E1S" (path "/c33a6c5d-1a9e-4453-a37d-d3058a6ae0e3/72d9aa77-b0df-4d41-ae8c-0e2048e21d4a" (reference "J11") (unit 1)))))
 (global_label "/GND" (shape passive) (at 59.690000000000005 38.099999999999994 180) (effects (font (size 0.8 0.8)) (justify right)) (uuid "b9c301d1-1909-47a2-9bf2-16ea0ae1cf7b"))
 (global_label "/GND" (shape passive) (at 59.690000000000005 40.63999999999999 180) (effects (font (size 0.8 0.8)) (justify right)) (uuid "186ead0c-3470-4854-89b3-9d69fe437f2b"))
@@ -399,4 +515,24 @@
 (symbol (lib_id "Local:PART_L903") (at 504.19 330.2 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6b3f20a0-ee51-4015-a0ce-4ce351b366a9") (property "Datasheet" "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xel/xel4020/" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))(property "Reference" "L903" (at 504.19 321.39 0) (effects (font (size 1 1))))(property "Value" "XEL4020-101MEC / 0.1uH / DCRmax2.5mOhm" (at 504.19 318.39 0) (effects (font (size 1 1))))(property "Footprint" "Local:L_XEL4020_Land_4p5x4p1" (at 504.19 330.2 0) (effects (font (size 1 1)) (hide yes)))(pin "1" (uuid "74ca7596-cc26-4168-99ab-402b3c75a5bc"))(pin "2" (uuid "fcadbd8f-d213-4a1e-aec9-dfb7f7dfabb6"))(instances (project "Main_12E1S" (path "/c33a6c5d-1a9e-4453-a37d-d3058a6ae0e3/72d9aa77-b0df-4d41-ae8c-0e2048e21d4a" (reference "L903") (unit 1)))))
 (global_label "/PEX_1V8" (shape passive) (at 488.95 330.2 180) (effects (font (size 0.8 0.8)) (justify right)) (uuid "122ad53b-f19f-46ba-904f-5dd6a71d9331"))
 (global_label "/PEX_1V8A" (shape passive) (at 519.43 330.2 0) (effects (font (size 0.8 0.8)) (justify left)) (uuid "3b3e4796-b269-41ce-8c25-34892b9aa11b"))
+
+(symbol (lib_id "power:PWR_FLAG") (at 25.4 350.52 0) (unit 1)
+  (in_bom yes) (on_board yes) (dnp no) (uuid "5bca2b44-791e-567f-b297-b377aa664d8d")
+  (property "Reference" "#FLG0112" (at 25.4 350.52 0) (effects (font (size 1.0 1.0)) (hide yes)))
+  (property "Value" "PWR_FLAG" (at 25.4 346.71 0) (effects (font (size 1.0 1.0))))
+  (pin "1" (uuid "48178886-3aac-56cc-95a8-b8cbea955d24"))
+  (instances (project "Main_12E1S" (path "/c33a6c5d-1a9e-4453-a37d-d3058a6ae0e3/72d9aa77-b0df-4d41-ae8c-0e2048e21d4a" (reference "#FLG0112") (unit 1)))))
+(wire (pts (xy 25.4 350.52) (xy 33.02 350.52)) (stroke (width 0) (type default)) (uuid "a5ec971c-3242-5c1e-9407-f1002bf39dcf"))
+(global_label "/GND" (shape passive) (at 33.02 350.52 0)
+  (effects (font (size .8 .8)) (justify left)) (uuid "e60531c8-83dd-570d-bcd1-84260c3088a4"))
+
+(symbol (lib_id "power:PWR_FLAG") (at 114.3 350.52 0) (unit 1)
+  (in_bom yes) (on_board yes) (dnp no) (uuid "f55e9c45-c09b-5723-9c26-66c74c25659f")
+  (property "Reference" "#FLG0113" (at 114.3 350.52 0) (effects (font (size 1.0 1.0)) (hide yes)))
+  (property "Value" "PWR_FLAG" (at 114.3 346.71 0) (effects (font (size 1.0 1.0))))
+  (pin "1" (uuid "9dd179fa-49a1-57c7-9ed0-fbd97464ee84"))
+  (instances (project "Main_12E1S" (path "/c33a6c5d-1a9e-4453-a37d-d3058a6ae0e3/72d9aa77-b0df-4d41-ae8c-0e2048e21d4a" (reference "#FLG0113") (unit 1)))))
+(wire (pts (xy 114.3 350.52) (xy 121.92 350.52)) (stroke (width 0) (type default)) (uuid "6836278d-b046-5ec8-8503-936e70c9d2bf"))
+(global_label "/P3V3_AUX" (shape passive) (at 121.92 350.52 0)
+  (effects (font (size .8 .8)) (justify left)) (uuid "fcb6d6b9-af6a-5a55-b34c-013618d1c5c1"))
 )
