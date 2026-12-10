@@ -58,5 +58,23 @@
   "cleanup_date": "2026-10-28",
   "latest_all_M2_pcb_sha256": "63f96e5672b22c72ac05c3503155206c7a11ba218e2cc231bb76d9337942048c",
   "latest_all_M2_disconnected_non_NC_nets": 749,
-  "primary_E1S_repair_review": "outputs/PCIe_E1S_96x45_USB12mm_RevW/Reports/REVIEW_2026-11-28.md"
+  "primary_E1S_repair_review": "outputs/PCIe_E1S_96x45_USB12mm_RevW/Reports/REVIEW_2026-11-28.md",
+  "current_E1S_PEX88096_review": {
+    "project": "outputs/E1S_PEX88096_Gen4/Compact_100x46/E1S_12_100x46_Routed.kicad_pro",
+    "pcb": "outputs/E1S_PEX88096_Gen4/Compact_100x46/E1S_12_100x46_Routed.kicad_pcb",
+    "pcb_sha256": "8eaffa20812704805a3154250f188cb7cc5dcc1a196cb7f934c1289fb38e5ab6",
+    "step": "outputs/E1S_PEX88096_Gen4/Compact_100x46/E1S_12_100x46.step",
+    "manufacturing_review": "outputs/E1S_PEX88096_Gen4/Compact_100x46/FAB_STATUS.md",
+    "size_mm": [
+      100,
+      46
+    ],
+    "slots": 12,
+    "pitch_mm": 8,
+    "upstream_lanes": 4,
+    "downstream_lanes": 48,
+    "fabrication_ready": false,
+    "drc_geometry_warnings": 8,
+    "drc_reported_unconnected_items": 499
+  }
 }

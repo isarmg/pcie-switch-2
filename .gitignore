@@ -1,5 +1,5 @@
 # Local builds and reproducible routing scratch
-/work/
+**/work/
 __pycache__/
 *.py[cod]
 *.obj

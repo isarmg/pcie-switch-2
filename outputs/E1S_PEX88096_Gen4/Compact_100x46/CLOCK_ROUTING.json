@@ -1,0 +1,723 @@
+{
+  "clock_buffer": "9ZXL1550DKILFT",
+  "routed_routes": {
+    "CPU\u2192CLK": {
+      "status": "routed",
+      "layer": "In4.Cu",
+      "P_mm": 22.3159,
+      "N_mm": 22.7792,
+      "mode": "coupled_spine"
+    },
+    "CLK\u2192PEX": {
+      "status": "routed",
+      "layer": "In6.Cu",
+      "P_mm": 69.5133,
+      "N_mm": 43.467,
+      "mode": "unconstrained_grid"
+    },
+    "CLK\u2192J1": {
+      "status": "routed",
+      "layer": "In2.Cu",
+      "P_mm": 39.7075,
+      "N_mm": 42.347,
+      "mode": "unconstrained_grid"
+    },
+    "CLK\u2192J2": {
+      "status": "routed",
+      "layer": "In12.Cu",
+      "P_mm": 26.3613,
+      "N_mm": 33.1758,
+      "mode": "unconstrained_grid"
+    },
+    "CLK\u2192J3": {
+      "status": "routed",
+      "layer": "In6.Cu",
+      "P_mm": 24.7929,
+      "N_mm": 26.9827,
+      "mode": "unconstrained_grid"
+    },
+    "CLK\u2192J4": {
+      "status": "routed",
+      "layer": "In4.Cu",
+      "P_mm": 26.7718,
+      "N_mm": 29.0563,
+      "mode": "coupled_spine"
+    },
+    "CLK\u2192J5": {
+      "status": "routed",
+      "layer": "In2.Cu",
+      "P_mm": 20.5507,
+      "N_mm": 21.755,
+      "mode": "coupled_spine"
+    },
+    "CLK\u2192J6": {
+      "status": "routed",
+      "layer": "In2.Cu",
+      "P_mm": 25.8397,
+      "N_mm": 27.1629,
+      "mode": "coupled_spine"
+    },
+    "CLK\u2192J7": {
+      "status": "routed",
+      "layer": "In18.Cu",
+      "P_mm": 27.0208,
+      "N_mm": 28.7071,
+      "mode": "coupled_spine"
+    },
+    "CLK\u2192J8": {
+      "status": "routed",
+      "layer": "In6.Cu",
+      "P_mm": 54.6253,
+      "N_mm": 55.2108,
+      "mode": "coupled_spine"
+    },
+    "CLK\u2192J9": {
+      "status": "routed",
+      "layer": "In24.Cu",
+      "P_mm": 58.6899,
+      "N_mm": 60.8758,
+      "mode": "coupled_spine"
+    },
+    "CLK\u2192J10": {
+      "status": "routed",
+      "layer": "In24.Cu",
+      "P_mm": 49.3283,
+      "N_mm": 51.4605,
+      "mode": "unconstrained_grid"
+    },
+    "CLK\u2192J11": {
+      "status": "routed",
+      "layer": "In28.Cu",
+      "P_mm": 54.7319,
+      "N_mm": 62.9586,
+      "mode": "unconstrained_grid"
+    },
+    "CLK\u2192J12": {
+      "status": "routed",
+      "layer": "In2.Cu",
+      "P_mm": 51.4253,
+      "N_mm": 55.0469,
+      "mode": "unconstrained_grid"
+    }
+  },
+  "supply_routes_completed": false,
+  "requires": [
+    "Filter and bypass 3.3 V VDD, VDDA and VDDR per Renesas",
+    "Drive power-good before enabling the output fanout, retain CLKREQ policy",
+    "Check PEX AB1/AB2 termination and route impedance against device channel",
+    "Complete per-slot reset and power sequence before powering"
+  ],
+  "supply": {
+    "copper": [
+      {
+        "from": "J6.B11",
+        "to": "FB9901.1",
+        "net": "/P3V3_AUX",
+        "layer": "In30.Cu",
+        "length_mm": 27.1169
+      },
+      {
+        "from": "U9901.19",
+        "to": "C9919.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "F.Cu",
+        "length_mm": 1.4564
+      },
+      {
+        "from": "FB9901.2",
+        "to": "C9919.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "In26.Cu",
+        "length_mm": 20.2967
+      },
+      {
+        "from": "U9901.20",
+        "to": "C9919.2",
+        "net": "/GND",
+        "layer": "F.Cu",
+        "length_mm": 1.3751
+      },
+      {
+        "from": "U9901.26",
+        "to": "C9926.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "F.Cu",
+        "length_mm": 1.4564
+      },
+      {
+        "from": "C9919.1",
+        "to": "C9926.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "In30.Cu",
+        "length_mm": 3.9672
+      },
+      {
+        "from": "U9901.25",
+        "to": "C9926.2",
+        "net": "/GND",
+        "layer": "In30.Cu",
+        "length_mm": 2.9128
+      },
+      {
+        "from": "U9901.31",
+        "to": "C9931.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "F.Cu",
+        "length_mm": 1.4564
+      },
+      {
+        "from": "C9926.1",
+        "to": "C9931.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "In30.Cu",
+        "length_mm": 5.2439
+      },
+      {
+        "from": "U9901.32",
+        "to": "C9931.2",
+        "net": "/GND",
+        "layer": "F.Cu",
+        "length_mm": 1.3751
+      },
+      {
+        "from": "U9901.36",
+        "to": "C9936.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "F.Cu",
+        "length_mm": 1.395
+      },
+      {
+        "from": "C9931.1",
+        "to": "C9936.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "F.Cu",
+        "length_mm": 6.5
+      },
+      {
+        "from": "U9901.35",
+        "to": "C9936.2",
+        "net": "/GND",
+        "layer": "F.Cu",
+        "length_mm": 2.5621
+      },
+      {
+        "from": "U9901.41",
+        "to": "C9941.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "F.Cu",
+        "length_mm": 1.395
+      },
+      {
+        "from": "C9936.1",
+        "to": "C9941.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "F.Cu",
+        "length_mm": 2.5
+      },
+      {
+        "from": "U9901.42",
+        "to": "C9941.2",
+        "net": "/GND",
+        "layer": "F.Cu",
+        "length_mm": 2.5621
+      },
+      {
+        "from": "U9901.48",
+        "to": "C9948.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "F.Cu",
+        "length_mm": 1.7164
+      },
+      {
+        "from": "C9941.1",
+        "to": "C9948.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "In30.Cu",
+        "length_mm": 4.8975
+      },
+      {
+        "from": "U9901.47",
+        "to": "C9948.2",
+        "net": "/GND",
+        "layer": "In30.Cu",
+        "length_mm": 3.6112
+      },
+      {
+        "from": "U9901.51",
+        "to": "C9951.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "In28.Cu",
+        "length_mm": 7.5004
+      },
+      {
+        "from": "C9948.1",
+        "to": "C9951.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "In28.Cu",
+        "length_mm": 4.3971
+      },
+      {
+        "from": "U9901.52",
+        "to": "C9951.2",
+        "net": "/GND",
+        "layer": "In28.Cu",
+        "length_mm": 17.1829
+      },
+      {
+        "from": "U9901.58",
+        "to": "C9958.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "In30.Cu",
+        "length_mm": 6.2433
+      },
+      {
+        "from": "C9951.1",
+        "to": "C9958.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "In30.Cu",
+        "length_mm": 16.2141
+      },
+      {
+        "from": "U9901.57",
+        "to": "C9958.2",
+        "net": "/GND",
+        "layer": "In30.Cu",
+        "length_mm": 7.6621
+      },
+      {
+        "from": "U9901.63",
+        "to": "C9963.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "In28.Cu",
+        "length_mm": 5.1032
+      },
+      {
+        "from": "C9958.1",
+        "to": "C9963.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "F.Cu",
+        "length_mm": 1.25
+      },
+      {
+        "from": "U9901.64",
+        "to": "C9963.2",
+        "net": "/GND",
+        "layer": "F.Cu",
+        "length_mm": 2.486
+      },
+      {
+        "from": "FB9901.2",
+        "to": "FB9902.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "In26.Cu",
+        "length_mm": 16.9581
+      },
+      {
+        "from": "U9901.1",
+        "to": "C9901.1",
+        "net": "/REFCLK/VDDA",
+        "layer": "In30.Cu",
+        "length_mm": 5.7876
+      },
+      {
+        "from": "FB9902.2",
+        "to": "C9901.1",
+        "net": "/REFCLK/VDDA",
+        "layer": "F.Cu",
+        "length_mm": 1.5868
+      },
+      {
+        "from": "U9901.2",
+        "to": "C9901.2",
+        "net": "/GND",
+        "layer": "F.Cu",
+        "length_mm": 4.395
+      },
+      {
+        "from": "U9901.7",
+        "to": "C9907.1",
+        "net": "/REFCLK/VDDR",
+        "layer": "In30.Cu",
+        "length_mm": 3.1566
+      },
+      {
+        "from": "U9901.7",
+        "to": "C9907.1",
+        "net": "/REFCLK/VDDR",
+        "layer": "In30.Cu",
+        "length_mm": 3.1566
+      },
+      {
+        "from": "U9901.6",
+        "to": "C9907.2",
+        "net": "/GND",
+        "layer": "F.Cu",
+        "length_mm": 3.645
+      },
+      {
+        "from": "FB9901.2",
+        "to": "R9901.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "In26.Cu",
+        "length_mm": 22.7644
+      },
+      {
+        "from": "U9901.3",
+        "to": "R9901.2",
+        "net": "/REFCLK/FSEL_100",
+        "layer": "In30.Cu",
+        "length_mm": 12.1274
+      },
+      {
+        "from": "FB9901.2",
+        "to": "R9902.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "F.Cu",
+        "length_mm": 6.2975
+      },
+      {
+        "from": "U9901.5",
+        "to": "R9902.2",
+        "net": "/REFCLK/CKPWRGD_N",
+        "layer": "In30.Cu",
+        "length_mm": 12.4715
+      },
+      {
+        "from": "U9901.2",
+        "to": "U9901.6",
+        "net": "/GND",
+        "layer": "F.Cu",
+        "length_mm": 4.4721
+      },
+      {
+        "from": "U9901.6",
+        "to": "U9901.16",
+        "net": "/GND",
+        "layer": "F.Cu",
+        "length_mm": 14.8661
+      },
+      {
+        "from": "U9901.16",
+        "to": "U9901.20",
+        "net": "/GND",
+        "layer": "F.Cu",
+        "length_mm": 2.75
+      },
+      {
+        "from": "U9901.20",
+        "to": "U9901.25",
+        "net": "/GND",
+        "layer": "F.Cu",
+        "length_mm": 8.3815
+      },
+      {
+        "from": "U9901.25",
+        "to": "U9901.32",
+        "net": "/GND",
+        "layer": "In30.Cu",
+        "length_mm": 3.7876
+      },
+      {
+        "from": "U9901.32",
+        "to": "U9901.35",
+        "net": "/GND",
+        "layer": "F.Cu",
+        "length_mm": 2.25
+      },
+      {
+        "from": "U9901.35",
+        "to": "U9901.42",
+        "net": "/GND",
+        "layer": "In30.Cu",
+        "length_mm": 4.4166
+      },
+      {
+        "from": "U9901.42",
+        "to": "U9901.47",
+        "net": "/GND",
+        "layer": "F.Cu",
+        "length_mm": 8.3815
+      },
+      {
+        "from": "U9901.47",
+        "to": "U9901.52",
+        "net": "/GND",
+        "layer": "F.Cu",
+        "length_mm": 3.25
+      },
+      {
+        "from": "U9901.52",
+        "to": "U9901.57",
+        "net": "/GND",
+        "layer": "F.Cu",
+        "length_mm": 8.3815
+      },
+      {
+        "from": "U9901.57",
+        "to": "U9901.64",
+        "net": "/GND",
+        "layer": "F.Cu",
+        "length_mm": 8.7321
+      },
+      {
+        "from": "U9901.64",
+        "to": "U9901.65",
+        "net": "/GND",
+        "layer": "F.Cu",
+        "length_mm": 5.9283
+      },
+      {
+        "from": "FB9901.2",
+        "to": "FB9903.1",
+        "net": "/REFCLK/P3V3_CLK",
+        "layer": "In30.Cu",
+        "length_mm": 18.2359
+      },
+      {
+        "from": "FB9903.2",
+        "to": "C9907.1",
+        "net": "/REFCLK/VDDR",
+        "layer": "In28.Cu",
+        "length_mm": 5.9442
+      }
+    ],
+    "pending": [],
+    "missing": []
+  },
+  "clock_native": {
+    "CPU\u2192CLK": true,
+    "CLK\u2192PEX": true,
+    "CLK\u2192J1": true,
+    "CLK\u2192J2": true,
+    "CLK\u2192J3": true,
+    "CLK\u2192J4": true,
+    "CLK\u2192J5": true,
+    "CLK\u2192J6": true,
+    "CLK\u2192J7": true,
+    "CLK\u2192J8": true,
+    "CLK\u2192J9": true,
+    "CLK\u2192J10": true,
+    "CLK\u2192J11": true,
+    "CLK\u2192J12": true
+  },
+  "slot_power": {
+    "slots": {
+      "1": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "2": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "3": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "4": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "5": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "6": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "7": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "8": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "9": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "10": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "11": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "12": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      }
+    },
+    "upstream_ground": [
+      1,
+      1
+    ],
+    "aux_buck_switch": [
+      3,
+      3
+    ],
+    "aux_buck_input": [
+      4,
+      4
+    ],
+    "analog_nets_disconnected": [],
+    "support_ground_disconnected": [
+      [
+        "R119",
+        "2"
+      ],
+      [
+        "R117",
+        "2"
+      ]
+    ]
+  },
+  "pcie_open_pairs": []
+}

@@ -1,0 +1,5884 @@
+{
+  "lane_scope": {
+    "upstream_lanes": 4,
+    "upstream_station_and_lanes": {
+      "S0": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "downstream_lanes": 48,
+    "downstream_ports": 12,
+    "downstream_lanes_per_port": 4,
+    "downstream_stations": [
+      "S3",
+      "S4",
+      "S5"
+    ],
+    "selected_data_balls": 208,
+    "other_fabric_data_balls_without_board_nets": 176,
+    "firmware_port_disable_verified": false
+  },
+  "continuity": {
+    "outline_mm": [
+      100.0,
+      46.0
+    ],
+    "track_segments": 6599,
+    "via_kinds": {
+      "1": 1476,
+      "4": 67,
+      "3": 1058,
+      "2": 70
+    },
+    "upstream_closed_pair_sections": 16,
+    "upstream_total_pair_sections": 16,
+    "downstream_closed_pair_sections": 144,
+    "downstream_total_pair_sections": 144,
+    "unclosed_pair_sections": [],
+    "pcie_pairs": {
+      "UP_X4_0_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_TX0_P_TX",
+          "pad_from": [
+            "U9001",
+            "DJ26"
+          ],
+          "pad_to": [
+            "C9001",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_TX0_N_TX",
+          "pad_from": [
+            "U9001",
+            "DK27"
+          ],
+          "pad_to": [
+            "C9002",
+            "1"
+          ]
+        }
+      },
+      "UP_X4_0_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_TX0_P_RX",
+          "pad_from": [
+            "C9001",
+            "2"
+          ],
+          "pad_to": [
+            "U9002",
+            "AF31"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_TX0_N_RX",
+          "pad_from": [
+            "C9002",
+            "2"
+          ],
+          "pad_to": [
+            "U9002",
+            "AF30"
+          ]
+        }
+      },
+      "UP_X4_0_RX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_RX0_P_TX",
+          "pad_from": [
+            "U9002",
+            "AF36"
+          ],
+          "pad_to": [
+            "C9003",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_RX0_N_TX",
+          "pad_from": [
+            "U9002",
+            "AF35"
+          ],
+          "pad_to": [
+            "C9004",
+            "1"
+          ]
+        }
+      },
+      "UP_X4_0_RX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_RX0_P_RX",
+          "pad_from": [
+            "C9003",
+            "2"
+          ],
+          "pad_to": [
+            "U9001",
+            "DE27"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_RX0_N_RX",
+          "pad_from": [
+            "C9004",
+            "2"
+          ],
+          "pad_to": [
+            "U9001",
+            "DF28"
+          ]
+        }
+      },
+      "UP_X4_1_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_TX1_P_TX",
+          "pad_from": [
+            "U9001",
+            "DJ28"
+          ],
+          "pad_to": [
+            "C9005",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_TX1_N_TX",
+          "pad_from": [
+            "U9001",
+            "DK29"
+          ],
+          "pad_to": [
+            "C9006",
+            "1"
+          ]
+        }
+      },
+      "UP_X4_1_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_TX1_P_RX",
+          "pad_from": [
+            "C9005",
+            "2"
+          ],
+          "pad_to": [
+            "U9002",
+            "AG33"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_TX1_N_RX",
+          "pad_from": [
+            "C9006",
+            "2"
+          ],
+          "pad_to": [
+            "U9002",
+            "AG32"
+          ]
+        }
+      },
+      "UP_X4_1_RX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_RX1_P_TX",
+          "pad_from": [
+            "U9002",
+            "AG37"
+          ],
+          "pad_to": [
+            "C9007",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_RX1_N_TX",
+          "pad_from": [
+            "U9002",
+            "AG36"
+          ],
+          "pad_to": [
+            "C9008",
+            "1"
+          ]
+        }
+      },
+      "UP_X4_1_RX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_RX1_P_RX",
+          "pad_from": [
+            "C9007",
+            "2"
+          ],
+          "pad_to": [
+            "U9001",
+            "DE29"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_RX1_N_RX",
+          "pad_from": [
+            "C9008",
+            "2"
+          ],
+          "pad_to": [
+            "U9001",
+            "DF31"
+          ]
+        }
+      },
+      "UP_X4_2_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_TX2_P_TX",
+          "pad_from": [
+            "U9001",
+            "DJ31"
+          ],
+          "pad_to": [
+            "C9009",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_TX2_N_TX",
+          "pad_from": [
+            "U9001",
+            "DK32"
+          ],
+          "pad_to": [
+            "C9010",
+            "1"
+          ]
+        }
+      },
+      "UP_X4_2_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_TX2_P_RX",
+          "pad_from": [
+            "C9009",
+            "2"
+          ],
+          "pad_to": [
+            "U9002",
+            "AH31"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_TX2_N_RX",
+          "pad_from": [
+            "C9010",
+            "2"
+          ],
+          "pad_to": [
+            "U9002",
+            "AH30"
+          ]
+        }
+      },
+      "UP_X4_2_RX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_RX2_P_TX",
+          "pad_from": [
+            "U9002",
+            "AH36"
+          ],
+          "pad_to": [
+            "C9011",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_RX2_N_TX",
+          "pad_from": [
+            "U9002",
+            "AH35"
+          ],
+          "pad_to": [
+            "C9012",
+            "1"
+          ]
+        }
+      },
+      "UP_X4_2_RX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_RX2_P_RX",
+          "pad_from": [
+            "C9011",
+            "2"
+          ],
+          "pad_to": [
+            "U9001",
+            "DE32"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_RX2_N_RX",
+          "pad_from": [
+            "C9012",
+            "2"
+          ],
+          "pad_to": [
+            "U9001",
+            "DF33"
+          ]
+        }
+      },
+      "UP_X4_3_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_TX3_P_TX",
+          "pad_from": [
+            "U9001",
+            "DJ33"
+          ],
+          "pad_to": [
+            "C9013",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_TX3_N_TX",
+          "pad_from": [
+            "U9001",
+            "DK34"
+          ],
+          "pad_to": [
+            "C9014",
+            "1"
+          ]
+        }
+      },
+      "UP_X4_3_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_TX3_P_RX",
+          "pad_from": [
+            "C9013",
+            "2"
+          ],
+          "pad_to": [
+            "U9002",
+            "AJ33"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_TX3_N_RX",
+          "pad_from": [
+            "C9014",
+            "2"
+          ],
+          "pad_to": [
+            "U9002",
+            "AJ32"
+          ]
+        }
+      },
+      "UP_X4_3_RX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_RX3_P_TX",
+          "pad_from": [
+            "U9002",
+            "AJ37"
+          ],
+          "pad_to": [
+            "C9015",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_RX3_N_TX",
+          "pad_from": [
+            "U9002",
+            "AJ36"
+          ],
+          "pad_to": [
+            "C9016",
+            "1"
+          ]
+        }
+      },
+      "UP_X4_3_RX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_RX3_P_RX",
+          "pad_from": [
+            "C9015",
+            "2"
+          ],
+          "pad_to": [
+            "U9001",
+            "DE34"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/UPSTREAM/CPU_RX3_N_RX",
+          "pad_from": [
+            "C9016",
+            "2"
+          ],
+          "pad_to": [
+            "U9001",
+            "DF36"
+          ]
+        }
+      },
+      "S01_0_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S01_TX0_P",
+          "pad_from": [
+            "U9002",
+            "R37"
+          ],
+          "pad_to": [
+            "C2001",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S01_TX0_N",
+          "pad_from": [
+            "U9002",
+            "R36"
+          ],
+          "pad_to": [
+            "C2002",
+            "1"
+          ]
+        }
+      },
+      "S01_0_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S11_SSD_RX0_P",
+          "pad_from": [
+            "C2001",
+            "2"
+          ],
+          "pad_to": [
+            "J11",
+            "B18"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S11_SSD_RX0_N",
+          "pad_from": [
+            "C2002",
+            "2"
+          ],
+          "pad_to": [
+            "J11",
+            "B17"
+          ]
+        }
+      },
+      "S01_0_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S11_SW_RX0_P",
+          "pad_from": [
+            "J11",
+            "A18"
+          ],
+          "pad_to": [
+            "U9002",
+            "R33"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S11_SW_RX0_N",
+          "pad_from": [
+            "J11",
+            "A17"
+          ],
+          "pad_to": [
+            "U9002",
+            "R32"
+          ]
+        }
+      },
+      "S01_1_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S01_TX1_P",
+          "pad_from": [
+            "U9002",
+            "P37"
+          ],
+          "pad_to": [
+            "C2003",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S01_TX1_N",
+          "pad_from": [
+            "U9002",
+            "P36"
+          ],
+          "pad_to": [
+            "C2004",
+            "1"
+          ]
+        }
+      },
+      "S01_1_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S11_SSD_RX1_P",
+          "pad_from": [
+            "C2003",
+            "2"
+          ],
+          "pad_to": [
+            "J11",
+            "B21"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S11_SSD_RX1_N",
+          "pad_from": [
+            "C2004",
+            "2"
+          ],
+          "pad_to": [
+            "J11",
+            "B20"
+          ]
+        }
+      },
+      "S01_1_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S11_SW_RX1_P",
+          "pad_from": [
+            "J11",
+            "A21"
+          ],
+          "pad_to": [
+            "U9002",
+            "P34"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S11_SW_RX1_N",
+          "pad_from": [
+            "J11",
+            "A20"
+          ],
+          "pad_to": [
+            "U9002",
+            "P33"
+          ]
+        }
+      },
+      "S01_2_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S01_TX2_P",
+          "pad_from": [
+            "U9002",
+            "N37"
+          ],
+          "pad_to": [
+            "C2005",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S01_TX2_N",
+          "pad_from": [
+            "U9002",
+            "N36"
+          ],
+          "pad_to": [
+            "C2006",
+            "1"
+          ]
+        }
+      },
+      "S01_2_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S11_SSD_RX2_P",
+          "pad_from": [
+            "C2005",
+            "2"
+          ],
+          "pad_to": [
+            "J11",
+            "B24"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S11_SSD_RX2_N",
+          "pad_from": [
+            "C2006",
+            "2"
+          ],
+          "pad_to": [
+            "J11",
+            "B23"
+          ]
+        }
+      },
+      "S01_2_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S11_SW_RX2_P",
+          "pad_from": [
+            "J11",
+            "A24"
+          ],
+          "pad_to": [
+            "U9002",
+            "N33"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S11_SW_RX2_N",
+          "pad_from": [
+            "J11",
+            "A23"
+          ],
+          "pad_to": [
+            "U9002",
+            "N32"
+          ]
+        }
+      },
+      "S01_3_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S01_TX3_P",
+          "pad_from": [
+            "U9002",
+            "M37"
+          ],
+          "pad_to": [
+            "C2007",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S01_TX3_N",
+          "pad_from": [
+            "U9002",
+            "M36"
+          ],
+          "pad_to": [
+            "C2008",
+            "1"
+          ]
+        }
+      },
+      "S01_3_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S11_SSD_RX3_P",
+          "pad_from": [
+            "C2007",
+            "2"
+          ],
+          "pad_to": [
+            "J11",
+            "B27"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S11_SSD_RX3_N",
+          "pad_from": [
+            "C2008",
+            "2"
+          ],
+          "pad_to": [
+            "J11",
+            "B26"
+          ]
+        }
+      },
+      "S01_3_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S11_SW_RX3_P",
+          "pad_from": [
+            "J11",
+            "A27"
+          ],
+          "pad_to": [
+            "U9002",
+            "M34"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S11_SW_RX3_N",
+          "pad_from": [
+            "J11",
+            "A26"
+          ],
+          "pad_to": [
+            "U9002",
+            "M33"
+          ]
+        }
+      },
+      "S02_0_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S02_TX0_P",
+          "pad_from": [
+            "U9002",
+            "L37"
+          ],
+          "pad_to": [
+            "C2009",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S02_TX0_N",
+          "pad_from": [
+            "U9002",
+            "L36"
+          ],
+          "pad_to": [
+            "C2010",
+            "1"
+          ]
+        }
+      },
+      "S02_0_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S12_SSD_RX0_P",
+          "pad_from": [
+            "C2009",
+            "2"
+          ],
+          "pad_to": [
+            "J12",
+            "B18"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S12_SSD_RX0_N",
+          "pad_from": [
+            "C2010",
+            "2"
+          ],
+          "pad_to": [
+            "J12",
+            "B17"
+          ]
+        }
+      },
+      "S02_0_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S12_SW_RX0_P",
+          "pad_from": [
+            "J12",
+            "A18"
+          ],
+          "pad_to": [
+            "U9002",
+            "L33"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S12_SW_RX0_N",
+          "pad_from": [
+            "J12",
+            "A17"
+          ],
+          "pad_to": [
+            "U9002",
+            "L32"
+          ]
+        }
+      },
+      "S02_1_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S02_TX1_P",
+          "pad_from": [
+            "U9002",
+            "K37"
+          ],
+          "pad_to": [
+            "C2011",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S02_TX1_N",
+          "pad_from": [
+            "U9002",
+            "K36"
+          ],
+          "pad_to": [
+            "C2012",
+            "1"
+          ]
+        }
+      },
+      "S02_1_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S12_SSD_RX1_P",
+          "pad_from": [
+            "C2011",
+            "2"
+          ],
+          "pad_to": [
+            "J12",
+            "B21"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S12_SSD_RX1_N",
+          "pad_from": [
+            "C2012",
+            "2"
+          ],
+          "pad_to": [
+            "J12",
+            "B20"
+          ]
+        }
+      },
+      "S02_1_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S12_SW_RX1_P",
+          "pad_from": [
+            "J12",
+            "A21"
+          ],
+          "pad_to": [
+            "U9002",
+            "K34"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S12_SW_RX1_N",
+          "pad_from": [
+            "J12",
+            "A20"
+          ],
+          "pad_to": [
+            "U9002",
+            "K33"
+          ]
+        }
+      },
+      "S02_2_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S02_TX2_P",
+          "pad_from": [
+            "U9002",
+            "J37"
+          ],
+          "pad_to": [
+            "C2013",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S02_TX2_N",
+          "pad_from": [
+            "U9002",
+            "J36"
+          ],
+          "pad_to": [
+            "C2014",
+            "1"
+          ]
+        }
+      },
+      "S02_2_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S12_SSD_RX2_P",
+          "pad_from": [
+            "C2013",
+            "2"
+          ],
+          "pad_to": [
+            "J12",
+            "B24"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S12_SSD_RX2_N",
+          "pad_from": [
+            "C2014",
+            "2"
+          ],
+          "pad_to": [
+            "J12",
+            "B23"
+          ]
+        }
+      },
+      "S02_2_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S12_SW_RX2_P",
+          "pad_from": [
+            "J12",
+            "A24"
+          ],
+          "pad_to": [
+            "U9002",
+            "J33"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S12_SW_RX2_N",
+          "pad_from": [
+            "J12",
+            "A23"
+          ],
+          "pad_to": [
+            "U9002",
+            "J32"
+          ]
+        }
+      },
+      "S02_3_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S02_TX3_P",
+          "pad_from": [
+            "U9002",
+            "H37"
+          ],
+          "pad_to": [
+            "C2015",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S02_TX3_N",
+          "pad_from": [
+            "U9002",
+            "H36"
+          ],
+          "pad_to": [
+            "C2016",
+            "1"
+          ]
+        }
+      },
+      "S02_3_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S12_SSD_RX3_P",
+          "pad_from": [
+            "C2015",
+            "2"
+          ],
+          "pad_to": [
+            "J12",
+            "B27"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S12_SSD_RX3_N",
+          "pad_from": [
+            "C2016",
+            "2"
+          ],
+          "pad_to": [
+            "J12",
+            "B26"
+          ]
+        }
+      },
+      "S02_3_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S12_SW_RX3_P",
+          "pad_from": [
+            "J12",
+            "A27"
+          ],
+          "pad_to": [
+            "U9002",
+            "H34"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S12_SW_RX3_N",
+          "pad_from": [
+            "J12",
+            "A26"
+          ],
+          "pad_to": [
+            "U9002",
+            "H33"
+          ]
+        }
+      },
+      "S03_0_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S03_TX0_P",
+          "pad_from": [
+            "U9002",
+            "A34"
+          ],
+          "pad_to": [
+            "C2017",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S03_TX0_N",
+          "pad_from": [
+            "U9002",
+            "B34"
+          ],
+          "pad_to": [
+            "C2018",
+            "1"
+          ]
+        }
+      },
+      "S03_0_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S01_SSD_RX0_P",
+          "pad_from": [
+            "C2017",
+            "2"
+          ],
+          "pad_to": [
+            "J1",
+            "B18"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S01_SSD_RX0_N",
+          "pad_from": [
+            "C2018",
+            "2"
+          ],
+          "pad_to": [
+            "J1",
+            "B17"
+          ]
+        }
+      },
+      "S03_0_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S01_SW_RX0_P",
+          "pad_from": [
+            "J1",
+            "A18"
+          ],
+          "pad_to": [
+            "U9002",
+            "D34"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S01_SW_RX0_N",
+          "pad_from": [
+            "J1",
+            "A17"
+          ],
+          "pad_to": [
+            "U9002",
+            "E34"
+          ]
+        }
+      },
+      "S03_1_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S03_TX1_P",
+          "pad_from": [
+            "U9002",
+            "A33"
+          ],
+          "pad_to": [
+            "C2019",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S03_TX1_N",
+          "pad_from": [
+            "U9002",
+            "B33"
+          ],
+          "pad_to": [
+            "C2020",
+            "1"
+          ]
+        }
+      },
+      "S03_1_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S01_SSD_RX1_P",
+          "pad_from": [
+            "C2019",
+            "2"
+          ],
+          "pad_to": [
+            "J1",
+            "B21"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S01_SSD_RX1_N",
+          "pad_from": [
+            "C2020",
+            "2"
+          ],
+          "pad_to": [
+            "J1",
+            "B20"
+          ]
+        }
+      },
+      "S03_1_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S01_SW_RX1_P",
+          "pad_from": [
+            "J1",
+            "A21"
+          ],
+          "pad_to": [
+            "U9002",
+            "E33"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S01_SW_RX1_N",
+          "pad_from": [
+            "J1",
+            "A20"
+          ],
+          "pad_to": [
+            "U9002",
+            "F33"
+          ]
+        }
+      },
+      "S03_2_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S03_TX2_P",
+          "pad_from": [
+            "U9002",
+            "A32"
+          ],
+          "pad_to": [
+            "C2021",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S03_TX2_N",
+          "pad_from": [
+            "U9002",
+            "B32"
+          ],
+          "pad_to": [
+            "C2022",
+            "1"
+          ]
+        }
+      },
+      "S03_2_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S01_SSD_RX2_P",
+          "pad_from": [
+            "C2021",
+            "2"
+          ],
+          "pad_to": [
+            "J1",
+            "B24"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S01_SSD_RX2_N",
+          "pad_from": [
+            "C2022",
+            "2"
+          ],
+          "pad_to": [
+            "J1",
+            "B23"
+          ]
+        }
+      },
+      "S03_2_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S01_SW_RX2_P",
+          "pad_from": [
+            "J1",
+            "A24"
+          ],
+          "pad_to": [
+            "U9002",
+            "D32"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S01_SW_RX2_N",
+          "pad_from": [
+            "J1",
+            "A23"
+          ],
+          "pad_to": [
+            "U9002",
+            "E32"
+          ]
+        }
+      },
+      "S03_3_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S03_TX3_P",
+          "pad_from": [
+            "U9002",
+            "A31"
+          ],
+          "pad_to": [
+            "C2023",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S03_TX3_N",
+          "pad_from": [
+            "U9002",
+            "B31"
+          ],
+          "pad_to": [
+            "C2024",
+            "1"
+          ]
+        }
+      },
+      "S03_3_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S01_SSD_RX3_P",
+          "pad_from": [
+            "C2023",
+            "2"
+          ],
+          "pad_to": [
+            "J1",
+            "B27"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S01_SSD_RX3_N",
+          "pad_from": [
+            "C2024",
+            "2"
+          ],
+          "pad_to": [
+            "J1",
+            "B26"
+          ]
+        }
+      },
+      "S03_3_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S01_SW_RX3_P",
+          "pad_from": [
+            "J1",
+            "A27"
+          ],
+          "pad_to": [
+            "U9002",
+            "E31"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S01_SW_RX3_N",
+          "pad_from": [
+            "J1",
+            "A26"
+          ],
+          "pad_to": [
+            "U9002",
+            "F31"
+          ]
+        }
+      },
+      "S04_0_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S04_TX0_P",
+          "pad_from": [
+            "U9002",
+            "A30"
+          ],
+          "pad_to": [
+            "C2025",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S04_TX0_N",
+          "pad_from": [
+            "U9002",
+            "B30"
+          ],
+          "pad_to": [
+            "C2026",
+            "1"
+          ]
+        }
+      },
+      "S04_0_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S02_SSD_RX0_P",
+          "pad_from": [
+            "C2025",
+            "2"
+          ],
+          "pad_to": [
+            "J2",
+            "B18"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S02_SSD_RX0_N",
+          "pad_from": [
+            "C2026",
+            "2"
+          ],
+          "pad_to": [
+            "J2",
+            "B17"
+          ]
+        }
+      },
+      "S04_0_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S02_SW_RX0_P",
+          "pad_from": [
+            "J2",
+            "A18"
+          ],
+          "pad_to": [
+            "U9002",
+            "D30"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S02_SW_RX0_N",
+          "pad_from": [
+            "J2",
+            "A17"
+          ],
+          "pad_to": [
+            "U9002",
+            "E30"
+          ]
+        }
+      },
+      "S04_1_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S04_TX1_P",
+          "pad_from": [
+            "U9002",
+            "A29"
+          ],
+          "pad_to": [
+            "C2027",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S04_TX1_N",
+          "pad_from": [
+            "U9002",
+            "B29"
+          ],
+          "pad_to": [
+            "C2028",
+            "1"
+          ]
+        }
+      },
+      "S04_1_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S02_SSD_RX1_P",
+          "pad_from": [
+            "C2027",
+            "2"
+          ],
+          "pad_to": [
+            "J2",
+            "B21"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S02_SSD_RX1_N",
+          "pad_from": [
+            "C2028",
+            "2"
+          ],
+          "pad_to": [
+            "J2",
+            "B20"
+          ]
+        }
+      },
+      "S04_1_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S02_SW_RX1_P",
+          "pad_from": [
+            "J2",
+            "A21"
+          ],
+          "pad_to": [
+            "U9002",
+            "E29"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S02_SW_RX1_N",
+          "pad_from": [
+            "J2",
+            "A20"
+          ],
+          "pad_to": [
+            "U9002",
+            "F29"
+          ]
+        }
+      },
+      "S04_2_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S04_TX2_P",
+          "pad_from": [
+            "U9002",
+            "A28"
+          ],
+          "pad_to": [
+            "C2029",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S04_TX2_N",
+          "pad_from": [
+            "U9002",
+            "B28"
+          ],
+          "pad_to": [
+            "C2030",
+            "1"
+          ]
+        }
+      },
+      "S04_2_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S02_SSD_RX2_P",
+          "pad_from": [
+            "C2029",
+            "2"
+          ],
+          "pad_to": [
+            "J2",
+            "B24"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S02_SSD_RX2_N",
+          "pad_from": [
+            "C2030",
+            "2"
+          ],
+          "pad_to": [
+            "J2",
+            "B23"
+          ]
+        }
+      },
+      "S04_2_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S02_SW_RX2_P",
+          "pad_from": [
+            "J2",
+            "A24"
+          ],
+          "pad_to": [
+            "U9002",
+            "D28"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S02_SW_RX2_N",
+          "pad_from": [
+            "J2",
+            "A23"
+          ],
+          "pad_to": [
+            "U9002",
+            "E28"
+          ]
+        }
+      },
+      "S04_3_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S04_TX3_P",
+          "pad_from": [
+            "U9002",
+            "A27"
+          ],
+          "pad_to": [
+            "C2031",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S04_TX3_N",
+          "pad_from": [
+            "U9002",
+            "B27"
+          ],
+          "pad_to": [
+            "C2032",
+            "1"
+          ]
+        }
+      },
+      "S04_3_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S02_SSD_RX3_P",
+          "pad_from": [
+            "C2031",
+            "2"
+          ],
+          "pad_to": [
+            "J2",
+            "B27"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S02_SSD_RX3_N",
+          "pad_from": [
+            "C2032",
+            "2"
+          ],
+          "pad_to": [
+            "J2",
+            "B26"
+          ]
+        }
+      },
+      "S04_3_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S02_SW_RX3_P",
+          "pad_from": [
+            "J2",
+            "A27"
+          ],
+          "pad_to": [
+            "U9002",
+            "E27"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S02_SW_RX3_N",
+          "pad_from": [
+            "J2",
+            "A26"
+          ],
+          "pad_to": [
+            "U9002",
+            "F27"
+          ]
+        }
+      },
+      "S05_0_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S05_TX0_P",
+          "pad_from": [
+            "U9002",
+            "A26"
+          ],
+          "pad_to": [
+            "C2033",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S05_TX0_N",
+          "pad_from": [
+            "U9002",
+            "B26"
+          ],
+          "pad_to": [
+            "C2034",
+            "1"
+          ]
+        }
+      },
+      "S05_0_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S03_SSD_RX0_P",
+          "pad_from": [
+            "C2033",
+            "2"
+          ],
+          "pad_to": [
+            "J3",
+            "B18"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S03_SSD_RX0_N",
+          "pad_from": [
+            "C2034",
+            "2"
+          ],
+          "pad_to": [
+            "J3",
+            "B17"
+          ]
+        }
+      },
+      "S05_0_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S03_SW_RX0_P",
+          "pad_from": [
+            "J3",
+            "A18"
+          ],
+          "pad_to": [
+            "U9002",
+            "G26"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S03_SW_RX0_N",
+          "pad_from": [
+            "J3",
+            "A17"
+          ],
+          "pad_to": [
+            "U9002",
+            "H26"
+          ]
+        }
+      },
+      "S05_1_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S05_TX1_P",
+          "pad_from": [
+            "U9002",
+            "B25"
+          ],
+          "pad_to": [
+            "C2035",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S05_TX1_N",
+          "pad_from": [
+            "U9002",
+            "C25"
+          ],
+          "pad_to": [
+            "C2036",
+            "1"
+          ]
+        }
+      },
+      "S05_1_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S03_SSD_RX1_P",
+          "pad_from": [
+            "C2035",
+            "2"
+          ],
+          "pad_to": [
+            "J3",
+            "B21"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S03_SSD_RX1_N",
+          "pad_from": [
+            "C2036",
+            "2"
+          ],
+          "pad_to": [
+            "J3",
+            "B20"
+          ]
+        }
+      },
+      "S05_1_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S03_SW_RX1_P",
+          "pad_from": [
+            "J3",
+            "A21"
+          ],
+          "pad_to": [
+            "U9002",
+            "E25"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S03_SW_RX1_N",
+          "pad_from": [
+            "J3",
+            "A20"
+          ],
+          "pad_to": [
+            "U9002",
+            "F25"
+          ]
+        }
+      },
+      "S05_2_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S05_TX2_P",
+          "pad_from": [
+            "U9002",
+            "A24"
+          ],
+          "pad_to": [
+            "C2037",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S05_TX2_N",
+          "pad_from": [
+            "U9002",
+            "B24"
+          ],
+          "pad_to": [
+            "C2038",
+            "1"
+          ]
+        }
+      },
+      "S05_2_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S03_SSD_RX2_P",
+          "pad_from": [
+            "C2037",
+            "2"
+          ],
+          "pad_to": [
+            "J3",
+            "B24"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S03_SSD_RX2_N",
+          "pad_from": [
+            "C2038",
+            "2"
+          ],
+          "pad_to": [
+            "J3",
+            "B23"
+          ]
+        }
+      },
+      "S05_2_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S03_SW_RX2_P",
+          "pad_from": [
+            "J3",
+            "A24"
+          ],
+          "pad_to": [
+            "U9002",
+            "G24"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S03_SW_RX2_N",
+          "pad_from": [
+            "J3",
+            "A23"
+          ],
+          "pad_to": [
+            "U9002",
+            "H24"
+          ]
+        }
+      },
+      "S05_3_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S05_TX3_P",
+          "pad_from": [
+            "U9002",
+            "B23"
+          ],
+          "pad_to": [
+            "C2039",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S05_TX3_N",
+          "pad_from": [
+            "U9002",
+            "C23"
+          ],
+          "pad_to": [
+            "C2040",
+            "1"
+          ]
+        }
+      },
+      "S05_3_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S03_SSD_RX3_P",
+          "pad_from": [
+            "C2039",
+            "2"
+          ],
+          "pad_to": [
+            "J3",
+            "B27"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S03_SSD_RX3_N",
+          "pad_from": [
+            "C2040",
+            "2"
+          ],
+          "pad_to": [
+            "J3",
+            "B26"
+          ]
+        }
+      },
+      "S05_3_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S03_SW_RX3_P",
+          "pad_from": [
+            "J3",
+            "A27"
+          ],
+          "pad_to": [
+            "U9002",
+            "E23"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S03_SW_RX3_N",
+          "pad_from": [
+            "J3",
+            "A26"
+          ],
+          "pad_to": [
+            "U9002",
+            "F23"
+          ]
+        }
+      },
+      "S06_0_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S06_TX0_P",
+          "pad_from": [
+            "U9002",
+            "A22"
+          ],
+          "pad_to": [
+            "C2041",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S06_TX0_N",
+          "pad_from": [
+            "U9002",
+            "B22"
+          ],
+          "pad_to": [
+            "C2042",
+            "1"
+          ]
+        }
+      },
+      "S06_0_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S04_SSD_RX0_P",
+          "pad_from": [
+            "C2041",
+            "2"
+          ],
+          "pad_to": [
+            "J4",
+            "B18"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S04_SSD_RX0_N",
+          "pad_from": [
+            "C2042",
+            "2"
+          ],
+          "pad_to": [
+            "J4",
+            "B17"
+          ]
+        }
+      },
+      "S06_0_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S04_SW_RX0_P",
+          "pad_from": [
+            "J4",
+            "A18"
+          ],
+          "pad_to": [
+            "U9002",
+            "G22"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S04_SW_RX0_N",
+          "pad_from": [
+            "J4",
+            "A17"
+          ],
+          "pad_to": [
+            "U9002",
+            "H22"
+          ]
+        }
+      },
+      "S06_1_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S06_TX1_P",
+          "pad_from": [
+            "U9002",
+            "B21"
+          ],
+          "pad_to": [
+            "C2043",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S06_TX1_N",
+          "pad_from": [
+            "U9002",
+            "C21"
+          ],
+          "pad_to": [
+            "C2044",
+            "1"
+          ]
+        }
+      },
+      "S06_1_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S04_SSD_RX1_P",
+          "pad_from": [
+            "C2043",
+            "2"
+          ],
+          "pad_to": [
+            "J4",
+            "B21"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S04_SSD_RX1_N",
+          "pad_from": [
+            "C2044",
+            "2"
+          ],
+          "pad_to": [
+            "J4",
+            "B20"
+          ]
+        }
+      },
+      "S06_1_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S04_SW_RX1_P",
+          "pad_from": [
+            "J4",
+            "A21"
+          ],
+          "pad_to": [
+            "U9002",
+            "E21"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S04_SW_RX1_N",
+          "pad_from": [
+            "J4",
+            "A20"
+          ],
+          "pad_to": [
+            "U9002",
+            "F21"
+          ]
+        }
+      },
+      "S06_2_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S06_TX2_P",
+          "pad_from": [
+            "U9002",
+            "A20"
+          ],
+          "pad_to": [
+            "C2045",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S06_TX2_N",
+          "pad_from": [
+            "U9002",
+            "B20"
+          ],
+          "pad_to": [
+            "C2046",
+            "1"
+          ]
+        }
+      },
+      "S06_2_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S04_SSD_RX2_P",
+          "pad_from": [
+            "C2045",
+            "2"
+          ],
+          "pad_to": [
+            "J4",
+            "B24"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S04_SSD_RX2_N",
+          "pad_from": [
+            "C2046",
+            "2"
+          ],
+          "pad_to": [
+            "J4",
+            "B23"
+          ]
+        }
+      },
+      "S06_2_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S04_SW_RX2_P",
+          "pad_from": [
+            "J4",
+            "A24"
+          ],
+          "pad_to": [
+            "U9002",
+            "G20"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S04_SW_RX2_N",
+          "pad_from": [
+            "J4",
+            "A23"
+          ],
+          "pad_to": [
+            "U9002",
+            "H20"
+          ]
+        }
+      },
+      "S06_3_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S06_TX3_P",
+          "pad_from": [
+            "U9002",
+            "B19"
+          ],
+          "pad_to": [
+            "C2047",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S06_TX3_N",
+          "pad_from": [
+            "U9002",
+            "C19"
+          ],
+          "pad_to": [
+            "C2048",
+            "1"
+          ]
+        }
+      },
+      "S06_3_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S04_SSD_RX3_P",
+          "pad_from": [
+            "C2047",
+            "2"
+          ],
+          "pad_to": [
+            "J4",
+            "B27"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S04_SSD_RX3_N",
+          "pad_from": [
+            "C2048",
+            "2"
+          ],
+          "pad_to": [
+            "J4",
+            "B26"
+          ]
+        }
+      },
+      "S06_3_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S04_SW_RX3_P",
+          "pad_from": [
+            "J4",
+            "A27"
+          ],
+          "pad_to": [
+            "U9002",
+            "E19"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S04_SW_RX3_N",
+          "pad_from": [
+            "J4",
+            "A26"
+          ],
+          "pad_to": [
+            "U9002",
+            "F19"
+          ]
+        }
+      },
+      "S07_0_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S07_TX0_P",
+          "pad_from": [
+            "U9002",
+            "A18"
+          ],
+          "pad_to": [
+            "C2049",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S07_TX0_N",
+          "pad_from": [
+            "U9002",
+            "B18"
+          ],
+          "pad_to": [
+            "C2050",
+            "1"
+          ]
+        }
+      },
+      "S07_0_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S05_SSD_RX0_P",
+          "pad_from": [
+            "C2049",
+            "2"
+          ],
+          "pad_to": [
+            "J5",
+            "B18"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S05_SSD_RX0_N",
+          "pad_from": [
+            "C2050",
+            "2"
+          ],
+          "pad_to": [
+            "J5",
+            "B17"
+          ]
+        }
+      },
+      "S07_0_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S05_SW_RX0_P",
+          "pad_from": [
+            "J5",
+            "A18"
+          ],
+          "pad_to": [
+            "U9002",
+            "G18"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S05_SW_RX0_N",
+          "pad_from": [
+            "J5",
+            "A17"
+          ],
+          "pad_to": [
+            "U9002",
+            "H18"
+          ]
+        }
+      },
+      "S07_1_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S07_TX1_P",
+          "pad_from": [
+            "U9002",
+            "B17"
+          ],
+          "pad_to": [
+            "C2051",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S07_TX1_N",
+          "pad_from": [
+            "U9002",
+            "C17"
+          ],
+          "pad_to": [
+            "C2052",
+            "1"
+          ]
+        }
+      },
+      "S07_1_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S05_SSD_RX1_P",
+          "pad_from": [
+            "C2051",
+            "2"
+          ],
+          "pad_to": [
+            "J5",
+            "B21"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S05_SSD_RX1_N",
+          "pad_from": [
+            "C2052",
+            "2"
+          ],
+          "pad_to": [
+            "J5",
+            "B20"
+          ]
+        }
+      },
+      "S07_1_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S05_SW_RX1_P",
+          "pad_from": [
+            "J5",
+            "A21"
+          ],
+          "pad_to": [
+            "U9002",
+            "E17"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S05_SW_RX1_N",
+          "pad_from": [
+            "J5",
+            "A20"
+          ],
+          "pad_to": [
+            "U9002",
+            "F17"
+          ]
+        }
+      },
+      "S07_2_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S07_TX2_P",
+          "pad_from": [
+            "U9002",
+            "A16"
+          ],
+          "pad_to": [
+            "C2053",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S07_TX2_N",
+          "pad_from": [
+            "U9002",
+            "B16"
+          ],
+          "pad_to": [
+            "C2054",
+            "1"
+          ]
+        }
+      },
+      "S07_2_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S05_SSD_RX2_P",
+          "pad_from": [
+            "C2053",
+            "2"
+          ],
+          "pad_to": [
+            "J5",
+            "B24"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S05_SSD_RX2_N",
+          "pad_from": [
+            "C2054",
+            "2"
+          ],
+          "pad_to": [
+            "J5",
+            "B23"
+          ]
+        }
+      },
+      "S07_2_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S05_SW_RX2_P",
+          "pad_from": [
+            "J5",
+            "A24"
+          ],
+          "pad_to": [
+            "U9002",
+            "G16"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S05_SW_RX2_N",
+          "pad_from": [
+            "J5",
+            "A23"
+          ],
+          "pad_to": [
+            "U9002",
+            "H16"
+          ]
+        }
+      },
+      "S07_3_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S07_TX3_P",
+          "pad_from": [
+            "U9002",
+            "B15"
+          ],
+          "pad_to": [
+            "C2055",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S07_TX3_N",
+          "pad_from": [
+            "U9002",
+            "C15"
+          ],
+          "pad_to": [
+            "C2056",
+            "1"
+          ]
+        }
+      },
+      "S07_3_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S05_SSD_RX3_P",
+          "pad_from": [
+            "C2055",
+            "2"
+          ],
+          "pad_to": [
+            "J5",
+            "B27"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S05_SSD_RX3_N",
+          "pad_from": [
+            "C2056",
+            "2"
+          ],
+          "pad_to": [
+            "J5",
+            "B26"
+          ]
+        }
+      },
+      "S07_3_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S05_SW_RX3_P",
+          "pad_from": [
+            "J5",
+            "A27"
+          ],
+          "pad_to": [
+            "U9002",
+            "E15"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S05_SW_RX3_N",
+          "pad_from": [
+            "J5",
+            "A26"
+          ],
+          "pad_to": [
+            "U9002",
+            "F15"
+          ]
+        }
+      },
+      "S08_0_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S08_TX0_P",
+          "pad_from": [
+            "U9002",
+            "A14"
+          ],
+          "pad_to": [
+            "C2057",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S08_TX0_N",
+          "pad_from": [
+            "U9002",
+            "B14"
+          ],
+          "pad_to": [
+            "C2058",
+            "1"
+          ]
+        }
+      },
+      "S08_0_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S06_SSD_RX0_P",
+          "pad_from": [
+            "C2057",
+            "2"
+          ],
+          "pad_to": [
+            "J6",
+            "B18"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S06_SSD_RX0_N",
+          "pad_from": [
+            "C2058",
+            "2"
+          ],
+          "pad_to": [
+            "J6",
+            "B17"
+          ]
+        }
+      },
+      "S08_0_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S06_SW_RX0_P",
+          "pad_from": [
+            "J6",
+            "A18"
+          ],
+          "pad_to": [
+            "U9002",
+            "G14"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S06_SW_RX0_N",
+          "pad_from": [
+            "J6",
+            "A17"
+          ],
+          "pad_to": [
+            "U9002",
+            "H14"
+          ]
+        }
+      },
+      "S08_1_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S08_TX1_P",
+          "pad_from": [
+            "U9002",
+            "B13"
+          ],
+          "pad_to": [
+            "C2059",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S08_TX1_N",
+          "pad_from": [
+            "U9002",
+            "C13"
+          ],
+          "pad_to": [
+            "C2060",
+            "1"
+          ]
+        }
+      },
+      "S08_1_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S06_SSD_RX1_P",
+          "pad_from": [
+            "C2059",
+            "2"
+          ],
+          "pad_to": [
+            "J6",
+            "B21"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S06_SSD_RX1_N",
+          "pad_from": [
+            "C2060",
+            "2"
+          ],
+          "pad_to": [
+            "J6",
+            "B20"
+          ]
+        }
+      },
+      "S08_1_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S06_SW_RX1_P",
+          "pad_from": [
+            "J6",
+            "A21"
+          ],
+          "pad_to": [
+            "U9002",
+            "E13"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S06_SW_RX1_N",
+          "pad_from": [
+            "J6",
+            "A20"
+          ],
+          "pad_to": [
+            "U9002",
+            "F13"
+          ]
+        }
+      },
+      "S08_2_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S08_TX2_P",
+          "pad_from": [
+            "U9002",
+            "A12"
+          ],
+          "pad_to": [
+            "C2061",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S08_TX2_N",
+          "pad_from": [
+            "U9002",
+            "B12"
+          ],
+          "pad_to": [
+            "C2062",
+            "1"
+          ]
+        }
+      },
+      "S08_2_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S06_SSD_RX2_P",
+          "pad_from": [
+            "C2061",
+            "2"
+          ],
+          "pad_to": [
+            "J6",
+            "B24"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S06_SSD_RX2_N",
+          "pad_from": [
+            "C2062",
+            "2"
+          ],
+          "pad_to": [
+            "J6",
+            "B23"
+          ]
+        }
+      },
+      "S08_2_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S06_SW_RX2_P",
+          "pad_from": [
+            "J6",
+            "A24"
+          ],
+          "pad_to": [
+            "U9002",
+            "G12"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S06_SW_RX2_N",
+          "pad_from": [
+            "J6",
+            "A23"
+          ],
+          "pad_to": [
+            "U9002",
+            "H12"
+          ]
+        }
+      },
+      "S08_3_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S08_TX3_P",
+          "pad_from": [
+            "U9002",
+            "B11"
+          ],
+          "pad_to": [
+            "C2063",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S08_TX3_N",
+          "pad_from": [
+            "U9002",
+            "C11"
+          ],
+          "pad_to": [
+            "C2064",
+            "1"
+          ]
+        }
+      },
+      "S08_3_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S06_SSD_RX3_P",
+          "pad_from": [
+            "C2063",
+            "2"
+          ],
+          "pad_to": [
+            "J6",
+            "B27"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S06_SSD_RX3_N",
+          "pad_from": [
+            "C2064",
+            "2"
+          ],
+          "pad_to": [
+            "J6",
+            "B26"
+          ]
+        }
+      },
+      "S08_3_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S06_SW_RX3_P",
+          "pad_from": [
+            "J6",
+            "A27"
+          ],
+          "pad_to": [
+            "U9002",
+            "E11"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S06_SW_RX3_N",
+          "pad_from": [
+            "J6",
+            "A26"
+          ],
+          "pad_to": [
+            "U9002",
+            "F11"
+          ]
+        }
+      },
+      "S09_0_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S09_TX0_P",
+          "pad_from": [
+            "U9002",
+            "A10"
+          ],
+          "pad_to": [
+            "C2065",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S09_TX0_N",
+          "pad_from": [
+            "U9002",
+            "B10"
+          ],
+          "pad_to": [
+            "C2066",
+            "1"
+          ]
+        }
+      },
+      "S09_0_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S07_SSD_RX0_P",
+          "pad_from": [
+            "C2065",
+            "2"
+          ],
+          "pad_to": [
+            "J7",
+            "B18"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S07_SSD_RX0_N",
+          "pad_from": [
+            "C2066",
+            "2"
+          ],
+          "pad_to": [
+            "J7",
+            "B17"
+          ]
+        }
+      },
+      "S09_0_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S07_SW_RX0_P",
+          "pad_from": [
+            "J7",
+            "A18"
+          ],
+          "pad_to": [
+            "U9002",
+            "D10"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S07_SW_RX0_N",
+          "pad_from": [
+            "J7",
+            "A17"
+          ],
+          "pad_to": [
+            "U9002",
+            "E10"
+          ]
+        }
+      },
+      "S09_1_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S09_TX1_P",
+          "pad_from": [
+            "U9002",
+            "A9"
+          ],
+          "pad_to": [
+            "C2067",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S09_TX1_N",
+          "pad_from": [
+            "U9002",
+            "B9"
+          ],
+          "pad_to": [
+            "C2068",
+            "1"
+          ]
+        }
+      },
+      "S09_1_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S07_SSD_RX1_P",
+          "pad_from": [
+            "C2067",
+            "2"
+          ],
+          "pad_to": [
+            "J7",
+            "B21"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S07_SSD_RX1_N",
+          "pad_from": [
+            "C2068",
+            "2"
+          ],
+          "pad_to": [
+            "J7",
+            "B20"
+          ]
+        }
+      },
+      "S09_1_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S07_SW_RX1_P",
+          "pad_from": [
+            "J7",
+            "A21"
+          ],
+          "pad_to": [
+            "U9002",
+            "E9"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S07_SW_RX1_N",
+          "pad_from": [
+            "J7",
+            "A20"
+          ],
+          "pad_to": [
+            "U9002",
+            "F9"
+          ]
+        }
+      },
+      "S09_2_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S09_TX2_P",
+          "pad_from": [
+            "U9002",
+            "A8"
+          ],
+          "pad_to": [
+            "C2069",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S09_TX2_N",
+          "pad_from": [
+            "U9002",
+            "B8"
+          ],
+          "pad_to": [
+            "C2070",
+            "1"
+          ]
+        }
+      },
+      "S09_2_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S07_SSD_RX2_P",
+          "pad_from": [
+            "C2069",
+            "2"
+          ],
+          "pad_to": [
+            "J7",
+            "B24"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S07_SSD_RX2_N",
+          "pad_from": [
+            "C2070",
+            "2"
+          ],
+          "pad_to": [
+            "J7",
+            "B23"
+          ]
+        }
+      },
+      "S09_2_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S07_SW_RX2_P",
+          "pad_from": [
+            "J7",
+            "A24"
+          ],
+          "pad_to": [
+            "U9002",
+            "D8"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S07_SW_RX2_N",
+          "pad_from": [
+            "J7",
+            "A23"
+          ],
+          "pad_to": [
+            "U9002",
+            "E8"
+          ]
+        }
+      },
+      "S09_3_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S09_TX3_P",
+          "pad_from": [
+            "U9002",
+            "A7"
+          ],
+          "pad_to": [
+            "C2071",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S09_TX3_N",
+          "pad_from": [
+            "U9002",
+            "B7"
+          ],
+          "pad_to": [
+            "C2072",
+            "1"
+          ]
+        }
+      },
+      "S09_3_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S07_SSD_RX3_P",
+          "pad_from": [
+            "C2071",
+            "2"
+          ],
+          "pad_to": [
+            "J7",
+            "B27"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S07_SSD_RX3_N",
+          "pad_from": [
+            "C2072",
+            "2"
+          ],
+          "pad_to": [
+            "J7",
+            "B26"
+          ]
+        }
+      },
+      "S09_3_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S07_SW_RX3_P",
+          "pad_from": [
+            "J7",
+            "A27"
+          ],
+          "pad_to": [
+            "U9002",
+            "E7"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S07_SW_RX3_N",
+          "pad_from": [
+            "J7",
+            "A26"
+          ],
+          "pad_to": [
+            "U9002",
+            "F7"
+          ]
+        }
+      },
+      "S10_0_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S10_TX0_P",
+          "pad_from": [
+            "U9002",
+            "A6"
+          ],
+          "pad_to": [
+            "C2073",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S10_TX0_N",
+          "pad_from": [
+            "U9002",
+            "B6"
+          ],
+          "pad_to": [
+            "C2074",
+            "1"
+          ]
+        }
+      },
+      "S10_0_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S08_SSD_RX0_P",
+          "pad_from": [
+            "C2073",
+            "2"
+          ],
+          "pad_to": [
+            "J8",
+            "B18"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S08_SSD_RX0_N",
+          "pad_from": [
+            "C2074",
+            "2"
+          ],
+          "pad_to": [
+            "J8",
+            "B17"
+          ]
+        }
+      },
+      "S10_0_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S08_SW_RX0_P",
+          "pad_from": [
+            "J8",
+            "A18"
+          ],
+          "pad_to": [
+            "U9002",
+            "D6"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S08_SW_RX0_N",
+          "pad_from": [
+            "J8",
+            "A17"
+          ],
+          "pad_to": [
+            "U9002",
+            "E6"
+          ]
+        }
+      },
+      "S10_1_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S10_TX1_P",
+          "pad_from": [
+            "U9002",
+            "A5"
+          ],
+          "pad_to": [
+            "C2075",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S10_TX1_N",
+          "pad_from": [
+            "U9002",
+            "B5"
+          ],
+          "pad_to": [
+            "C2076",
+            "1"
+          ]
+        }
+      },
+      "S10_1_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S08_SSD_RX1_P",
+          "pad_from": [
+            "C2075",
+            "2"
+          ],
+          "pad_to": [
+            "J8",
+            "B21"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S08_SSD_RX1_N",
+          "pad_from": [
+            "C2076",
+            "2"
+          ],
+          "pad_to": [
+            "J8",
+            "B20"
+          ]
+        }
+      },
+      "S10_1_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S08_SW_RX1_P",
+          "pad_from": [
+            "J8",
+            "A21"
+          ],
+          "pad_to": [
+            "U9002",
+            "E5"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S08_SW_RX1_N",
+          "pad_from": [
+            "J8",
+            "A20"
+          ],
+          "pad_to": [
+            "U9002",
+            "F5"
+          ]
+        }
+      },
+      "S10_2_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S10_TX2_P",
+          "pad_from": [
+            "U9002",
+            "A4"
+          ],
+          "pad_to": [
+            "C2077",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S10_TX2_N",
+          "pad_from": [
+            "U9002",
+            "B4"
+          ],
+          "pad_to": [
+            "C2078",
+            "1"
+          ]
+        }
+      },
+      "S10_2_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S08_SSD_RX2_P",
+          "pad_from": [
+            "C2077",
+            "2"
+          ],
+          "pad_to": [
+            "J8",
+            "B24"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S08_SSD_RX2_N",
+          "pad_from": [
+            "C2078",
+            "2"
+          ],
+          "pad_to": [
+            "J8",
+            "B23"
+          ]
+        }
+      },
+      "S10_2_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S08_SW_RX2_P",
+          "pad_from": [
+            "J8",
+            "A24"
+          ],
+          "pad_to": [
+            "U9002",
+            "D4"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S08_SW_RX2_N",
+          "pad_from": [
+            "J8",
+            "A23"
+          ],
+          "pad_to": [
+            "U9002",
+            "E4"
+          ]
+        }
+      },
+      "S10_3_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S10_TX3_P",
+          "pad_from": [
+            "U9002",
+            "A3"
+          ],
+          "pad_to": [
+            "C2079",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S10_TX3_N",
+          "pad_from": [
+            "U9002",
+            "B3"
+          ],
+          "pad_to": [
+            "C2080",
+            "1"
+          ]
+        }
+      },
+      "S10_3_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S08_SSD_RX3_P",
+          "pad_from": [
+            "C2079",
+            "2"
+          ],
+          "pad_to": [
+            "J8",
+            "B27"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S08_SSD_RX3_N",
+          "pad_from": [
+            "C2080",
+            "2"
+          ],
+          "pad_to": [
+            "J8",
+            "B26"
+          ]
+        }
+      },
+      "S10_3_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S08_SW_RX3_P",
+          "pad_from": [
+            "J8",
+            "A27"
+          ],
+          "pad_to": [
+            "U9002",
+            "E3"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S08_SW_RX3_N",
+          "pad_from": [
+            "J8",
+            "A26"
+          ],
+          "pad_to": [
+            "U9002",
+            "F3"
+          ]
+        }
+      },
+      "S11_0_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S11_TX0_P",
+          "pad_from": [
+            "U9002",
+            "H1"
+          ],
+          "pad_to": [
+            "C2081",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S11_TX0_N",
+          "pad_from": [
+            "U9002",
+            "H2"
+          ],
+          "pad_to": [
+            "C2082",
+            "1"
+          ]
+        }
+      },
+      "S11_0_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S09_SSD_RX0_P",
+          "pad_from": [
+            "C2081",
+            "2"
+          ],
+          "pad_to": [
+            "J9",
+            "B18"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S09_SSD_RX0_N",
+          "pad_from": [
+            "C2082",
+            "2"
+          ],
+          "pad_to": [
+            "J9",
+            "B17"
+          ]
+        }
+      },
+      "S11_0_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S09_SW_RX0_P",
+          "pad_from": [
+            "J9",
+            "A18"
+          ],
+          "pad_to": [
+            "U9002",
+            "H4"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S09_SW_RX0_N",
+          "pad_from": [
+            "J9",
+            "A17"
+          ],
+          "pad_to": [
+            "U9002",
+            "H5"
+          ]
+        }
+      },
+      "S11_1_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S11_TX1_P",
+          "pad_from": [
+            "U9002",
+            "J1"
+          ],
+          "pad_to": [
+            "C2083",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S11_TX1_N",
+          "pad_from": [
+            "U9002",
+            "J2"
+          ],
+          "pad_to": [
+            "C2084",
+            "1"
+          ]
+        }
+      },
+      "S11_1_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S09_SSD_RX1_P",
+          "pad_from": [
+            "C2083",
+            "2"
+          ],
+          "pad_to": [
+            "J9",
+            "B21"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S09_SSD_RX1_N",
+          "pad_from": [
+            "C2084",
+            "2"
+          ],
+          "pad_to": [
+            "J9",
+            "B20"
+          ]
+        }
+      },
+      "S11_1_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S09_SW_RX1_P",
+          "pad_from": [
+            "J9",
+            "A21"
+          ],
+          "pad_to": [
+            "U9002",
+            "J5"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S09_SW_RX1_N",
+          "pad_from": [
+            "J9",
+            "A20"
+          ],
+          "pad_to": [
+            "U9002",
+            "J6"
+          ]
+        }
+      },
+      "S11_2_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S11_TX2_P",
+          "pad_from": [
+            "U9002",
+            "K1"
+          ],
+          "pad_to": [
+            "C2085",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S11_TX2_N",
+          "pad_from": [
+            "U9002",
+            "K2"
+          ],
+          "pad_to": [
+            "C2086",
+            "1"
+          ]
+        }
+      },
+      "S11_2_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S09_SSD_RX2_P",
+          "pad_from": [
+            "C2085",
+            "2"
+          ],
+          "pad_to": [
+            "J9",
+            "B24"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S09_SSD_RX2_N",
+          "pad_from": [
+            "C2086",
+            "2"
+          ],
+          "pad_to": [
+            "J9",
+            "B23"
+          ]
+        }
+      },
+      "S11_2_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S09_SW_RX2_P",
+          "pad_from": [
+            "J9",
+            "A24"
+          ],
+          "pad_to": [
+            "U9002",
+            "K4"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S09_SW_RX2_N",
+          "pad_from": [
+            "J9",
+            "A23"
+          ],
+          "pad_to": [
+            "U9002",
+            "K5"
+          ]
+        }
+      },
+      "S11_3_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S11_TX3_P",
+          "pad_from": [
+            "U9002",
+            "L1"
+          ],
+          "pad_to": [
+            "C2087",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S11_TX3_N",
+          "pad_from": [
+            "U9002",
+            "L2"
+          ],
+          "pad_to": [
+            "C2088",
+            "1"
+          ]
+        }
+      },
+      "S11_3_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S09_SSD_RX3_P",
+          "pad_from": [
+            "C2087",
+            "2"
+          ],
+          "pad_to": [
+            "J9",
+            "B27"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S09_SSD_RX3_N",
+          "pad_from": [
+            "C2088",
+            "2"
+          ],
+          "pad_to": [
+            "J9",
+            "B26"
+          ]
+        }
+      },
+      "S11_3_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S09_SW_RX3_P",
+          "pad_from": [
+            "J9",
+            "A27"
+          ],
+          "pad_to": [
+            "U9002",
+            "L5"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S09_SW_RX3_N",
+          "pad_from": [
+            "J9",
+            "A26"
+          ],
+          "pad_to": [
+            "U9002",
+            "L6"
+          ]
+        }
+      },
+      "S12_0_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S12_TX0_P",
+          "pad_from": [
+            "U9002",
+            "M1"
+          ],
+          "pad_to": [
+            "C2089",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S12_TX0_N",
+          "pad_from": [
+            "U9002",
+            "M2"
+          ],
+          "pad_to": [
+            "C2090",
+            "1"
+          ]
+        }
+      },
+      "S12_0_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S10_SSD_RX0_P",
+          "pad_from": [
+            "C2089",
+            "2"
+          ],
+          "pad_to": [
+            "J10",
+            "B18"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S10_SSD_RX0_N",
+          "pad_from": [
+            "C2090",
+            "2"
+          ],
+          "pad_to": [
+            "J10",
+            "B17"
+          ]
+        }
+      },
+      "S12_0_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S10_SW_RX0_P",
+          "pad_from": [
+            "J10",
+            "A18"
+          ],
+          "pad_to": [
+            "U9002",
+            "M4"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S10_SW_RX0_N",
+          "pad_from": [
+            "J10",
+            "A17"
+          ],
+          "pad_to": [
+            "U9002",
+            "M5"
+          ]
+        }
+      },
+      "S12_1_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S12_TX1_P",
+          "pad_from": [
+            "U9002",
+            "N1"
+          ],
+          "pad_to": [
+            "C2091",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S12_TX1_N",
+          "pad_from": [
+            "U9002",
+            "N2"
+          ],
+          "pad_to": [
+            "C2092",
+            "1"
+          ]
+        }
+      },
+      "S12_1_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S10_SSD_RX1_P",
+          "pad_from": [
+            "C2091",
+            "2"
+          ],
+          "pad_to": [
+            "J10",
+            "B21"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S10_SSD_RX1_N",
+          "pad_from": [
+            "C2092",
+            "2"
+          ],
+          "pad_to": [
+            "J10",
+            "B20"
+          ]
+        }
+      },
+      "S12_1_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S10_SW_RX1_P",
+          "pad_from": [
+            "J10",
+            "A21"
+          ],
+          "pad_to": [
+            "U9002",
+            "N5"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S10_SW_RX1_N",
+          "pad_from": [
+            "J10",
+            "A20"
+          ],
+          "pad_to": [
+            "U9002",
+            "N6"
+          ]
+        }
+      },
+      "S12_2_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S12_TX2_P",
+          "pad_from": [
+            "U9002",
+            "P1"
+          ],
+          "pad_to": [
+            "C2093",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S12_TX2_N",
+          "pad_from": [
+            "U9002",
+            "P2"
+          ],
+          "pad_to": [
+            "C2094",
+            "1"
+          ]
+        }
+      },
+      "S12_2_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S10_SSD_RX2_P",
+          "pad_from": [
+            "C2093",
+            "2"
+          ],
+          "pad_to": [
+            "J10",
+            "B24"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S10_SSD_RX2_N",
+          "pad_from": [
+            "C2094",
+            "2"
+          ],
+          "pad_to": [
+            "J10",
+            "B23"
+          ]
+        }
+      },
+      "S12_2_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S10_SW_RX2_P",
+          "pad_from": [
+            "J10",
+            "A24"
+          ],
+          "pad_to": [
+            "U9002",
+            "P4"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S10_SW_RX2_N",
+          "pad_from": [
+            "J10",
+            "A23"
+          ],
+          "pad_to": [
+            "U9002",
+            "P5"
+          ]
+        }
+      },
+      "S12_3_SW_TX_TX": {
+        "P": {
+          "closed": true,
+          "net": "/PEX/S12_TX3_P",
+          "pad_from": [
+            "U9002",
+            "R1"
+          ],
+          "pad_to": [
+            "C2095",
+            "1"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/PEX/S12_TX3_N",
+          "pad_from": [
+            "U9002",
+            "R2"
+          ],
+          "pad_to": [
+            "C2096",
+            "1"
+          ]
+        }
+      },
+      "S12_3_SW_TX_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S10_SSD_RX3_P",
+          "pad_from": [
+            "C2095",
+            "2"
+          ],
+          "pad_to": [
+            "J10",
+            "B27"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S10_SSD_RX3_N",
+          "pad_from": [
+            "C2096",
+            "2"
+          ],
+          "pad_to": [
+            "J10",
+            "B26"
+          ]
+        }
+      },
+      "S12_3_SW_RX": {
+        "P": {
+          "closed": true,
+          "net": "/S10_SW_RX3_P",
+          "pad_from": [
+            "J10",
+            "A27"
+          ],
+          "pad_to": [
+            "U9002",
+            "R5"
+          ]
+        },
+        "N": {
+          "closed": true,
+          "net": "/S10_SW_RX3_N",
+          "pad_from": [
+            "J10",
+            "A26"
+          ],
+          "pad_to": [
+            "U9002",
+            "R6"
+          ]
+        }
+      }
+    }
+  },
+  "host_support": {
+    "added": {
+      "U1102": {
+        "board_reference": "U9301",
+        "position_mm": [
+          93.0,
+          8.0
+        ],
+        "source_part": "FLASH WINBOND W25Q80EWUXIE//8MBIT USON-8",
+        "value": "8MBIT USON-8"
+      },
+      "U1104": {
+        "board_reference": "U9302",
+        "position_mm": [
+          91.5,
+          12.5
+        ],
+        "source_part": "LOGIC 74LVC1G08GM SOT886//PHILIPS",
+        "value": "PHILIPS"
+      },
+      "ERN1302": {
+        "board_reference": "RN9303",
+        "position_mm": [
+          80.5,
+          23.5
+        ],
+        "source_part": "RES A 0 OHM (0603) JUMP 2R4P//RALEC/RTA03-2D000JTP",
+        "value": "A Ω"
+      },
+      "X1101": {
+        "board_reference": "X9304",
+        "position_mm": [
+          79.5,
+          3.0
+        ],
+        "source_part": "XTAL 25MHZ 20PF/20PPM 2.0*1.6//TXC/7R25000001 SMD",
+        "value": "7R25000001 SMD"
+      },
+      "C1101": {
+        "board_reference": "C9305",
+        "position_mm": [
+          79.5,
+          12.5
+        ],
+        "source_part": "MLCC 0.22UF/6.3V (0201)X5R 20%//MURATA/GRM033R60J224M",
+        "value": "0.22UF/6.3V"
+      },
+      "C1102": {
+        "board_reference": "C9306",
+        "position_mm": [
+          79.5,
+          13.5
+        ],
+        "source_part": "MLCC 0.22UF/6.3V (0201)X5R 20%//MURATA/GRM033R60J224M",
+        "value": "0.22UF/6.3V"
+      },
+      "C1103": {
+        "board_reference": "C9307",
+        "position_mm": [
+          79.5,
+          14.5
+        ],
+        "source_part": "MLCC 0.22UF/6.3V (0201)X5R 20%//MURATA/GRM033R60J224M",
+        "value": "0.22UF/6.3V"
+      },
+      "C1104": {
+        "board_reference": "C9308",
+        "position_mm": [
+          79.5,
+          15.5
+        ],
+        "source_part": "MLCC 0.22UF/6.3V (0201)X5R 20%//MURATA/GRM033R60J224M",
+        "value": "0.22UF/6.3V"
+      },
+      "C1105": {
+        "board_reference": "C9309",
+        "position_mm": [
+          79.5,
+          16.5
+        ],
+        "source_part": "MLCC 0.22UF/6.3V (0201)X5R 20%//MURATA/GRM033R60J224M",
+        "value": "0.22UF/6.3V"
+      },
+      "C1106": {
+        "board_reference": "C9310",
+        "position_mm": [
+          81.5,
+          12.5
+        ],
+        "source_part": "MLCC 0.22UF/6.3V (0201)X5R 20%//MURATA/GRM033R60J224M",
+        "value": "0.22UF/6.3V"
+      },
+      "C1107": {
+        "board_reference": "C9311",
+        "position_mm": [
+          81.5,
+          13.5
+        ],
+        "source_part": "MLCC 0.22UF/6.3V (0201)X5R 20%//MURATA/GRM033R60J224M",
+        "value": "0.22UF/6.3V"
+      },
+      "C1108": {
+        "board_reference": "C9312",
+        "position_mm": [
+          81.5,
+          14.5
+        ],
+        "source_part": "MLCC 0.22UF/6.3V (0201)X5R 20%//MURATA/GRM033R60J224M",
+        "value": "0.22UF/6.3V"
+      },
+      "C1109": {
+        "board_reference": "C9313",
+        "position_mm": [
+          93.0,
+          6.0
+        ],
+        "source_part": "MLCC 2.2UF/6.3V (0201) X5R 20%//MURATA/GRM033R60J225ME47D",
+        "value": "2.2UF/6.3V"
+      },
+      "C1110": {
+        "board_reference": "C9314",
+        "position_mm": [
+          82.5,
+          11.0
+        ],
+        "source_part": "MLCC 2.2UF/6.3V (0402) X5R W05//MURATA/GRM155R60J225ME15 20%",
+        "value": "2.2UF/6.3V"
+      },
+      "C1111": {
+        "board_reference": "C9315",
+        "position_mm": [
+          83.5,
+          12.5
+        ],
+        "source_part": "MLCC 18PF/25V (0201) NPO 5%//TAIYO/TMK063CH180JT",
+        "value": "18PF/25V"
+      },
+      "C1112": {
+        "board_reference": "C9316",
+        "position_mm": [
+          82.0,
+          16.0
+        ],
+        "source_part": "MLCC 22UF/6.3V (0603)X5R W2//MURATA/GRM188R60J226MEA0D 20%",
+        "value": "22UF/6.3V"
+      },
+      "C1113": {
+        "board_reference": "C9317",
+        "position_mm": [
+          84.0,
+          14.0
+        ],
+        "source_part": "MLCC 22UF/6.3V (0603)X5R W2//MURATA/GRM188R60J226MEA0D 20%",
+        "value": "22UF/6.3V"
+      },
+      "C1114": {
+        "board_reference": "C9318",
+        "position_mm": [
+          85.5,
+          11.0
+        ],
+        "source_part": "MLCC 22UF/6.3V (0603)X5R W2//MURATA/GRM188R60J226MEA0D 20%",
+        "value": "22UF/6.3V"
+      },
+      "C1115": {
+        "board_reference": "C9319",
+        "position_mm": [
+          80.0,
+          18.0
+        ],
+        "source_part": "MLCC 22UF/6.3V (0603)X5R W2//MURATA/GRM188R60J226MEA0D 20%",
+        "value": "22UF/6.3V"
+      },
+      "C1116": {
+        "board_reference": "C9320",
+        "position_mm": [
+          83.0,
+          17.5
+        ],
+        "source_part": "MLCC 2.2UF/6.3V (0402) X5R W05//MURATA/GRM155R60J225ME15 20%",
+        "value": "2.2UF/6.3V"
+      },
+      "C1117": {
+        "board_reference": "C9321",
+        "position_mm": [
+          79.5,
+          19.5
+        ],
+        "source_part": "MLCC 2.2UF/6.3V (0402) X5R W05//MURATA/GRM155R60J225ME15 20%",
+        "value": "2.2UF/6.3V"
+      },
+      "C1130": {
+        "board_reference": "C9322",
+        "position_mm": [
+          83.5,
+          19.0
+        ],
+        "source_part": "MLCC 22UF/6.3V (0603)X5R W2//MURATA/GRM188R60J226MEA0D 20%",
+        "value": "22UF/6.3V"
+      },
+      "C1131": {
+        "board_reference": "C9323",
+        "position_mm": [
+          80.0,
+          21.0
+        ],
+        "source_part": "MLCC 22UF/6.3V (0603)X5R W2//MURATA/GRM188R60J226MEA0D 20%",
+        "value": "22UF/6.3V"
+      },
+      "C1132": {
+        "board_reference": "C9324",
+        "position_mm": [
+          76.0,
+          3.5
+        ],
+        "source_part": "MLCC 22UF/6.3V (0603)X5R W2//MURATA/GRM188R60J226MEA0D 20%",
+        "value": "22UF/6.3V"
+      },
+      "C1133": {
+        "board_reference": "C9325",
+        "position_mm": [
+          89.0,
+          10.5
+        ],
+        "source_part": "MLCC 22UF/6.3V (0603)X5R W2//MURATA/GRM188R60J226MEA0D 20%",
+        "value": "22UF/6.3V"
+      },
+      "C1134": {
+        "board_reference": "C9326",
+        "position_mm": [
+          83.5,
+          21.0
+        ],
+        "source_part": "MLCC 22UF/6.3V (0603)X5R W2//MURATA/GRM188R60J226MEA0D 20%",
+        "value": "22UF/6.3V"
+      },
+      "C1135": {
+        "board_reference": "C9327",
+        "position_mm": [
+          76.0,
+          1.5
+        ],
+        "source_part": "MLCC 22UF/6.3V (0603)X5R W2//MURATA/GRM188R60J226MEA0D 20%",
+        "value": "22UF/6.3V"
+      },
+      "C1136": {
+        "board_reference": "C9328",
+        "position_mm": [
+          83.5,
+          22.5
+        ],
+        "source_part": "MLCC 2.2UF/6.3V (0402) X5R W05//MURATA/GRM155R60J225ME15 20%",
+        "value": "2.2UF/6.3V"
+      },
+      "C1137": {
+        "board_reference": "C9329",
+        "position_mm": [
+          91.5,
+          14.5
+        ],
+        "source_part": "MLCC 2.2UF/6.3V (0402) X5R W05//MURATA/GRM155R60J225ME15 20%",
+        "value": "2.2UF/6.3V"
+      },
+      "C1138": {
+        "board_reference": "C9330",
+        "position_mm": [
+          90.5,
+          6.0
+        ],
+        "source_part": "MLCC 2.2UF/6.3V (0402) X5R W05//MURATA/GRM155R60J225ME15 20%",
+        "value": "2.2UF/6.3V"
+      },
+      "C1139": {
+        "board_reference": "C9331",
+        "position_mm": [
+          84.5,
+          15.5
+        ],
+        "source_part": "MLCC 18PF/25V (0201) NPO 5%//TAIYO/TMK063CH180JT",
+        "value": "18PF/25V"
+      },
+      "C1151": {
+        "board_reference": "C9332",
+        "position_mm": [
+          79.5,
+          1.0
+        ],
+        "source_part": "MLCC 22PF/25V (0201) NPO 5%//TAIYO/TMK063CH220JT-F",
+        "value": "22PF/25V"
+      },
+      "C1152": {
+        "board_reference": "C9333",
+        "position_mm": [
+          82.0,
+          3.0
+        ],
+        "source_part": "MLCC 22PF/25V (0201) NPO 5%//TAIYO/TMK063CH220JT-F",
+        "value": "22PF/25V"
+      },
+      "C1161": {
+        "board_reference": "C9334",
+        "position_mm": [
+          91.5,
+          10.5
+        ],
+        "source_part": "MLCC 330PF/16V (0201) X7R 10%//MURATA/GRM033R71C331KA01D",
+        "value": "330PF/16V"
+      },
+      "C1181": {
+        "board_reference": "C9335",
+        "position_mm": [
+          91.5,
+          16.0
+        ],
+        "source_part": "MLCC 100PF/25V (0201) NP0 5%//DARFON/C0603NP0101JFT",
+        "value": "100PF/25V"
+      },
+      "C1182": {
+        "board_reference": "C9336",
+        "position_mm": [
+          93.5,
+          12.5
+        ],
+        "source_part": "MLCC 100PF/25V (0201) NP0 5%//DARFON/C0603NP0101JFT",
+        "value": "100PF/25V"
+      },
+      "C1301": {
+        "board_reference": "C9337",
+        "position_mm": [
+          83.0,
+          24.0
+        ],
+        "source_part": "MLCC 0.22UF/25V (0201) X5R 10%//MURATA/GRM033R61E224KE01D",
+        "value": "0.22UF/25V"
+      },
+      "C1302": {
+        "board_reference": "C9338",
+        "position_mm": [
+          85.0,
+          24.0
+        ],
+        "source_part": "MLCC 0.22UF/25V (0201) X5R 10%//MURATA/GRM033R61E224KE01D",
+        "value": "0.22UF/25V"
+      },
+      "C1303": {
+        "board_reference": "C9339",
+        "position_mm": [
+          83.0,
+          25.0
+        ],
+        "source_part": "MLCC 0.22UF/25V (0201) X5R 10%//MURATA/GRM033R61E224KE01D",
+        "value": "0.22UF/25V"
+      },
+      "C1304": {
+        "board_reference": "C9340",
+        "position_mm": [
+          81.0,
+          25.5
+        ],
+        "source_part": "MLCC 0.22UF/25V (0201) X5R 10%//MURATA/GRM033R61E224KE01D",
+        "value": "0.22UF/25V"
+      },
+      "C1308": {
+        "board_reference": "C9341",
+        "position_mm": [
+          78.5,
+          25.5
+        ],
+        "source_part": "MLCC 10UF/25V (0603) X5R W2//MURATA/GRM188R61E106MA73D 20%",
+        "value": "10UF/25V"
+      },
+      "C1311": {
+        "board_reference": "C9342",
+        "position_mm": [
+          83.0,
+          26.0
+        ],
+        "source_part": "MLCC 0.33UF/25V (0201) X5R 10%//MURATA/GRM033R61E334KE15D",
+        "value": "0.33UF/25V"
+      },
+      "C1312": {
+        "board_reference": "C9343",
+        "position_mm": [
+          85.0,
+          25.0
+        ],
+        "source_part": "MLCC 0.33UF/25V (0201) X5R 10%//MURATA/GRM033R61E334KE15D",
+        "value": "0.33UF/25V"
+      },
+      "C1313": {
+        "board_reference": "C9344",
+        "position_mm": [
+          81.0,
+          26.5
+        ],
+        "source_part": "MLCC 0.33UF/25V (0201) X5R 10%//MURATA/GRM033R61E334KE15D",
+        "value": "0.33UF/25V"
+      },
+      "C1314": {
+        "board_reference": "C9345",
+        "position_mm": [
+          85.0,
+          26.0
+        ],
+        "source_part": "MLCC 0.33UF/25V (0201) X5R 10%//MURATA/GRM033R61E334KE15D",
+        "value": "0.33UF/25V"
+      },
+      "C4620": {
+        "board_reference": "C9346",
+        "position_mm": [
+          78.5,
+          27.5
+        ],
+        "source_part": "MLCC 1UF/25V (0603) X7R W1//MURATA/GRM188R71E105KA12D 10%",
+        "value": "1UF/25V"
+      },
+      "C4640": {
+        "board_reference": "C9347",
+        "position_mm": [
+          81.5,
+          28.0
+        ],
+        "source_part": "MLCC 330PF/50V (0402) X7R W05//TAIYO/UMK105BJ331KV-F <G> 10%",
+        "value": "330PF/50V"
+      },
+      "C4641": {
+        "board_reference": "C9348",
+        "position_mm": [
+          75.5,
+          25.0
+        ],
+        "source_part": "MLCC 330PF/50V (0402) X7R W05//TAIYO/UMK105BJ331KV-F <G> 10%",
+        "value": "330PF/50V"
+      },
+      "L1301": {
+        "board_reference": "L9351",
+        "position_mm": [
+          84.5,
+          27.5
+        ],
+        "source_part": "FERRITE BEAD (0603) 26OHM/6A//MURATA/BLM18SG260TN1D",
+        "value": "BLM18SG260TN1D"
+      },
+      "R1105": {
+        "board_reference": "R9352",
+        "position_mm": [
+          93.5,
+          10.0
+        ],
+        "source_part": "RES 10K OHM 1/20W (0201) 1%//RALEC/RTT011002FTH",
+        "value": "10K Ω"
+      },
+      "R1107": {
+        "board_reference": "R9353",
+        "position_mm": [
+          95.0,
+          6.0
+        ],
+        "source_part": "RES 2.2K OHM 1/20W (0201) 1%//TA-I/RM02FTN2201",
+        "value": "2.2K Ω"
+      },
+      "R1108": {
+        "board_reference": "R9354",
+        "position_mm": [
+          93.0,
+          5.0
+        ],
+        "source_part": "RES 2.2K OHM 1/20W (0201) 1%//TA-I/RM02FTN2201",
+        "value": "2.2K Ω"
+      },
+      "R1109": {
+        "board_reference": "R9355",
+        "position_mm": [
+          96.5,
+          8.0
+        ],
+        "source_part": "RES 3.32K OHM 1/16W (0402) 1%//TA-I/RM04FTN3321",
+        "value": "3.32K Ω"
+      },
+      "R1110": {
+        "board_reference": "R9356",
+        "position_mm": [
+          93.5,
+          11.5
+        ],
+        "source_part": "RES 2.2K OHM 1/20W (0201) 1%//TA-I/RM02FTN2201",
+        "value": "2.2K Ω"
+      },
+      "R1122": {
+        "board_reference": "R9357",
+        "position_mm": [
+          93.5,
+          13.5
+        ],
+        "source_part": "RES 2.2K OHM 1/20W (0201) 1%//TA-I/RM02FTN2201",
+        "value": "2.2K Ω"
+      },
+      "R1123": {
+        "board_reference": "R9358",
+        "position_mm": [
+          91.5,
+          17.0
+        ],
+        "source_part": "RES 10K OHM 1/20W (0201) 1%//RALEC/RTT011002FTH",
+        "value": "10K Ω"
+      },
+      "R1124": {
+        "board_reference": "R9359",
+        "position_mm": [
+          93.5,
+          14.5
+        ],
+        "source_part": "RES 2.2K OHM 1/20W (0201) 1%//TA-I/RM02FTN2201",
+        "value": "2.2K Ω"
+      },
+      "R1141": {
+        "board_reference": "R9360",
+        "position_mm": [
+          93.5,
+          15.5
+        ],
+        "source_part": "RES 100K OHM 1/20W (0201)1%//RALEC/RTT011003FTH",
+        "value": "100K Ω"
+      },
+      "R1151": {
+        "board_reference": "R9361",
+        "position_mm": [
+          82.0,
+          2.0
+        ],
+        "source_part": "RES 0 OHM 1/20W (0201) JUMP//RALEC/RTT01000JTH",
+        "value": "0 Ω"
+      },
+      "R1152": {
+        "board_reference": "R9362",
+        "position_mm": [
+          82.0,
+          4.0
+        ],
+        "source_part": "RES 0 OHM 1/20W (0201) JUMP//RALEC/RTT01000JTH",
+        "value": "0 Ω"
+      },
+      "R1181": {
+        "board_reference": "R9363",
+        "position_mm": [
+          81.5,
+          1.0
+        ],
+        "source_part": "",
+        "value": "SOURCE FIELD TBD"
+      },
+      "R1182": {
+        "board_reference": "R9364",
+        "position_mm": [
+          76.0,
+          26.5
+        ],
+        "source_part": "",
+        "value": "SOURCE FIELD TBD"
+      },
+      "R1183": {
+        "board_reference": "R9365",
+        "position_mm": [
+          76.0,
+          27.5
+        ],
+        "source_part": "RES 0 OHM 1/20W (0201) JUMP//RALEC/RTT01000JTH",
+        "value": "0 Ω"
+      },
+      "R1184": {
+        "board_reference": "R9366",
+        "position_mm": [
+          76.0,
+          28.5
+        ],
+        "source_part": "RES 0 OHM 1/20W (0201) JUMP//RALEC/RTT01000JTH",
+        "value": "0 Ω"
+      },
+      "R1301": {
+        "board_reference": "R9367",
+        "position_mm": [
+          91.5,
+          18.0
+        ],
+        "source_part": "RES 2.2 OHM 1/20W (0201) 5%//RALEC/RTT012R2JTH",
+        "value": "2.2 Ω"
+      },
+      "R1302": {
+        "board_reference": "R9368",
+        "position_mm": [
+          87.0,
+          25.0
+        ],
+        "source_part": "RES 2.2 OHM 1/20W (0201) 5%//RALEC/RTT012R2JTH",
+        "value": "2.2 Ω"
+      },
+      "R1303": {
+        "board_reference": "R9369",
+        "position_mm": [
+          87.0,
+          26.0
+        ],
+        "source_part": "RES 2.2 OHM 1/20W (0201) 5%//RALEC/RTT012R2JTH",
+        "value": "2.2 Ω"
+      },
+      "R1304": {
+        "board_reference": "R9370",
+        "position_mm": [
+          91.5,
+          19.0
+        ],
+        "source_part": "RES 220K OHM 1/20W (0201) 5%//TA-I/RM02JTN224",
+        "value": "VALUE TBD"
+      },
+      "R1311": {
+        "board_reference": "R9371",
+        "position_mm": [
+          89.0,
+          25.0
+        ],
+        "source_part": "RES 2.2 OHM 1/20W (0201) 5%//RALEC/RTT012R2JTH",
+        "value": "2.2 Ω"
+      },
+      "R1312": {
+        "board_reference": "R9372",
+        "position_mm": [
+          79.5,
+          29.0
+        ],
+        "source_part": "RES 2.2 OHM 1/20W (0201) 5%//RALEC/RTT012R2JTH",
+        "value": "2.2 Ω"
+      },
+      "R1313": {
+        "board_reference": "R9373",
+        "position_mm": [
+          91.5,
+          20.0
+        ],
+        "source_part": "RES 2.2 OHM 1/20W (0201) 5%//RALEC/RTT012R2JTH",
+        "value": "2.2 Ω"
+      },
+      "R1314": {
+        "board_reference": "R9374",
+        "position_mm": [
+          87.0,
+          27.0
+        ],
+        "source_part": "RES 2.2 OHM 1/20W (0201) 5%//RALEC/RTT012R2JTH",
+        "value": "2.2 Ω"
+      },
+      "R2501": {
+        "board_reference": "R9375",
+        "position_mm": [
+          93.5,
+          16.5
+        ],
+        "source_part": "RES 0 OHM 1/20W (0201) JUMP//RALEC/RTT01000JTH",
+        "value": "0 Ω"
+      },
+      "R4680": {
+        "board_reference": "R9376",
+        "position_mm": [
+          91.5,
+          21.0
+        ],
+        "source_part": "RES 0 OHM 1/20W (0201) JUMP//RALEC/RTT01000JTH",
+        "value": "0 Ω"
+      },
+      "R4681": {
+        "board_reference": "R9377",
+        "position_mm": [
+          91.0,
+          23.0
+        ],
+        "source_part": "RES 0 OHM 1/20W (0201) JUMP//RALEC/RTT01000JTH",
+        "value": "0 Ω"
+      }
+    },
+    "unavailable": {
+      "D1301": "Stock footprint unavailable: Package_SON:Texas_X2SON-2_1x0.6mm_P0.65mm",
+      "L1102": "Stock footprint unavailable: Inductor_SMD:L_0806_2016Metric"
+    },
+    "verified_original_pins": 156,
+    "low_speed_connections": [
+      {
+        "signal": "A_BSBU1",
+        "from": "R9365.1",
+        "to": "U9011.M10"
+      },
+      {
+        "signal": "RT0_HOLD#",
+        "from": "R9356.1",
+        "to": "U9301.7"
+      },
+      {
+        "signal": "RT0_WP#",
+        "from": "U9301.3",
+        "to": "R9355.1"
+      },
+      {
+        "signal": "TBT0_SBU1_PDMUXOUT",
+        "from": "J402.B8",
+        "to": "R9376.2"
+      },
+      {
+        "signal": "TBT0_SBU1_PDMUXOUT_R",
+        "from": "U9012.38",
+        "to": "R9376.1"
+      },
+      {
+        "signal": "TBT0_SBU2_PDMUXOUT_R",
+        "from": "U9012.37",
+        "to": "R9377.1"
+      },
+      {
+        "signal": "TBT_I2C_INT#",
+        "from": "U9011.A10",
+        "to": "R9359.1"
+      },
+      {
+        "signal": "X_25M_RT0_C_IN",
+        "from": "X9304.1",
+        "to": "R9361.2"
+      },
+      {
+        "signal": "X_25M_RT0_OUT",
+        "from": "U9011.M9",
+        "to": "R9362.1"
+      }
+    ],
+    "low_speed_connections_pending": [
+      {
+        "signal": "A_BSBU2",
+        "reason": "No clear back copper path",
+        "endpoints_left": 1
+      },
+      {
+        "signal": "N33304300",
+        "reason": "Only one installed endpoint"
+      },
+      {
+        "signal": "PDA_I2C3_IRQ#",
+        "reason": "Only one installed endpoint"
+      },
+      {
+        "signal": "PDA_I2C3_SCL",
+        "reason": "Only one installed endpoint"
+      },
+      {
+        "signal": "PDA_I2C3_SDA",
+        "reason": "Only one installed endpoint"
+      },
+      {
+        "signal": "PDA_TBT_PORT0_EN",
+        "reason": "Only one installed endpoint"
+      },
+      {
+        "signal": "PDA_TBT_PORT0_RST",
+        "reason": "Only one installed endpoint"
+      },
+      {
+        "signal": "RT0_CLK",
+        "reason": "No clear back copper path",
+        "endpoints_left": 1
+      },
+      {
+        "signal": "RT0_CSN",
+        "reason": "No clear back copper path",
+        "endpoints_left": 2
+      },
+      {
+        "signal": "RT0_CT1",
+        "reason": "Only one installed endpoint"
+      },
+      {
+        "signal": "RT0_DI",
+        "reason": "No clear back copper path",
+        "endpoints_left": 1
+      },
+      {
+        "signal": "RT0_DO",
+        "reason": "No clear back copper path",
+        "endpoints_left": 2
+      },
+      {
+        "signal": "RT0_PESETN",
+        "reason": "Only one installed endpoint"
+      },
+      {
+        "signal": "RT0_RESET_N",
+        "reason": "No clear back copper path",
+        "endpoints_left": 2
+      },
+      {
+        "signal": "TBT0_CC1",
+        "reason": "No clear back copper path",
+        "endpoints_left": 2
+      },
+      {
+        "signal": "TBT0_CC2",
+        "reason": "No clear back copper path",
+        "endpoints_left": 2
+      },
+      {
+        "signal": "TBT0_SBU2_PDMUXOUT",
+        "reason": "No clear back copper path",
+        "endpoints_left": 1
+      },
+      {
+        "signal": "TBT_FORCE_PWR",
+        "reason": "No clear back copper path",
+        "endpoints_left": 1
+      },
+      {
+        "signal": "TBT_FORCE_PWR_CPU",
+        "reason": "No clear back copper path",
+        "endpoints_left": 1
+      },
+      {
+        "signal": "TBT_I2C_SCL",
+        "reason": "No clear back copper path",
+        "endpoints_left": 1
+      },
+      {
+        "signal": "TBT_I2C_SDA",
+        "reason": "No clear back copper path",
+        "endpoints_left": 1
+      },
+      {
+        "signal": "TBT_LSX0_RXD",
+        "reason": "No clear back copper path",
+        "endpoints_left": 1
+      },
+      {
+        "signal": "TBT_LSX0_TXD",
+        "reason": "No clear back copper path",
+        "endpoints_left": 1
+      },
+      {
+        "signal": "TBT_SMB_CLK",
+        "reason": "No clear back copper path",
+        "endpoints_left": 1
+      },
+      {
+        "signal": "TBT_SMB_DATA",
+        "reason": "No clear back copper path",
+        "endpoints_left": 1
+      },
+      {
+        "signal": "TCP0_SBU1",
+        "reason": "No clear back copper path",
+        "endpoints_left": 1
+      },
+      {
+        "signal": "TCP0_SBU2",
+        "reason": "No clear back copper path",
+        "endpoints_left": 1
+      },
+      {
+        "signal": "X_25M_RT0_C_IN",
+        "reason": "No clear back copper path",
+        "endpoints_left": 1
+      },
+      {
+        "signal": "X_25M_RT0_C_OUT",
+        "reason": "No clear back copper path",
+        "endpoints_left": 2
+      },
+      {
+        "signal": "X_25M_RT0_IN",
+        "reason": "No clear back copper path",
+        "endpoints_left": 1
+      }
+    ],
+    "tb4_high_speed_copper_routed": false,
+    "unresolved_source_parts": [
+      "SL1102",
+      "SL4637",
+      "SL4638",
+      "SL4639",
+      "SL4640",
+      "SL4641",
+      "EL1301",
+      "U1105",
+      "U4604",
+      "PU9003",
+      "PU9007"
+    ],
+    "source_part_discrepancy": "220 kΩ source field conflicts with series position and R1303 at 2.2 Ω",
+    "firmware_and_supply": [
+      "JHL9040R NVM, SN2205023BAREPR USB-PD policy and unused second port setup",
+      "Intel host BIOS/TCSS enable and EC coordination",
+      "Retimer supply switch, power/PG, 1.8 V and 0.9 V regulator/sense and reset gate inputs",
+      "USB-C VBUS source/sink switches, current limit, ESD population and programmable PD settings"
+    ]
+  },
+  "slot_origin_y": 21.54,
+  "slot_body_to_board_edge_mm": 7.25,
+  "usb_c_center_y": 17,
+  "fabrication_ready": false,
+  "thunderbolt_pair_sections_verified": {
+    "TX0_CPU_C": {
+      "P": true,
+      "N": true
+    },
+    "TX0_C_RT": {
+      "P": true,
+      "N": true
+    },
+    "TX0_RT_R": {
+      "P": true,
+      "N": true
+    },
+    "TX0_R_C": {
+      "P": true,
+      "N": true
+    },
+    "TX0_C_PORT": {
+      "P": true,
+      "N": true
+    },
+    "RX0_CPU_C": {
+      "P": true,
+      "N": true
+    },
+    "RX0_C_RT": {
+      "P": true,
+      "N": true
+    },
+    "RX0_RT_R": {
+      "P": true,
+      "N": true
+    },
+    "RX0_R_C": {
+      "P": true,
+      "N": true
+    },
+    "RX0_C_PORT": {
+      "P": true,
+      "N": true
+    },
+    "TX1_CPU_C": {
+      "P": true,
+      "N": true
+    },
+    "TX1_C_RT": {
+      "P": true,
+      "N": true
+    },
+    "TX1_RT_R": {
+      "P": true,
+      "N": true
+    },
+    "TX1_R_C": {
+      "P": true,
+      "N": true
+    },
+    "TX1_C_PORT": {
+      "P": true,
+      "N": true
+    },
+    "RX1_CPU_C": {
+      "P": true,
+      "N": true
+    },
+    "RX1_C_RT": {
+      "P": true,
+      "N": true
+    },
+    "RX1_RT_R": {
+      "P": true,
+      "N": true
+    },
+    "RX1_R_C": {
+      "P": true,
+      "N": true
+    },
+    "RX1_C_PORT": {
+      "P": true,
+      "N": true
+    }
+  },
+  "thunderbolt_routing": {
+    "usb2_extension": {},
+    "progress": {
+      "TX0_CPU_C": {
+        "status": "existing"
+      },
+      "TX0_C_RT": {
+        "status": "existing"
+      },
+      "TX0_RT_R": {
+        "status": "existing"
+      },
+      "TX0_R_C": {
+        "status": "existing"
+      },
+      "TX0_C_PORT": {
+        "status": "existing"
+      },
+      "RX0_CPU_C": {
+        "status": "existing"
+      },
+      "RX0_C_RT": {
+        "status": "existing"
+      },
+      "RX0_RT_R": {
+        "status": "existing"
+      },
+      "RX0_R_C": {
+        "status": "existing"
+      },
+      "RX0_C_PORT": {
+        "status": "existing"
+      },
+      "TX1_CPU_C": {
+        "status": "existing"
+      },
+      "TX1_C_RT": {
+        "status": "existing"
+      },
+      "TX1_RT_R": {
+        "status": "existing"
+      },
+      "TX1_R_C": {
+        "status": "existing"
+      },
+      "TX1_C_PORT": {
+        "status": "existing"
+      },
+      "RX1_C_RT": {
+        "status": "existing"
+      },
+      "RX1_RT_R": {
+        "status": "existing"
+      },
+      "RX1_R_C": {
+        "status": "existing"
+      },
+      "RX1_C_PORT": {
+        "status": "existing"
+      },
+      "RX1_CPU_C": {
+        "status": "routed",
+        "layer": "In24.Cu",
+        "P_mm": 47.8267,
+        "N_mm": 78.0955,
+        "mode": "unconstrained_grid"
+      }
+    },
+    "continuity": {
+      "TX0_CPU_C": {
+        "P": true,
+        "N": true
+      },
+      "TX0_C_RT": {
+        "P": true,
+        "N": true
+      },
+      "TX0_RT_R": {
+        "P": true,
+        "N": true
+      },
+      "TX0_R_C": {
+        "P": true,
+        "N": true
+      },
+      "TX0_C_PORT": {
+        "P": true,
+        "N": true
+      },
+      "RX0_CPU_C": {
+        "P": true,
+        "N": true
+      },
+      "RX0_C_RT": {
+        "P": true,
+        "N": true
+      },
+      "RX0_RT_R": {
+        "P": true,
+        "N": true
+      },
+      "RX0_R_C": {
+        "P": true,
+        "N": true
+      },
+      "RX0_C_PORT": {
+        "P": true,
+        "N": true
+      },
+      "TX1_CPU_C": {
+        "P": true,
+        "N": true
+      },
+      "TX1_C_RT": {
+        "P": true,
+        "N": true
+      },
+      "TX1_RT_R": {
+        "P": true,
+        "N": true
+      },
+      "TX1_R_C": {
+        "P": true,
+        "N": true
+      },
+      "TX1_C_PORT": {
+        "P": true,
+        "N": true
+      },
+      "RX1_CPU_C": {
+        "P": true,
+        "N": true
+      },
+      "RX1_C_RT": {
+        "P": true,
+        "N": true
+      },
+      "RX1_RT_R": {
+        "P": true,
+        "N": true
+      },
+      "RX1_R_C": {
+        "P": true,
+        "N": true
+      },
+      "RX1_C_PORT": {
+        "P": true,
+        "N": true
+      }
+    },
+    "closed_pair_sections": 20,
+    "total_pair_sections": 20,
+    "signal_integrity_validated": false
+  },
+  "slot_power_native": {
+    "slots": {
+      "1": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "2": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "3": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "4": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "5": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "6": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "7": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "8": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "9": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "10": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "11": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      },
+      "12": {
+        "input_12v": true,
+        "protected_12v": [
+          6,
+          6
+        ],
+        "aux_3v3": true,
+        "slot_ground": [
+          18,
+          18
+        ],
+        "efuse_ground": [
+          1,
+          1
+        ]
+      }
+    },
+    "upstream_ground": [
+      1,
+      1
+    ],
+    "aux_buck_switch": [
+      3,
+      3
+    ],
+    "aux_buck_input": [
+      4,
+      4
+    ],
+    "analog_nets_disconnected": [],
+    "support_ground_disconnected": []
+  },
+  "slot_power_candidate_drc": "work/Slot_Power_Apply_Complete_DRC.json",
+  "clock_candidate": "work/Clock_Host_Trial.routing.json",
+  "reference_clock_native": {
+    "CPU→CLK": true,
+    "CLK→PEX": true,
+    "CLK→J1": true,
+    "CLK→J2": true,
+    "CLK→J3": true,
+    "CLK→J4": true,
+    "CLK→J5": true,
+    "CLK→J6": true,
+    "CLK→J7": true,
+    "CLK→J8": true,
+    "CLK→J9": true,
+    "CLK→J10": true,
+    "CLK→J11": true,
+    "CLK→J12": true
+  },
+  "reference_clock_supply_native": {
+    "connections_checked": 53,
+    "disconnected": [],
+    "unrouted": [],
+    "unplaced": []
+  },
+  "slot_reset_native": {
+    "native_audit": {
+      "1": {
+        "perst": true,
+        "mr": true,
+        "fail_low": true,
+        "fail_low_gnd": true,
+        "vdd": true,
+        "ground": true,
+        "ep": true,
+        "sense_12v": true,
+        "sense_top": true,
+        "sense_bottom": true,
+        "sense_ground": true,
+        "sense_filter": true,
+        "sense_filter_ground": true,
+        "ct": true,
+        "ct_vdd": true,
+        "perst_pullup": true,
+        "perst_pullup_vdd": true,
+        "bypass": true,
+        "bypass_ground": true,
+        "presence": true,
+        "presence_vdd": true,
+        "presence_tp": false
+      },
+      "2": {
+        "perst": true,
+        "mr": true,
+        "fail_low": true,
+        "fail_low_gnd": true,
+        "vdd": true,
+        "ground": true,
+        "ep": true,
+        "sense_12v": true,
+        "sense_top": true,
+        "sense_bottom": true,
+        "sense_ground": true,
+        "sense_filter": true,
+        "sense_filter_ground": true,
+        "ct": true,
+        "ct_vdd": true,
+        "perst_pullup": true,
+        "perst_pullup_vdd": true,
+        "bypass": true,
+        "bypass_ground": true,
+        "presence": true,
+        "presence_vdd": true,
+        "presence_tp": false
+      },
+      "3": {
+        "perst": true,
+        "mr": true,
+        "fail_low": true,
+        "fail_low_gnd": true,
+        "vdd": true,
+        "ground": true,
+        "ep": true,
+        "sense_12v": true,
+        "sense_top": true,
+        "sense_bottom": true,
+        "sense_ground": true,
+        "sense_filter": true,
+        "sense_filter_ground": true,
+        "ct": true,
+        "ct_vdd": true,
+        "perst_pullup": true,
+        "perst_pullup_vdd": true,
+        "bypass": true,
+        "bypass_ground": true,
+        "presence": true,
+        "presence_vdd": true,
+        "presence_tp": false
+      },
+      "4": {
+        "perst": true,
+        "mr": true,
+        "fail_low": true,
+        "fail_low_gnd": true,
+        "vdd": true,
+        "ground": true,
+        "ep": true,
+        "sense_12v": true,
+        "sense_top": true,
+        "sense_bottom": true,
+        "sense_ground": true,
+        "sense_filter": true,
+        "sense_filter_ground": true,
+        "ct": true,
+        "ct_vdd": true,
+        "perst_pullup": true,
+        "perst_pullup_vdd": true,
+        "bypass": true,
+        "bypass_ground": true,
+        "presence": true,
+        "presence_vdd": true,
+        "presence_tp": false
+      },
+      "5": {
+        "perst": true,
+        "mr": true,
+        "fail_low": true,
+        "fail_low_gnd": true,
+        "vdd": true,
+        "ground": true,
+        "ep": true,
+        "sense_12v": true,
+        "sense_top": true,
+        "sense_bottom": true,
+        "sense_ground": true,
+        "sense_filter": true,
+        "sense_filter_ground": true,
+        "ct": true,
+        "ct_vdd": true,
+        "perst_pullup": true,
+        "perst_pullup_vdd": true,
+        "bypass": true,
+        "bypass_ground": true,
+        "presence": true,
+        "presence_vdd": true,
+        "presence_tp": false
+      },
+      "6": {
+        "perst": true,
+        "mr": true,
+        "fail_low": true,
+        "fail_low_gnd": true,
+        "vdd": true,
+        "ground": true,
+        "ep": true,
+        "sense_12v": true,
+        "sense_top": true,
+        "sense_bottom": true,
+        "sense_ground": true,
+        "sense_filter": true,
+        "sense_filter_ground": true,
+        "ct": true,
+        "ct_vdd": true,
+        "perst_pullup": true,
+        "perst_pullup_vdd": true,
+        "bypass": true,
+        "bypass_ground": true,
+        "presence": true,
+        "presence_vdd": true,
+        "presence_tp": false
+      },
+      "7": {
+        "perst": true,
+        "mr": true,
+        "fail_low": true,
+        "fail_low_gnd": true,
+        "vdd": true,
+        "ground": true,
+        "ep": true,
+        "sense_12v": true,
+        "sense_top": true,
+        "sense_bottom": true,
+        "sense_ground": true,
+        "sense_filter": true,
+        "sense_filter_ground": true,
+        "ct": true,
+        "ct_vdd": true,
+        "perst_pullup": true,
+        "perst_pullup_vdd": true,
+        "bypass": true,
+        "bypass_ground": true,
+        "presence": true,
+        "presence_vdd": true,
+        "presence_tp": false
+      },
+      "8": {
+        "perst": true,
+        "mr": true,
+        "fail_low": true,
+        "fail_low_gnd": true,
+        "vdd": true,
+        "ground": true,
+        "ep": true,
+        "sense_12v": true,
+        "sense_top": true,
+        "sense_bottom": true,
+        "sense_ground": true,
+        "sense_filter": true,
+        "sense_filter_ground": true,
+        "ct": true,
+        "ct_vdd": true,
+        "perst_pullup": true,
+        "perst_pullup_vdd": true,
+        "bypass": true,
+        "bypass_ground": true,
+        "presence": true,
+        "presence_vdd": true,
+        "presence_tp": false
+      },
+      "9": {
+        "perst": true,
+        "mr": true,
+        "fail_low": true,
+        "fail_low_gnd": true,
+        "vdd": true,
+        "ground": true,
+        "ep": true,
+        "sense_12v": true,
+        "sense_top": true,
+        "sense_bottom": true,
+        "sense_ground": true,
+        "sense_filter": true,
+        "sense_filter_ground": true,
+        "ct": true,
+        "ct_vdd": true,
+        "perst_pullup": true,
+        "perst_pullup_vdd": true,
+        "bypass": true,
+        "bypass_ground": true,
+        "presence": true,
+        "presence_vdd": true,
+        "presence_tp": true
+      },
+      "10": {
+        "perst": true,
+        "mr": true,
+        "fail_low": true,
+        "fail_low_gnd": true,
+        "vdd": true,
+        "ground": true,
+        "ep": true,
+        "sense_12v": true,
+        "sense_top": true,
+        "sense_bottom": true,
+        "sense_ground": true,
+        "sense_filter": true,
+        "sense_filter_ground": true,
+        "ct": true,
+        "ct_vdd": true,
+        "perst_pullup": true,
+        "perst_pullup_vdd": true,
+        "bypass": true,
+        "bypass_ground": true,
+        "presence": true,
+        "presence_vdd": true,
+        "presence_tp": true
+      },
+      "11": {
+        "perst": true,
+        "mr": true,
+        "fail_low": true,
+        "fail_low_gnd": true,
+        "vdd": true,
+        "ground": true,
+        "ep": true,
+        "sense_12v": true,
+        "sense_top": true,
+        "sense_bottom": true,
+        "sense_ground": true,
+        "sense_filter": true,
+        "sense_filter_ground": true,
+        "ct": true,
+        "ct_vdd": true,
+        "perst_pullup": true,
+        "perst_pullup_vdd": true,
+        "bypass": true,
+        "bypass_ground": true,
+        "presence": true,
+        "presence_vdd": true,
+        "presence_tp": false
+      },
+      "12": {
+        "perst": true,
+        "mr": true,
+        "fail_low": true,
+        "fail_low_gnd": true,
+        "vdd": true,
+        "ground": true,
+        "ep": true,
+        "sense_12v": true,
+        "sense_top": true,
+        "sense_bottom": true,
+        "sense_ground": true,
+        "sense_filter": true,
+        "sense_filter_ground": true,
+        "ct": true,
+        "ct_vdd": true,
+        "perst_pullup": true,
+        "perst_pullup_vdd": true,
+        "bypass": true,
+        "bypass_ground": true,
+        "presence": true,
+        "presence_vdd": true,
+        "presence_tp": false
+      }
+    },
+    "native_complete_slots": [
+      9,
+      10
+    ],
+    "native_electrical_complete_slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  }
+}
