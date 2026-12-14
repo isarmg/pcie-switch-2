@@ -1,0 +1,107 @@
+{
+  "upstream_commit": "6132a22afc4c2fc721ca7b3db7d31379c3c15c55",
+  "external_mm": [
+    203.2,
+    127.0,
+    50.8
+  ],
+  "nominal_wall_roof_bottom_mm": [
+    2.0,
+    2.0,
+    2.0
+  ],
+  "internal_centerline_mm": [
+    199.2,
+    123.0,
+    46.8
+  ],
+  "upper_bounds_mm": [
+    -101.60000009999999,
+    -63.5000001,
+    1.9999999,
+    101.6000001,
+    63.5000001,
+    50.8000001
+  ],
+  "bottom_bounds_mm": [
+    -101.60000009999999,
+    -63.5000001,
+    -1e-07,
+    101.6000001,
+    63.5000001,
+    2.0000001
+  ],
+  "assembly_bounds_mm": [
+    -101.60000009999999,
+    -63.5000001,
+    -1e-07,
+    101.6000001,
+    63.5000001,
+    50.8000001
+  ],
+  "upper_volume_mm3": 107599.18664477608,
+  "bottom_volume_mm3": 50478.10852710756,
+  "offset_area_error_mm2": 1.0208183084614575e-05,
+  "contours": {
+    "upper_roof": {
+      "curve_difference_mm": 7.187664634444706e-11,
+      "tangent_vector_jump": 2.332168235407971e-11,
+      "curvature_arc_derivative_jumps": [
+        1.0256163973654253e-11,
+        6.36800808750076e-11,
+        2.6731462004438052e-11
+      ],
+      "samples_per_segment": 129,
+      "verified_continuity": "G4"
+    },
+    "upper_rim": {
+      "curve_difference_mm": 7.187664634444706e-11,
+      "tangent_vector_jump": 2.332168235407971e-11,
+      "curvature_arc_derivative_jumps": [
+        1.0256163973654253e-11,
+        6.36800808750076e-11,
+        2.6731462004438052e-11
+      ],
+      "samples_per_segment": 129,
+      "verified_continuity": "G4"
+    },
+    "upper_rim_inner": {
+      "curve_difference_mm": 1.300790297201923e-11,
+      "tangent_vector_jump": 2.570806588150466e-11,
+      "curvature_arc_derivative_jumps": [
+        8.823615449404798e-12,
+        7.906872033556999e-11,
+        5.143993571746043e-13
+      ],
+      "samples_per_segment": 129,
+      "verified_continuity": "G4"
+    },
+    "upper_ceiling": {
+      "curve_difference_mm": 1.300790297201923e-11,
+      "tangent_vector_jump": 2.570806588150466e-11,
+      "curvature_arc_derivative_jumps": [
+        8.823615449404798e-12,
+        7.906872033556999e-11,
+        5.143993571746043e-13
+      ],
+      "samples_per_segment": 129,
+      "verified_continuity": "G4"
+    },
+    "lower_top": {
+      "curve_difference_mm": 7.187664634444706e-11,
+      "tangent_vector_jump": 2.332168235407971e-11,
+      "curvature_arc_derivative_jumps": [
+        1.0256163973654253e-11,
+        6.36800808750076e-11,
+        2.6731462004438052e-11
+      ],
+      "samples_per_segment": 129,
+      "verified_continuity": "G4"
+    }
+  },
+  "sha256": {
+    "pcie-5x8x2-g4-upper.step": "2c476f90c6faac4fafc1ca6c2ac9d4084b040155795631782634d87fa2b660f1",
+    "pcie-5x8x2-g4-bottom.step": "5fe461569191cb7c7ec02d112e6a0eb75a24855a5ed0fb9e06951b2dde7e6089",
+    "pcie-5x8x2-g4-assembly.step": "99288d750a64ca62868480ba08d45bd8407d090494b2050d9a29aabf6a307ba7"
+  }
+}
