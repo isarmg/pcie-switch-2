@@ -1,0 +1,277 @@
+{
+  "scope": "Power-path contract and arithmetic; not transient simulation, hardware firmware, schematic, or electrical qualification.",
+  "RATING": {
+    "pdV": 20,
+    "pdA": 5,
+    "guardA": 0.2,
+    "packChargeA": 5.6,
+    "packChgW": 80,
+    "peakPackA": 12,
+    "sustainedPackA": 8,
+    "peakTimeS": 60,
+    "batteryOnlySysW": 100,
+    "assistReserveSoc": 25,
+    "assistMinV": 11.6,
+    "assistMinGroupV": 2.9,
+    "chargeReserveW": 3
+  },
+  "checks": 13,
+  "cross_cases": 768,
+  "maxUnservedAssist": 59.8,
+  "out": {
+    "idle_fast_charge": {
+      "input": {
+        "desiredW": 20,
+        "packV": 14.4
+      },
+      "output": {
+        "mode": "charging",
+        "acLimitA": 4.8,
+        "portInputW": 92.939,
+        "packChargeW": 66.815,
+        "packChargeA": 4.64,
+        "packOutW": 0,
+        "packOutA": 0,
+        "SYS_W": 20,
+        "unservedW": 0,
+        "chargeLossW": 4.265,
+        "assistLossW": 0
+      }
+    },
+    "sleep_fast_charge": {
+      "input": {
+        "desiredW": 5,
+        "packV": 14.4
+      },
+      "output": {
+        "mode": "charging",
+        "acLimitA": 4.8,
+        "portInputW": 91.945,
+        "packChargeW": 80,
+        "packChargeA": 5.556,
+        "packOutW": 0,
+        "packOutA": 0,
+        "SYS_W": 5,
+        "unservedW": 0,
+        "chargeLossW": 5.106,
+        "assistLossW": 0
+      }
+    },
+    "normal_200": {
+      "input": {
+        "desiredW": 200
+      },
+      "output": {
+        "mode": "hybrid",
+        "acLimitA": 4.8,
+        "portInputW": 96,
+        "packChargeW": 0,
+        "packChargeA": 0,
+        "packOutW": 115.13,
+        "packOutA": 7.995,
+        "SYS_W": 200,
+        "unservedW": 0,
+        "chargeLossW": 0,
+        "assistLossW": 9.21
+      }
+    },
+    "low_pack_200": {
+      "input": {
+        "desiredW": 200,
+        "portV": 19,
+        "packV": 11.6,
+        "assistEff": 0.88
+      },
+      "output": {
+        "mode": "hybrid",
+        "acLimitA": 4.8,
+        "portInputW": 91.2,
+        "packChargeW": 0,
+        "packChargeA": 0,
+        "packOutW": 125.709,
+        "packOutA": 10.837,
+        "SYS_W": 200,
+        "unservedW": 0,
+        "chargeLossW": 0,
+        "assistLossW": 15.085
+      }
+    },
+    "low_pack_200_after_peak_window": {
+      "input": {
+        "desiredW": 200,
+        "portV": 19,
+        "packV": 11.6,
+        "assistEff": 0.88,
+        "peakSecondsUsed": 60
+      },
+      "output": {
+        "mode": "hybrid",
+        "acLimitA": 4.8,
+        "portInputW": 91.2,
+        "packChargeW": 0,
+        "packChargeA": 0,
+        "packOutW": 92.8,
+        "packOutA": 8,
+        "SYS_W": 171.04,
+        "unservedW": 28.96,
+        "chargeLossW": 0,
+        "assistLossW": 11.136
+      }
+    },
+    "cable_3A": {
+      "input": {
+        "desiredW": 200,
+        "cable5A": false
+      },
+      "output": {
+        "mode": "hybrid",
+        "acLimitA": 2.8,
+        "portInputW": 56,
+        "packChargeW": 0,
+        "packChargeA": 0,
+        "packOutW": 157.739,
+        "packOutA": 10.954,
+        "SYS_W": 200,
+        "unservedW": 0,
+        "chargeLossW": 0,
+        "assistLossW": 12.619
+      }
+    },
+    "only_9V_contract": {
+      "input": {
+        "desiredW": 200,
+        "portV": 9
+      },
+      "output": {
+        "mode": "battery_only",
+        "acLimitA": 0,
+        "portInputW": 0,
+        "packChargeW": 0,
+        "packChargeA": 0,
+        "packOutW": 108.696,
+        "packOutA": 7.548,
+        "SYS_W": 100,
+        "unservedW": 100,
+        "chargeLossW": 0,
+        "assistLossW": 8.696
+      }
+    },
+    "no_charge_bms": {
+      "input": {
+        "desiredW": 20,
+        "bmsCharge": false
+      },
+      "output": {
+        "mode": "pd_only",
+        "acLimitA": 4.8,
+        "portInputW": 20.408,
+        "packChargeW": 0,
+        "packChargeA": 0,
+        "packOutW": 0,
+        "packOutA": 0,
+        "SYS_W": 20,
+        "unservedW": 0,
+        "chargeLossW": 0,
+        "assistLossW": 0
+      }
+    },
+    "overtemperature_bms_discharge_inhibit": {
+      "input": {
+        "desiredW": 200,
+        "bmsDischarge": false
+      },
+      "output": {
+        "mode": "pd_only",
+        "acLimitA": 4.8,
+        "portInputW": 96,
+        "packChargeW": 0,
+        "packChargeA": 0,
+        "packOutW": 0,
+        "packOutA": 0,
+        "SYS_W": 94.08,
+        "unservedW": 105.92,
+        "chargeLossW": 0,
+        "assistLossW": 0
+      }
+    },
+    "reserve_SOC": {
+      "input": {
+        "desiredW": 200,
+        "soc": 23
+      },
+      "output": {
+        "mode": "pd_only",
+        "acLimitA": 4.8,
+        "portInputW": 96,
+        "packChargeW": 0,
+        "packChargeA": 0,
+        "packOutW": 0,
+        "packOutA": 0,
+        "SYS_W": 94.08,
+        "unservedW": 105.92,
+        "chargeLossW": 0,
+        "assistLossW": 0
+      }
+    },
+    "PD_loss_nominal": {
+      "input": {
+        "desiredW": 200,
+        "pdReady": false
+      },
+      "output": {
+        "mode": "battery_only",
+        "acLimitA": 0,
+        "portInputW": 0,
+        "packChargeW": 0,
+        "packChargeA": 0,
+        "packOutW": 108.696,
+        "packOutA": 7.548,
+        "SYS_W": 100,
+        "unservedW": 100,
+        "chargeLossW": 0,
+        "assistLossW": 8.696
+      }
+    },
+    "PD_loss_low": {
+      "input": {
+        "desiredW": 200,
+        "pdReady": false,
+        "packV": 11.6,
+        "assistEff": 0.88
+      },
+      "output": {
+        "mode": "battery_only",
+        "acLimitA": 0,
+        "portInputW": 0,
+        "packChargeW": 0,
+        "packChargeA": 0,
+        "packOutW": 92.8,
+        "packOutA": 8,
+        "SYS_W": 81.664,
+        "unservedW": 118.336,
+        "chargeLossW": 0,
+        "assistLossW": 11.136
+      }
+    },
+    "weak_group_even_with_pack_voltage": {
+      "input": {
+        "desiredW": 200,
+        "packV": 13.3,
+        "weakestV": 2.8
+      },
+      "output": {
+        "mode": "pd_only",
+        "acLimitA": 4.8,
+        "portInputW": 96,
+        "packChargeW": 0,
+        "packChargeA": 0,
+        "packOutW": 0,
+        "packOutA": 0,
+        "SYS_W": 94.08,
+        "unservedW": 105.92,
+        "chargeLossW": 0,
+        "assistLossW": 0
+      }
+    }
+  }
+}
