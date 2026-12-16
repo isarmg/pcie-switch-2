@@ -18,19 +18,11 @@
     5.9
   ],
   "parts_and_reservations_xyzxyz_mm": {
-    "PD and DC-DC reserve": [
-      -56,
-      -48,
-      3,
-      -7,
-      48,
-      15
-    ],
     "Battery including protection reserve": [
-      6,
+      -55,
       -48,
       3,
-      55,
+      -6,
       48,
       15
     ],
@@ -208,16 +200,17 @@
       110,
       102
     ],
-    "pd_mm": [
-      49,
-      96
+    "pd_zone_inside_host_mm": [
+      34,
+      70
     ],
     "battery_including_protection_mm": [
       49,
       96
     ],
     "host_ground_area_ratio_vs_old_100_by_46": 2.439,
-    "central_separation_channel_mm": 13,
+    "pd_on_host_board": true,
+    "projected_battery_to_pd_gap_x_mm": 25,
     "no_thermal_isolation_performance_claim": true
   },
   "host_basis": {
@@ -253,40 +246,46 @@
     ],
     "board_reservations_xyxy_mm": {
       "CPU_225H_PACKAGE": [
-        -25,
-        -27,
-        25,
-        -2
+        -38,
+        -21,
+        12,
+        4
       ],
       "SOLDERED_LPDDR5X_LEFT": [
-        -51,
-        -31,
-        -31,
-        6
+        -53,
+        -22,
+        -40,
+        5
       ],
-      "SOLDERED_LPDDR5X_RIGHT": [
-        31,
-        -31,
-        51,
-        6
+      "SOLDERED_LPDDR5X_REAR": [
+        -36,
+        8,
+        -10,
+        28
       ],
       "CPU_LOW_PROFILE_VRM": [
-        -27,
-        -48,
-        27,
-        -32
+        -52,
+        -47,
+        15,
+        -26
       ],
       "EC_AND_FLASH": [
-        -51,
-        -47,
-        -32,
-        -33
+        -53,
+        10,
+        -39,
+        26
       ],
       "STORAGE_REFCLK_AND_SIDEBANDS": [
-        -25,
-        13,
-        25,
-        27
+        -6,
+        10,
+        15,
+        32
+      ],
+      "INTEGRATED_PD_EPR_DC_DC": [
+        19,
+        -48,
+        53,
+        22
       ],
       "BACKPLANE_COLUMN_A_LINKS": [
         -48,
@@ -308,11 +307,17 @@
       ],
       "REAR_DATA_IO_SIDEBAND": [
         31,
-        16,
+        25,
         51,
-        30
+        33
       ]
     },
+    "PD_EPR_DC_DC_on_host_board": true,
+    "PD_placement_reserve_xy_mm": [
+      34,
+      70
+    ],
+    "PD_height_and_full_load_on_board_verified": false,
     "logical_root_groups": {
       "G5-0": [
         5,
@@ -384,7 +389,8 @@
       "x8 root operation with a single x4 endpoint, including permitted lane choice",
       "UEFI all six NVMe and coexistence with data USB-C",
       "backplane connector, port resets, reference clocks and power sequencing",
-      "full CPU pin map, memory fly-by/PDN and actual stack-up",
+      "full CPU pin map, memory routing/PDN and actual stack-up",
+      "EPR on-board power-stage component heights and thermal clearance",
       "Gen5 channel loss including 3×2 backplane and copper isolation",
       "firmware and hardware power cap, thermal and PD load envelope"
     ],
@@ -407,9 +413,8 @@
     "status": "assumptions only; do not enable unrestricted six-drive load or charge concurrently until measured"
   },
   "clearances_mm": {
-    "PD_to_battery_gap_x": 13,
-    "floor_to_power": 1,
-    "power_to_mainboard": 2,
+    "floor_to_battery": 1,
+    "battery_to_mainboard": 2,
     "mainboard_to_sandwich": 2,
     "disk_body_to_disk_body_vertical": 2.1,
     "socket_to_socket_vertical": 2,
@@ -452,7 +457,7 @@
   "static_cavity_and_nonmating_part_intersection_pass": true,
   "allowed_connector_card_edge_envelope_overlaps": 6,
   "shell_solids": 2,
-  "step_readback_solids": 25,
+  "step_readback_solids": 24,
   "not_verified": [
     "shipping module selection",
     "actual connector pin and locator geometry",
@@ -464,8 +469,8 @@
   ],
   "sha256": {
     "pcie-5x5x2-g4-assembly.step": "67333edde4351af389872b0aab13bf0b24ad8f3f1ead33d41cbee9b6936adcc0",
-    "5x5x2-6e1s-pd-copper-plate.step": "7dd48f38c9893427ca9261447404f5225f79011e332efc1c0639f4f407a37434",
-    "5x5x2-6e1s-pd-internals.step": "901dff6920217eea2d6e057af1b872f76c3d9cf0eeba253718f6961e22f51316",
-    "5x5x2-6e1s-pd-assembly.step": "e78eab2f60e8df3423cfd99ccf90c14b3a090fa99b932a13fb3539ac2c26053f"
+    "5x5x2-6e1s-pd-copper-plate.step": "bd5b3dd9c0d81c187b3db4802b3ce03cebec50d5c6d06b04af77279a1981b9cf",
+    "5x5x2-6e1s-pd-internals.step": "3544d7115aa463362a5ca5a930675c649d557d54a3b30c0f6b22647167b2ca0b",
+    "5x5x2-6e1s-pd-assembly.step": "f240c8b13c2b1dd0f311417a75bf7315bcb4d0be79a63024bbe3b4333c1a7f18"
   }
 }

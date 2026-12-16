@@ -15,40 +15,46 @@
   ],
   "board_reservations_xyxy_mm": {
     "CPU_225H_PACKAGE": [
-      -25,
-      -27,
-      25,
-      -2
+      -38,
+      -21,
+      12,
+      4
     ],
     "SOLDERED_LPDDR5X_LEFT": [
-      -51,
-      -31,
-      -31,
-      6
+      -53,
+      -22,
+      -40,
+      5
     ],
-    "SOLDERED_LPDDR5X_RIGHT": [
-      31,
-      -31,
-      51,
-      6
+    "SOLDERED_LPDDR5X_REAR": [
+      -36,
+      8,
+      -10,
+      28
     ],
     "CPU_LOW_PROFILE_VRM": [
-      -27,
-      -48,
-      27,
-      -32
+      -52,
+      -47,
+      15,
+      -26
     ],
     "EC_AND_FLASH": [
-      -51,
-      -47,
-      -32,
-      -33
+      -53,
+      10,
+      -39,
+      26
     ],
     "STORAGE_REFCLK_AND_SIDEBANDS": [
-      -25,
-      13,
-      25,
-      27
+      -6,
+      10,
+      15,
+      32
+    ],
+    "INTEGRATED_PD_EPR_DC_DC": [
+      19,
+      -48,
+      53,
+      22
     ],
     "BACKPLANE_COLUMN_A_LINKS": [
       -48,
@@ -70,11 +76,17 @@
     ],
     "REAR_DATA_IO_SIDEBAND": [
       31,
-      16,
+      25,
       51,
-      30
+      33
     ]
   },
+  "PD_EPR_DC_DC_on_host_board": true,
+  "PD_placement_reserve_xy_mm": [
+    34,
+    70
+  ],
+  "PD_height_and_full_load_on_board_verified": false,
   "logical_root_groups": {
     "G5-0": [
       5,
@@ -146,7 +158,8 @@
     "x8 root operation with a single x4 endpoint, including permitted lane choice",
     "UEFI all six NVMe and coexistence with data USB-C",
     "backplane connector, port resets, reference clocks and power sequencing",
-    "full CPU pin map, memory fly-by/PDN and actual stack-up",
+    "full CPU pin map, memory routing/PDN and actual stack-up",
+    "EPR on-board power-stage component heights and thermal clearance",
     "Gen5 channel loss including 3\u00d72 backplane and copper isolation",
     "firmware and hardware power cap, thermal and PD load envelope"
   ],

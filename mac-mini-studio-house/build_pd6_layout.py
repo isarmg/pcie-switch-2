@@ -90,8 +90,7 @@ def copper_plate(z):
 
 def layout():
     boxes = {
-        "PD and DC-DC reserve": (-56, -48, 3, -7, 48, 15),
-        "Battery including protection reserve": (6, -48, 3, 55, 48, 15),
+        "Battery including protection reserve": (-55, -48, 3, -6, 48, 15),
         "Host board full-height reserve": (-55, -51, 17, 55, 51, 17+HOST_LIMIT),
         "New backplane laminate reserve": (-48.25, 57.33, 28.3, 48.25, 58.53, 45.7),
     }
@@ -140,10 +139,10 @@ def validate(boxes, mating):
             overlaps.add(pair)
     if overlaps != mating:
         raise ValueError("A connector no longer reaches its card-edge envelope")
-    pd = boxes["PD and DC-DC reserve"]
     battery = boxes["Battery including protection reserve"]
-    if pd[2] != battery[2] or pd[5] != battery[5] or pd[3] >= battery[0]:
-        raise ValueError("PD and battery must remain side-by-side in one height band")
+    pd = platform_record()["board_reservations_xyxy_mm"]["INTEGRATED_PD_EPR_DC_DC"]
+    if battery[3] >= pd[0]:
+        raise ValueError("Battery creeps into the projected motherboard PD stage")
     return pieces
 
 
@@ -172,7 +171,7 @@ def main(out):
     contour = verify_wire(plate_profile(), copper_top.outerWire(), COPPER_MM, 4)
     envelope = export(cq.Compound.makeCompound(list(parts.values())), out/f"{STUDY}-internals.step")
     complete = export(cq.Compound.makeCompound([shell, envelope]), out/f"{STUDY}-assembly.step")
-    if len(envelope.Solids()) != 23 or len(complete.Solids()) != 25:
+    if len(envelope.Solids()) != 22 or len(complete.Solids()) != 24:
         raise ValueError("Unexpected STEP readback solid count")
     bounds(complete, 0, HEIGHT, DEPTH)
     report = {
@@ -180,15 +179,16 @@ def main(out):
         "external_mm": [DEPTH, DEPTH, HEIGHT], "internal_height_mm": round(HEIGHT-2*WALL, 3),
         "fixed_slots": 6, "drive_layout": [3, 2], "disk_nominal_mm": [31.5,111.49,5.9],
         "parts_and_reservations_xyzxyz_mm": boxes,
-        "planar_packaging_targets": {"host_mm": [110,102], "pd_mm": [49,96],
+        "planar_packaging_targets": {"host_mm": [110,102], "pd_zone_inside_host_mm": [34,70],
                                      "battery_including_protection_mm": [49,96],
                                      "host_ground_area_ratio_vs_old_100_by_46": round(110*102/(100*46), 3),
-                                     "central_separation_channel_mm": 13,
+                                     "pd_on_host_board": True,
+                                     "projected_battery_to_pd_gap_x_mm": 25,
                                      "no_thermal_isolation_performance_claim": True},
         "host_basis": {**basis, "basis_is_legacy_258V_model_not_new_cpu_height":True},
         "platform": platform_record(), "power_budget": power_budget(),
-        "clearances_mm": {"PD_to_battery_gap_x": 13, "floor_to_power": 1,
-                          "power_to_mainboard": 2, "mainboard_to_sandwich": 2,
+        "clearances_mm": {"floor_to_battery": 1,
+                          "battery_to_mainboard": 2, "mainboard_to_sandwich": 2,
                           "disk_body_to_disk_body_vertical": 2.1, "socket_to_socket_vertical": 2,
                           "sandwich_to_roof": 3.3},
         "drive_sandwich": {"height_mm": 18.0, "copper_plates": 3, "plate_thickness_mm": COPPER_MM,
@@ -213,7 +213,7 @@ def main(out):
                                            out/f"{STUDY}-assembly.step")},
     }
     json_write(out/"pd6-layout-validation.json", report)
-    print(f"Verified nominal 3x2 package in {out.name}: 23 internals + 2 shell solids")
+    print(f"Verified nominal 3x2 package in {out.name}: 22 internals + 2 shell solids")
 
 
 if __name__ == "__main__":

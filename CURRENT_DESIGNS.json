@@ -110,7 +110,6 @@
     ],
     "PD_standard": "USB PD 3.1 EPR sink",
     "PD_input_max_W": 240,
-    "PD_and_battery_same_layer": true,
     "host_packaging_target_mm": 8.5,
     "copper_plates": 3,
     "copper_plate_mm": 2,
@@ -122,17 +121,11 @@
       110,
       102
     ],
-    "power_board_reserve_mm": [
-      49,
-      96,
-      12
-    ],
     "battery_with_protection_reserve_mm": [
       49,
       96,
       12
     ],
-    "pd_battery_separation_mm": 13,
     "copper_planform": "G4 shell inside contour with machining allowance and enclosed backplane slot",
     "copper_nominal_normal_clearance_mm": 0.25,
     "copper_xy_envelope_mm": [
@@ -144,6 +137,16 @@
     "cpu_lanes_advertised": 28,
     "planned_Nvme_lanes": 24,
     "cpu_package_power_limit_target_W": 50,
-    "six_SIMULTANEOUS_nvme_enumeration_verified": false
+    "six_SIMULTANEOUS_nvme_enumeration_verified": false,
+    "PD_on_host_board": true,
+    "PD_host_zone_mm": [
+      34,
+      70
+    ],
+    "bottom_layer": [
+      "backup battery",
+      "battery protection board"
+    ],
+    "board_power_actual_height_verified": false
   }
 }

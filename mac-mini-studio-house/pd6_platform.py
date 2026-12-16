@@ -13,16 +13,17 @@ DIRECT_SLOTS = {"E1S 1.1": ("G4-A",4), "E1S 1.2": ("G5-0",4), "E1S 1.3": ("G4-B"
 BOARD_LIMITS = (110, 102, 8.5)
 # XY reservations, not footprints for PCB layout. Package height is unverified.
 PLACEMENT = {
-    "CPU_225H_PACKAGE": (-25, -27, 25, -2),
-    "SOLDERED_LPDDR5X_LEFT": (-51, -31, -31, 6),
-    "SOLDERED_LPDDR5X_RIGHT": (31, -31, 51, 6),
-    "CPU_LOW_PROFILE_VRM": (-27, -48, 27, -32),
-    "EC_AND_FLASH": (-51, -47, -32, -33),
-    "STORAGE_REFCLK_AND_SIDEBANDS": (-25, 13, 25, 27),
+    "CPU_225H_PACKAGE": (-38, -21, 12, 4),
+    "SOLDERED_LPDDR5X_LEFT": (-53, -22, -40, 5),
+    "SOLDERED_LPDDR5X_REAR": (-36, 8, -10, 28),
+    "CPU_LOW_PROFILE_VRM": (-52, -47, 15, -26),
+    "EC_AND_FLASH": (-53, 10, -39, 26),
+    "STORAGE_REFCLK_AND_SIDEBANDS": (-6, 10, 15, 32),
+    "INTEGRATED_PD_EPR_DC_DC": (19, -48, 53, 22),
     "BACKPLANE_COLUMN_A_LINKS": (-48, 38, -19, 49),
     "BACKPLANE_COLUMN_B_LINKS": (-14, 38, 14, 49),
     "BACKPLANE_COLUMN_C_LINKS": (19, 38, 48, 49),
-    "REAR_DATA_IO_SIDEBAND": (31, 16, 51, 30),
+    "REAR_DATA_IO_SIDEBAND": (31, 25, 51, 33),
 }
 CPU_VENDOR_TURBO_W = 115
 CPU_PACKAGE_CAP_W = 50
@@ -66,6 +67,9 @@ def record():
             "retired_switch_in_this_revision":"PEX88096", "active_switch":None,
             "package":"FCBGA2049", "package_planform_mm":[50,25],
             "board_target_mm":BOARD_LIMITS, "board_reservations_xyxy_mm":PLACEMENT,
+            "PD_EPR_DC_DC_on_host_board":True,
+            "PD_placement_reserve_xy_mm":[34,70],
+            "PD_height_and_full_load_on_board_verified":False,
             "logical_root_groups":PORTS, "logical_direct_slot_map":DIRECT_SLOTS,
             "total_advertised_lanes":sum(v[1] for v in PORTS.values()), "routed_lanes_target":used,
             "unused_gen5_lanes_not_an_other_root":4,
@@ -79,7 +83,8 @@ def record():
                      "x8 root operation with a single x4 endpoint, including permitted lane choice",
                      "UEFI all six NVMe and coexistence with data USB-C",
                      "backplane connector, port resets, reference clocks and power sequencing",
-                     "full CPU pin map, memory fly-by/PDN and actual stack-up",
+                     "full CPU pin map, memory routing/PDN and actual stack-up",
+                     "EPR on-board power-stage component heights and thermal clearance",
                      "Gen5 channel loss including 3×2 backplane and copper isolation",
                      "firmware and hardware power cap, thermal and PD load envelope"],
             "development_status":"Architecture with validated arithmetic and planar reservations; not routed or production-ready"}

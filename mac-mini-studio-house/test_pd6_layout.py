@@ -6,12 +6,14 @@ from build_pd6_layout import BACKPLANE_RELIEF, copper_plate, layout, power_budge
 class SixBayStudy(unittest.TestCase):
     def test_reference_geometry(self):
         boxes, mating = layout()
-        self.assertEqual(len(validate(boxes, mating)), 23)
+        self.assertEqual(len(validate(boxes, mating)), 22)
         self.assertEqual(len(mating), 6)
         self.assertEqual(boxes["Host board full-height reserve"][:2], (-55,-51))
         self.assertEqual(boxes["Host board full-height reserve"][3:5], (55,51))
-        self.assertEqual(boxes["Battery including protection reserve"][0] -
-                         boxes["PD and DC-DC reserve"][3], 13)
+        self.assertNotIn("PD and DC-DC reserve", boxes)
+        from pd6_platform import PLACEMENT
+        self.assertEqual(PLACEMENT["INTEGRATED_PD_EPR_DC_DC"][0] -
+                         boxes["Battery including protection reserve"][3], 25)
         self.assertAlmostEqual(boxes["Copper plate 3"][5] - boxes["Copper plate 1"][2], 18)
         self.assertAlmostEqual(boxes["E1S 2.1"][2]-boxes["E1S 1.1"][5], 2.1)
         self.assertAlmostEqual(copper_plate(0).BoundingBox().xlen, 122.5, places=4)
@@ -22,7 +24,7 @@ class SixBayStudy(unittest.TestCase):
 
     def test_collision_and_protrusion_rejected(self):
         boxes, mating = layout()
-        boxes["Battery including protection reserve"] = (-8, -35, 3, 40, 35, 15)
+        boxes["Battery including protection reserve"] = (-8, -35, 3, 40, 35, 20)
         with self.assertRaisesRegex(ValueError, "Unexpected overlap"):
             validate(boxes, mating)
         boxes, mating = layout()
