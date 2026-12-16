@@ -1,0 +1,77 @@
+{
+  "solids": 11,
+  "face_openings": [
+    [
+      3,
+      52,
+      63,
+      94
+    ],
+    [
+      68,
+      31,
+      128,
+      93
+    ],
+    [
+      134,
+      31,
+      194,
+      93
+    ]
+  ],
+  "blind_vertical_faces": [
+    "front",
+    "left",
+    "rear"
+  ],
+  "C14_opening_yz_mm": [
+    6.25,
+    24,
+    33.75,
+    44
+  ],
+  "PD_opening_yz_mm": [
+    46.1,
+    31.8,
+    55.9,
+    36.2
+  ],
+  "button_centres_yz_mm": [
+    [
+      46,
+      45
+    ],
+    [
+      58,
+      45
+    ]
+  ],
+  "exhaust_gross_mm2": [
+    2520,
+    3720,
+    3720
+  ],
+  "airflow_target_CFM": [
+    23,
+    30,
+    30
+  ],
+  "gross_speed_m_s": [
+    4.31,
+    3.81,
+    3.81
+  ],
+  "at_65_percent_free_m_s": [
+    6.63,
+    5.86,
+    5.86
+  ],
+  "not_verified": [
+    "rated inlet clearance incl. mated terminals and PE",
+    "EMC",
+    "fan P-Q",
+    "curved PSU outlet/liner geometry and cable loom",
+    "actual compressor or refrigerant loop"
+  ]
+}
