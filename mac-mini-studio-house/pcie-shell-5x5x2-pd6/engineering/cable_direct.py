@@ -5,12 +5,14 @@ import hashlib
 import json
 from pathlib import Path
 import cadquery as cq
-from staggered_vertical import boxes, gross_space, FACE, ASSUMED_ENGAGEMENT, CLEAR, CONNECTOR_ALONG_EDGE, CONNECTOR_AXIAL, CONNECTOR_ACROSS_EDGE
+from staggered_vertical import boxes, gross_space, ASSUMED_ENGAGEMENT, CLEAR, CONNECTOR_ALONG_EDGE, CONNECTOR_AXIAL, CONNECTOR_ACROSS_EDGE
 from copper_core import blank, block, OUTER_Z, CORE_Z, WEB_Z, EPS
 from full_contour import prism, profile, wire, export, WALL, Z, PCB_T
 
 CABLE_WIDTH=7.0  # channel allocation, NOT an approved cable
-CABLE_X=(59.10,60.45)
+FACE=59.23  # Recenter each opposed SSD toward its own connector.
+CABLE_X=(59.23,60.10)
+ROWS=(-32.30,0,32.30)
 CABLE_Z0=Z+PCB_T
 DISK_Z=((CORE_Z[0],WEB_Z[0]),(WEB_Z[1],CORE_Z[1]))
 DEVICE_H=DISK_Z[0][1]-DISK_Z[0][0]
@@ -19,7 +21,7 @@ STACK_H=OUTER_Z[1]-OUTER_Z[0]
 
 def direct_boxes():
     """Centered cable receptacle allocations, not an approved part drawing."""
-    drives={n: v for n,v in boxes(device_h=DEVICE_H,row_y_bias=0).items() if v[0]=='disk'}
+    drives={n: v for n,v in boxes(device_h=DEVICE_H,row_y_bias=0,face=FACE,channels=ROWS).items() if v[0]=='disk'}
     housings={}
     for name,(_,xy,lo,hi) in drives.items():
         side=-1 if 'LEFT' in name else 1
@@ -66,7 +68,7 @@ def make(out):
     for _,(kind,(a,b,c,d),lo,hi) in (drives|housings).items():
         if kind=='disk':
             z0,z1= DISK_Z[lo>=WEB_Z[1]]
-            cuts.append(block((a-.32,b-.32,c+.32,d+.32),z0,z1))
+            cuts.append(block((a-.15,b-.13,c+.15,d+.13),z0,z1))
         else:
             cuts.append(block((a-CLEAR,b-CLEAR,c+CLEAR,d+CLEAR),lo-CLEAR,hi+CLEAR))
     routes={}
@@ -173,7 +175,7 @@ def draw(out,reserves,routes):
         if not n.endswith('2') or k not in ('disk','socket'):continue
         clr='#e6ede9' if k=='disk' else '#286f83' if 'LEFT' in n else '#ba743f'
         b.add_patch(Rectangle((x,lo),X-x,hi-lo,fc=clr,ec='#5d7379',lw=.65))
-    b.add_patch(Rectangle((-60.5,17),121,1.6,fc='#418775',ec='#206453',lw=1.0))
+    b.add_patch(Rectangle((-59.5,17),119,1.6,fc='#418775',ec='#206453',lw=1.0))
     b.add_patch(Rectangle((-53,3),49,12,fc='#c5dcbf',ec='#5b7f57',lw=.8))
     for side,z,col in [(-1,40.5,'#286f83'),(1,32.5,'#ba743f')]:
         b.plot([side*58.3,side*59.8,side*59.8,side*52],[z,z,21,18.6],color=col,lw=1.75)

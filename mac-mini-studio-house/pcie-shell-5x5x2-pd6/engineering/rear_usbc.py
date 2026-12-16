@@ -1,11 +1,11 @@
-"""Add both rear USB-C openings/occupied zones to the 265H mechanical assembly."""
+"""Add both rear USB-C openings/occupied zones to the 386H mechanical assembly."""
 import argparse, json
 from pathlib import Path
 import cadquery as cq
 from full_contour import WALL, HEIGHT, prism, export, profile, wire
-from host_placement import BOARD_TOP, layout
+from host_placement import BOARD_TOP, layout, CPU
 from cable_direct import make
-from copper_core import EPS, OUTER_Z, CORE_Z
+from copper_core import EPS, OUTER_Z, CORE_Z, block
 
 PORT_PITCH=76.2
 PORT_Z=HEIGHT/2
@@ -21,9 +21,8 @@ def rear_slot(x,y,z,long,short,run):
 def build(out):
     p=out/'pd6-assembly-with-host-placement.step'
     q=out/'pd6-cable-corridors-reference.step'
-    if not (p.is_file() and q.is_file()):
-        make(out)
-        layout(out)
+    make(out)
+    layout(out)
     host=cq.importers.importStep(str(p)).val().Solids()
     routes=cq.importers.importStep(str(q)).val().Solids()
     expected=json.loads((out/'host-placement-check.json').read_text())['assembled_STEP_solids_after_readback']
@@ -54,29 +53,42 @@ def build(out):
         model=body.cut(mouth,tol=1e-7)
         tongue=rear_slot(x,58.45,PORT_Z,6.1,.62,4.7)
         model=model.fuse(tongue,tol=1e-7)
+        # Integral right-angle body extension to the same system PCB; exact contact and
+        # shell stakes follow an approved supplier drawing. This is not a footprint.
+        landing_xy=(x-1.55,55.55,x+1.55,58.40)
+        landing=block(landing_xy,BOARD_TOP,PORT_Z-4.0)
+        pcb=[s for s in host if abs(s.BoundingBox().zmax-BOARD_TOP)<1e-6]
+        assert len(pcb)==1
+        plane_overlap=block(landing_xy,BOARD_TOP-.1,BOARD_TOP)
+        assert abs(plane_overlap.intersect(pcb[0],tol=1e-7).Volume()-plane_overlap.Volume())<EPS
+        assert model.intersect(landing,tol=1e-7).Volume()>EPS
+        model=model.fuse(landing,tol=1e-7)
         assert model.isValid() and len(model.Solids())==1,name
-        assert abs(model.BoundingBox().center.z-PORT_Z)<1e-6
+        assert abs(mouth.BoundingBox().center.z-PORT_Z)<1e-6
+        assert abs(model.BoundingBox().zmin-BOARD_TOP)<1e-6
         assert model.BoundingBox().zlen>model.BoundingBox().xlen
         for obj in [*routes,*host]:
             assert model.intersect(obj,tol=1e-7).Volume()<EPS,(name,'component or route')
         ports[name]=model
         dims[name]={'role':role,'rear_position':'left' if x<0 else 'right','x_mm':x,
                     'center_Z_mm':PORT_Z,'opening_XxZ_mm':[4.1,9.8],'connector_long_axis':'Z',
+                    'mount':'direct_solder_to_system_pcb', 'landing_xy_bounds_mm':landing_xy,
                     'lip_Y_mm':64.2,'nominal_beyond_127mm_envelope_each_side_mm':.7}
     assert len(shell.Solids())==1 and shell.isValid()
     assert abs(ports['J2'].BoundingBox().center.x-ports['J1'].BoundingBox().center.x-PORT_PITCH)<1e-6
     for n,s in ports.items():
         assert s.intersect(shell,tol=1e-7).Volume()<EPS,n
-    for n,ss in [('pd6-case-rear-two-usbc-openings.step',[shell]),('pd6-with-265H-and-rear-usbc.step',[shell,*host,*ports.values()])]:
+    for n,ss in [('pd6-case-rear-two-usbc-openings.step',[shell]),('pd6-with-386H-and-rear-usbc.step',[shell,*host,*ports.values()])]:
         rb=export(cq.Compound.makeCompound(ss),out/n)
         assert len(rb.Solids())==len(ss),n
     (out/'rear-usbc-check.json').write_text(json.dumps({
         'status':'same CAD alignment verified; connectors are mechanical envelopes, no production footprints or electrical compliance',
-        'processor':'Intel Core Ultra 7 265H','cpu_power_limit_target_W':50,
+        'processor':CPU,'cpu_power_limit_target_W':50,
         'rear_copper_clearance_reliefs_qty':2,'copper_removed_mm3':sorted(relief_mm3),
         'case_external_mm':[127,127,50.8],'ports':dims,'rear_center_spacing_mm':PORT_PITCH,
         'vertical_centerline_mm':PORT_Z,'vertical_offset_from_PCB_top_to_USB_axis_mm':round(PORT_Z-BOARD_TOP,2),'assembled_solid_count':len(host)+len(ports)+1,
-        'includes_battery':False,'assembled_volume_check':'no intersection with shell after opening, existing package bodies, PCB, storage copper or six cable reserve volumes',
+        'includes_battery':False,'wall_roof_floor_mm':WALL,
+        'board_width_depth_mm':127-2*(WALL+1),'usb_harness_count':0,'usb_daughterboard_count':0,'assembled_volume_check':'no intersection with shell after opening, existing package bodies, PCB, storage copper or six cable reserve volumes',
     },indent=2)+'\n')
     plot(out)
 
@@ -107,10 +119,10 @@ def plot(out):
     for a,b in [(0,PORT_Z),(PORT_Z,HEIGHT)]:
         ax.annotate('',xy=(-74,b),xytext=(-74,a),arrowprops=dict(arrowstyle='<->',color=fg))
         ax.text(-77,(a+b)/2,'25.4 mm',rotation=90,ha='center',va='center',fontsize=10,color=fg)
-    f.text(.08,.915,'265H 六盘版 · 后面板双竖向 USB-C',fontproperties=bold,color=fg,fontsize=23)
+    f.text(.08,.915,'386H 六盘版 · 后面板双竖向 USB-C',fontproperties=bold,color=fg,fontsize=23)
     f.text(.08,.093,'开口长边竖直，两口对齐半高；开孔名义宽 4.1 × 高 9.8 mm。',fontproperties=reg,color=fg,fontsize=11)
-    f.text(.08,.052,'插口中心离主板 6.8 mm；独立螺丝托座固定，电气走可拔线束，不加小板。',fontproperties=reg,color=fg,fontsize=10)
-    f.savefig(out/'PD6-265H-后面板双USB-C.png',facecolor=bg)
+    f.text(.08,.052,'外壳 3 mm；接口中心离主板 6.8 mm，竖立直焊结构占位，无小板或 USB 线束。',fontproperties=reg,color=fg,fontsize=10)
+    f.savefig(out/'PD6-386H-后面板双USB-C.png',facecolor=bg)
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)

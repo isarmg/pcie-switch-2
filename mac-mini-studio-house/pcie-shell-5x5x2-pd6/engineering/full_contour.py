@@ -9,11 +9,12 @@ import sys
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 import cadquery as cq
-from build_pcie_shell import DEPTH, HEIGHT, WALL, extend, export
+from build_pcie_shell import DEPTH, HEIGHT, extend, export
 from pd6_platform import PLACEMENT
 from print_models.build import planar_face, verify_wire, wire
 from print_models.profiles import boundary
 
+WALL = 3.0  # Applies only to the 386H mechanical engineering variant.
 GAP = 1.0
 PCB_T = 1.6 # nominal CAD reserve, not an approved electrical stack-up
 Z = 17.0
@@ -24,11 +25,11 @@ EPS = 1e-5
 ZONES = dict(PLACEMENT)
 ZONES.update(
     CPU_LOW_PROFILE_VRM=(-55, -47, 15, -26),
-    INTEGRATED_PD_EPR_DC_DC=(19, -52, 55, 22),
+    INTEGRATED_PD_EPR_DC_DC=(19, -50, 53, 22),
     REAR_DATA_IO_SIDEBAND=(31, 25, 55, 34),
-    FRONT_FILTERS_AND_TEST=(-44, -58, 16, -49),
+    FRONT_FILTERS_AND_TEST=(-42, -56, 16, -49),
     LEFT_SENSOR_AND_TEST=(-58, -21, -54, 25),
-    RIGHT_EDGE_SERVICE=(56, 23, 59, 43),
+    RIGHT_EDGE_SERVICE=(55, 23, 58, 41),
     REAR_IO_PANEL_ALIGNMENT=(-40, 51, 40, 57),
 )
 
@@ -114,8 +115,8 @@ def diagram(path,result):
         a.add_patch(Rectangle((x,y),X-x,Y-y,fc=color,ec='#678f97',lw=.55))
         if k in labels:a.text((x+X)/2,(y+Y)/2,labels[k],fontproperties=font,fontsize=9,ha='center',va='center',color=fg)
     a.set(xlim=(-66,66),ylim=(-66,66));a.set_aspect('equal');a.axis('off')
-    fig(.07,.102,f"板形最大宽深 121 × 121 mm  /  平面面积 +{result['area_gain_percent']:.1f}%",fontproperties=bold,fontsize=14,color=fg)
-    fig(.07,.062,'底层仍只放电池和保护板；铜板不改。此图为机械占位，非 PCB 布线。',fontproperties=font,fontsize=10,color=fg)
+    fig(.07,.102,f"板形最大宽深 119 × 119 mm  /  平面面积 +{result['area_gain_percent']:.1f}%",fontproperties=bold,fontsize=14,color=fg)
+    fig(.07,.062,'底层仍只放电池和保护板；铜板按壳厚重算。此图为机械占位，非 PCB 布线。',fontproperties=font,fontsize=10,color=fg)
     f.savefig(path)
 
 if __name__=="__main__":

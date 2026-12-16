@@ -1,4 +1,6 @@
 {
+  "historical_265H_reference_only": true,
+  "superseded_by": "engineering/ptl386h-contract.json",
   "processor": "Intel Core Ultra 7 265H",
   "processor_public_source": "https://www.intel.com/content/www/us/en/products/sku/241750/intel-core-ultra-7-processor-265h-24m-cache-up-to-5-30-ghz/specifications.html",
   "retired_switch_in_this_revision": "PEX88096",

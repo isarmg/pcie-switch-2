@@ -102,7 +102,7 @@
       127,
       50.8
     ],
-    "wall_roof_floor_mm": 2,
+    "wall_roof_floor_mm": 3,
     "slots": 6,
     "drive_layout": [
       3,
@@ -118,37 +118,43 @@
     "production_ready": false,
     "readme": "mac-mini-studio-house/pcie-shell-5x5x2-pd6/README.md",
     "host_outline_envelope_mm": [
-      110,
-      102
+      119,
+      119
     ],
-    "battery_with_protection_reserve_mm": [
-      49,
-      96,
-      12
-    ],
-    "copper_planform": "G4 shell inside contour with machining allowance and enclosed backplane slot",
+    "copper_planform": "G4 inner contour with six E1.S pockets and rear USB port reliefs",
     "copper_nominal_normal_clearance_mm": 0.25,
     "copper_xy_envelope_mm": [
-      122.5,
-      122.5
+      120.5,
+      120.5
     ],
-    "architecture": "CPU-direct, six NVMe, no external PCIe switch",
-    "cpu": "Intel Core Ultra 7 265H",
-    "cpu_lanes_advertised": 28,
-    "planned_Nvme_lanes": 24,
+    "architecture": "CPU-direct, four Gen5 x2 and two Gen4 x4 target, no external PCIe switch",
+    "cpu": "Intel Core Ultra 9 386H",
+    "cpu_lanes_advertised": 20,
+    "planned_Nvme_lanes": 16,
     "cpu_package_power_limit_target_W": 50,
     "six_SIMULTANEOUS_nvme_enumeration_verified": false,
     "PD_on_host_board": true,
-    "rear_usb_c_ports": {"left": "data, target integrated TB4", "right": "240W USB PD 3.1 EPR input", "horizontal_center_spacing_mm": 76.2, "height_center_mm": 25.4},
+    "rear_usb_c_ports": {
+      "left": "data, target integrated TB4",
+      "right": "240W USB PD 3.1 EPR input",
+      "horizontal_center_spacing_mm": 76.2,
+      "height_center_mm": 25.4,
+      "mount": "same system PCB direct solder",
+      "connector_long_axis": "vertical"
+    },
     "rear_usb_c_mechanical_validation": "mac-mini-studio-house/pcie-shell-5x5x2-pd6/engineering/rear-usbc-check.json",
-    "PD_host_zone_mm": [
-      34,
-      70
-    ],
     "bottom_layer": [
       "backup battery",
       "battery protection board"
     ],
-    "board_power_actual_height_verified": false
+    "board_power_actual_height_verified": false,
+    "battery_pack_xy_z_bounds_mm": [
+      119,
+      100.5,
+      11
+    ],
+    "lpddr5x_soldered_target_GiB": 96,
+    "nvme_link_widths_verified_on_hardware": false,
+    "platform_contract": "mac-mini-studio-house/pcie-shell-5x5x2-pd6/engineering/ptl386h-contract.json"
   }
 }

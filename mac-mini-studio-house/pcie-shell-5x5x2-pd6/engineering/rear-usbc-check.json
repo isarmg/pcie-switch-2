@@ -1,11 +1,11 @@
 {
   "status": "same CAD alignment verified; connectors are mechanical envelopes, no production footprints or electrical compliance",
-  "processor": "Intel Core Ultra 7 265H",
+  "processor": "Intel Core Ultra 9 386H",
   "cpu_power_limit_target_W": 50,
   "rear_copper_clearance_reliefs_qty": 2,
   "copper_removed_mm3": [
-    32.283,
-    106.546
+    27.006,
+    89.107
   ],
   "case_external_mm": [
     127,
@@ -23,6 +23,13 @@
         9.8
       ],
       "connector_long_axis": "Z",
+      "mount": "direct_solder_to_system_pcb",
+      "landing_xy_bounds_mm": [
+        -39.65,
+        55.55,
+        -36.550000000000004,
+        58.4
+      ],
       "lip_Y_mm": 64.2,
       "nominal_beyond_127mm_envelope_each_side_mm": 0.7
     },
@@ -36,6 +43,13 @@
         9.8
       ],
       "connector_long_axis": "Z",
+      "mount": "direct_solder_to_system_pcb",
+      "landing_xy_bounds_mm": [
+        36.550000000000004,
+        55.55,
+        39.65,
+        58.4
+      ],
       "lip_Y_mm": 64.2,
       "nominal_beyond_127mm_envelope_each_side_mm": 0.7
     }
@@ -45,5 +59,9 @@
   "vertical_offset_from_PCB_top_to_USB_axis_mm": 6.8,
   "assembled_solid_count": 27,
   "includes_battery": false,
+  "wall_roof_floor_mm": 3.0,
+  "board_width_depth_mm": 119.0,
+  "usb_harness_count": 0,
+  "usb_daughterboard_count": 0,
   "assembled_volume_check": "no intersection with shell after opening, existing package bodies, PCB, storage copper or six cable reserve volumes"
 }

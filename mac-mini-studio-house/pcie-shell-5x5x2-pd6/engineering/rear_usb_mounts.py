@@ -17,8 +17,11 @@ def cylinder(x,y,z,d,h):
     return cq.Solid.makeCylinder(d/2,h,cq.Vector(x,y,z))
 
 def mounting(out):
+    raise SystemExit("Archived fixture: reproduce the bolted ports from commit 01cd863, not this 386H tree.")
+
+def _legacy_mounting(out):
     build(out)
-    src=out/'pd6-with-265H-and-rear-usbc.step'
+    src=out/'pd6-with-386H-and-rear-usbc.step'
     obj=cq.importers.importStep(str(src)).val().Solids()
     board=[a for a in obj if abs(a.BoundingBox().zmin-Z)<1e-5 and abs(a.BoundingBox().zmax-BOARD_TOP)<1e-5]
     assert len(board)==1

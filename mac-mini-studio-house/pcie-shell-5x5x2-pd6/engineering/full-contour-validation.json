@@ -6,13 +6,13 @@
     50.8
   ],
   "board_bounds_mm": [
-    121.0,
-    121.0
+    119.0,
+    119.0
   ],
-  "board_area_mm2": 14197.48,
+  "board_area_mm2": 13755.32,
   "old_rect_area_mm2": 11220,
-  "area_gain_percent": 26.54,
-  "fraction_of_inner_plan_area_percent": 96.94,
+  "area_gain_percent": 22.6,
+  "fraction_of_inner_plan_area_percent": 96.89,
   "nominal_normal_wall_clearance_mm": 1.0,
   "board_reserved_height_mm": 8.5,
   "z_clearance_battery_to_mobo_and_mobo_to_disks_mm": [
@@ -22,7 +22,7 @@
   "plate_contour_unchanged_offset_mm": 0.25,
   "zones_validated": 15,
   "zone_xyxy_mm": {
-    "CPU_225H_PACKAGE": [
+    "CPU_265H_PACKAGE": [
       -38,
       -21,
       12,
@@ -60,8 +60,8 @@
     ],
     "INTEGRATED_PD_EPR_DC_DC": [
       19,
-      -52,
-      55,
+      -50,
+      53,
       22
     ],
     "BACKPLANE_COLUMN_A_LINKS": [
@@ -89,8 +89,8 @@
       34
     ],
     "FRONT_FILTERS_AND_TEST": [
-      -44,
-      -58,
+      -42,
+      -56,
       16,
       -49
     ],
@@ -101,10 +101,10 @@
       25
     ],
     "RIGHT_EDGE_SERVICE": [
-      56,
+      55,
       23,
-      59,
-      43
+      58,
+      41
     ],
     "REAR_IO_PANEL_ALIGNMENT": [
       -40,
@@ -114,15 +114,15 @@
     ]
   },
   "g4_step_readback": {
-    "curve_difference_mm": 1.005650690851341e-11,
-    "tangent_vector_jump": 2.712648740867958e-12,
+    "curve_difference_mm": 8.621691709124346e-12,
+    "tangent_vector_jump": 2.866674815364575e-12,
     "curvature_arc_derivative_jumps": [
-      1.1250542164553679e-11,
-      5.923384930223849e-11,
-      2.317306979144456e-11
+      1.2248348169041634e-11,
+      1.3666439405410552e-11,
+      3.8010646416922957e-11
     ],
     "samples_per_segment": 129,
     "verified_continuity": "G4"
   },
-  "step_sha256": "4a1c6bdf137098c74d69dd8c55c46f0c8dbb9b1c6e076811fa9eba4911abb47c"
+  "step_sha256": "447204d71dd71aafe70219fedd3926e05e05a07583c457e0b30a56a6e1ff9f1e"
 }

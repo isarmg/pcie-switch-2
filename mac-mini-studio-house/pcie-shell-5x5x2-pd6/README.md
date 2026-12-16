@@ -1,61 +1,26 @@
-# 6 盘平放 · 240 W USB‑PD 3.1 EPR · 18 mm 铜夹层
+# 386H 六盘存储主机 · 5 × 5 × 2 英寸
 
-**当前版（六盘线缆直连）**：[6 mm 盘体、左右母座本体对齐与复算](engineering/CABLED-NO-DAUGHTERBOARDS.md)。该版在 18 mm 名义厚度内不计绝缘导热层与装配公差；下文的 5.9 mm / 0.20 mm 和背板开槽属于旧参考结构。
+当前设计为 **Core Ultra 9 386H、板载 96 GB LPDDR5X、单主板直连六个 E1.S**。CPU 维持 50 W 封装功耗目标，不装 PEX88096 或其他 PCIe 交换芯片。较旧的 265H 和 2 mm 壳资料仅保留作历史参考，不能用于本版下单。
 
-**后面板双 USB-C**：[左数据／右 PD、76.2 mm 中心距、25.4 mm 中心高度](engineering/REAR-USB-C.md)。端口高于主板，具体固定件与板载连接方式尚未定型。
+| 项目 | 当前设计 |
+|---|---|
+| 主板 | G4 内轮廓，最大 119 × 119 mm；1.6 mm PCB 仅为机械占位 |
+| 盘位 | Gen5 ×2 四盘、Gen4 ×4 两盘；20 条根端口资源，目标实际链宽合计 16 条。详见[平台与盘位分配](engineering/PTL386H.md) |
+| 板载内存 | 四颗 192 Gbit ×32、315 球 ODP，八个 ×16 子通道，两 Rank。按 Intel 96 GB 配置预留，未锁定内存料号 |
+| 后置 USB-C | 同一块主板直焊两个竖口，取消 USB 线束、托架和独立螺丝固定；左数据目标 TB4，右 PD 3.1 EPR 输入目标 240 W。见[后壁与接口](engineering/REAR-USB-C.md) |
+| 外壳 | 外形 127 × 127 × 50.8 mm，不改 G4 圆角；侧壁、顶、底名义 3 mm，内腔最大 121 × 121 × 44.8 mm |
+| 铜与盘组 | 铜件 G4 外接 120.5 × 120.5 mm；上下各 2 mm 铜盖，中间一体铜芯。每盘 6.0 mm，18 mm 仅为无公差、无导热绝缘层的叠高 |
+| 底舱 | 仅电池和保护板；[100 Wh 是目标](engineering/BATTERY-BAY.md)，未确定电池 |
 
-**底舱**：[100 Wh 整底电池占位与保护板](engineering/BATTERY-BAY.md)，尚无已验证电池料号。
+## 复现当前机械包络
 
-**主板**：[265H 器件布局草案、STEP 与 KiCad 复算](engineering/HOST-PLACEMENT.md)。
-
-这是 **5 × 5 × 2 英寸（127 × 127 × 50.8 mm）** 的独立六盘方案，保留 2 mm G4 壁厚。既有 [12 盘方案](../pcie-shell-5x5x2/README.md)不删、不改原 PCB。这里交付的是独立三维包络、断电及限功率设计约束；还没有六盘背板电路图、可投板文件或带载实测。
-
-## 按层铺开
-
-| 楼层（自底向上） | 名义空间与安排 |
-| --- | --- |
-| 底层仅电池及保护板 | Z 3–15 mm，电池与保护板总占位 49 × 96 × 12 mm，靠左。右侧留空，不放独立 PD 或 DC-DC 板 |
-| 低矮主板 | 110 × 102 mm 包络平铺，Z 17–25.5 mm，目标整板双面元件包络 ≤8.5 mm；PCIe 背板和数据口走后缘；PD 接收及 DC-DC 并入主板右侧 34 × 70 mm 的分区 |
-| 6 盘铜夹层 | Z 27.5–45.5 mm，三列两层、每层 3 块，5.9 mm 盘体；三块 2 mm 铜板，上、中、下各一。距外壳顶面内侧约 3.3 mm |
-| 后部 | 独立 3×2 背板，给母座、卡边留空间；三片铜板都留同一背板穿槽，外轮廓不切断；整排盘和背板向前移 1.05 mm。前侧开口、插拔行程与排线尚未验证 |
-
-由原 PEX88096 三维文件实际回读 **455** 个实体。把旧 12 个 E1.S 母座和 2 只 USB-C 的 10 个 STEP 实体分出去后，433 个保留实体 Z 向跨度约 **6.99 mm**。新版在平面上由旧板 100 × 46 mm 展开放大到 **110 × 102 mm**（占位面积约 2.44 倍），不靠竖叠电源器件换位置。因此把新主板目标包络定为 **8.5 mm**，不是把原整板 18.19 mm 在 CAD 里缩小。这个 6.99 mm 只代表旧版 258V／PEX88096 STEP 的参考，不是新 CPU 测值，不含散热器、导热界面或新器件。8.5 mm 是含电源器件的整板高度目标，不是完成改板。实际电感、开关器件、保险和电容尚未选定；如果无法满足满功率散热和高度，必须重做功率级分区，不能靠省绝缘或挤压电池。主板 PD 分区投影与底层电池包相隔 25 mm（横向，不等于导热隔离已验证）。
-
-### 铜板与总高
-
-`3 × 2 + 2 × 5.9 = 17.8 mm`。18 mm 总高度给上下四处绝缘导热界面合计 **0.20 mm**，CAD 每面只预留 **0.05 mm**，不代表可用薄膜选型或公差通过。裸盘铜板不能直接触碰带电器件，不能靠压盘 PCB 吸收厚度公差。需实测每种盘与铜板厚度、平面度和元件顶高，设计独立限位固定；若四层介质与实际厚度之和超标，必须选合适的更薄盘或重做散热接触面，不强行压至 18 mm。三片铜板同用壳体内侧的 Mac mini G4 曲线，再沿法向向内留 **0.25 mm** 名义装配间隙，最大外包络 **122.5 × 122.5 mm**。各片只有封闭的 **97 × 1.8 mm** 背板槽，槽周最窄仅 **0.92 mm**：加工刚性、倒角、装配顺序和局部加强都未通过实物验证，不能把本件交付为加工版。扣槽后三片铜约 **0.77 kg**。装配间隙也意味着铜边不会自动与壳体形成低热阻接触，热桥和绝缘方式需单独设计。
-
-## PD 输入与功率预算
-
-目标 **USB‑PD 3.1 EPR Sink 48 V / 5 A，240 W 输入**。适配器、线缆、接收控制与外部开关路径都要支持 EPR。可评估 [TI TPS26750](https://www.ti.com/product/TPS26750)；不能将其内部低压通路视为可直接承载 48 V / 5 A。PD 接收、外部开关路径与 DC-DC 全部在主板的供电分区；底层只装电池及其保护电路。供电口独立于数据口；未建立适用的 EPR 合约时不能开放全盘负载，断电回切及储能保护待专门验证。参见 [USB‑IF 240 W EPR 线缆标识](https://www.usb.org/sites/default/files/usb_type-c_cable_power_rating_logo_usage_guidelines_020222.pdf#page=14)。
-
-新版以 [Intel Core Ultra 7 265H](https://www.intel.com/content/www/us/en/products/sku/241750/intel-core-ultra-7-processor-265h-24m-cache-up-to-5-30-ghz/specifications.html) 替换 258V，**处理器封装功率只按 50 W 分配**。Intel 规格 28 W 基础、115 W 最大睿频；115 W 不是本机许可值。方案要求板级固件持续与短时功率设置均不超过 50 W，并以压力测试验证实际遥测及输入瞬态。CPU 封装和整机输入的功耗边界不同；PL1/PL2 不能单独保证适配器在毫秒瞬态不掉电。
-
-以 90% 为**预算假设**，240 W 输入约折合 216 W 下游；扣 20 W 设计余量后按 196 W 分配。6 块 [Solidigm D7‑PS1010 E1.S](https://www.solidigm.com/content/dam/solidigm/en/site/products/data-center/product-briefs/e1-s-product-brief/d7-ps1010-e1-s-product-brief.pdf#page=1) 每块 25 W，合计 150 W。加 50 W CPU，单这两项便超过带余量的预算 4 W，不能按此承诺六盘全功率持续。若每盘能够设定并验证 15 W 档，或在 3 块 25 W 活跃、另 3 块每块 5 W 确实空闲时，盘约 90 W，其他负载预算剩 56 W。未实测时，暂停高负载充电和无 EPR 合约的满载策略；软件并发数不等于硬件功率上限。
-
-## CPU 直连六盘，无独立 PCIe 交换芯片
-
-265H 为 FCBGA2049、50×25 mm，Intel 标称 28 条通道。按照 [200H 数据手册](https://cdrdv2-public.intel.com/842704/842704-002.pdf#page=28) 的 H 系列控制器分组，使用一个 Gen5 ×8 根端口上的 ×4 连接到左侧高排中位 L2，另外五个 Gen4 ×4 控制器各接一盘，总共计划布 24 条通道。此处不把 Gen5 根端口未接的 4 条当成独立端口，不假定需要 ×4+×4 拆分。保留铜板与 18 mm 盘组；六盘线缆直连，不设独立背板；不再布 PEX88096 和集中上行，也不装备选 PCIe 交换芯片。
-
-| 盘位 | 计划链路 |
-| --- | --- |
-| 下排左 | Gen4 ×4（A） |
-| 下排中 | Gen5 ×4（×8 根端口接单盘） |
-| 下排右 | Gen4 ×4（B） |
-| 上排左 / 中 / 右 | Gen4 ×4（C / D / E） |
-
-每盘标称 Gen5 ×4 约 15.75 GB/s、Gen4 ×4 约 7.88 GB/s，均为编码后的单向线速上限，不含协议、主机互连或对外 USB4 瓶颈；不是存储测速或六盘可相加的整机承诺。USB-C PD 电源口独立；数据口走平台原生 Thunderbolt 4/USB4 的设计路径，仍需确认与实际平台外设共存、可用布线及主从角色。未接的四条 Gen5 不承诺其它连接。旧版硬件和 Gen6 预研不改；本版不是 Gen6。
-
-[平台分配和占位](direct-platform.json)已经约束检查；110×102 mm 平铺 265H、板载 LPDDR5X 与供电占位、后缘三个背板连接区，右侧集成 EPR 电源，不使用内存或电源小板叠高。新 CPU 封装高度、正式球图、板级供电和内存走线、五个控制器在选定平台 BIOS 下能否同时启用、Gen5 ×8 端口具体可对接的 ×4 引脚及功能、全部六盘枚举、热插拔及 Gen5 眼图，仍属于下一阶段验证；不新增虚构球脚或宣称已布线。
-
-## 复算
-
-在 `mac-mini-studio-house/` 下执行：
+在本目录执行：
 
 ```sh
-python -B -m unittest -v test_pd6_layout test_pd6_platform
-python -B pd6_platform.py --output pcie-shell-5x5x2-pd6/direct-platform.json
-python -B build_pd6_layout.py
+cd engineering
+python -B -m unittest -v test_ptl386h_contract test_budget
+python -B full_contour.py --out ./pd6-386h-out
+python -B battery_bay.py --out ./pd6-386h-out
 ```
 
-生成外壳、单片G4铜板、内部占位和装配 STEP，验证实际 G4 内壁中的静态包络、只有指定卡边接合区可重叠、PD 按主板占位、底层仅电池及保护板，如实回读 STEP 实体。[验收记录](pd6-layout-validation.json)的 SHA-256 对应该次输出；STEP 文件头时间可能让后续复现的文件哈希不同。静态包络通过不代表电气、维护、制造、热和可靠性通过。
+生成主板机械轮廓、后壁、铜芯、接口和带底舱占位的整机 STEP。[壳与接口](engineering/rear-usbc-check.json)、[主板放置](engineering/host-placement-check.json)和[底舱](engineering/battery-bay-check.json)均是机械报告；不是已布线的 KiCad 主板。386H BGA、96 GB 颗粒、固件训练、电源、信号完整性和装配公差尚未完成，**不可投产**。早期 265H [设计快照](https://github.com/isarmg/pcie-switch-2/tree/01cd863ee6c50c676e32abf2b3c63e248e70fc0e/mac-mini-studio-house/pcie-shell-5x5x2-pd6)不改作 386H 的球图、焊盘和接线。

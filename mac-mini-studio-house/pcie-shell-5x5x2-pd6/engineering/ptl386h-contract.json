@@ -1,0 +1,122 @@
+{
+  "cpu": "Intel Core Ultra 9 386H",
+  "sku_source": "https://www.intel.com/content/www/us/en/products/sku/245529/intel-core-ultra-9-processor-386h-18m-cache-up-to-4-90-ghz/specifications.html",
+  "datasheet_source": "https://cdrdv2-public.intel.com/872188/872188-001.pdf",
+  "package": "FCBGA2540",
+  "memory": {
+    "technology": "LPDDR5X",
+    "channels_x16": 8,
+    "package_refs": [
+      "U2",
+      "U3",
+      "U7",
+      "U8"
+    ],
+    "bits_per_package": 32,
+    "package_density_Gbit": 192,
+    "packages": 4,
+    "ranks_per_subchannel": 2,
+    "package_ball_count": 315,
+    "target_GiB": 96,
+    "supplier_part_number": null,
+    "firmware_training_verified": false
+  },
+  "slot_targets": {
+    "L1": {
+      "controller": "A",
+      "generation": 4,
+      "root_group": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "root_config_width": 4,
+      "target_width": 4,
+      "wire_lane_subset": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    "R1": {
+      "controller": "B",
+      "generation": 4,
+      "root_group": [
+        "B1",
+        "B2",
+        "B3",
+        "B4"
+      ],
+      "root_config_width": 4,
+      "target_width": 4,
+      "wire_lane_subset": [
+        "B1",
+        "B2",
+        "B3",
+        "B4"
+      ]
+    },
+    "L2": {
+      "controller": "C",
+      "generation": 5,
+      "root_group": [
+        "C1",
+        "C2"
+      ],
+      "root_config_width": 2,
+      "target_width": 2,
+      "wire_lane_subset": [
+        "C1",
+        "C2"
+      ]
+    },
+    "R2": {
+      "controller": "C",
+      "generation": 5,
+      "root_group": [
+        "C3",
+        "C4"
+      ],
+      "root_config_width": 2,
+      "target_width": 2,
+      "wire_lane_subset": [
+        "C3",
+        "C4"
+      ]
+    },
+    "L3": {
+      "controller": "D",
+      "generation": 5,
+      "root_group": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "root_config_width": 4,
+      "target_width": 2,
+      "wire_lane_subset": null
+    },
+    "R3": {
+      "controller": "D",
+      "generation": 5,
+      "root_group": [
+        "D5",
+        "D6",
+        "D7",
+        "D8"
+      ],
+      "root_config_width": 4,
+      "target_width": 2,
+      "wire_lane_subset": null
+    }
+  },
+  "processor_lanes": 20,
+  "negotiated_lane_target": 16,
+  "native_gbe": false,
+  "pcie_switch": null,
+  "ballout_verified": false,
+  "production_ready": false
+}

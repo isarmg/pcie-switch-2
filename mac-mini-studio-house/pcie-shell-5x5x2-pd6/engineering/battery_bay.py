@@ -4,17 +4,17 @@ from pathlib import Path
 import cadquery as cq
 from copper_core import block,EPS
 from full_contour import prism,export,WALL,Z
-from rear_usb_mounts import mounting
+from rear_usbc import build
 
-PACK_Z=(3,15)
+PACK_Z=(WALL+1,15)
 BMS_XY=(-40,44,40,57)
-BMS_Z=(3,11)
+BMS_Z=(WALL+1,12)
 PACK_LIMIT_Y=41
 TARGET_WH=100
 
 def check(out):
-    source=out/'pd6-265H-rear-usbc-bolted.step'
-    if not source.exists():mounting(out)
+    build(out)  # Rebuild current design rather than reusing a previous fixture variant.
+    source=out/'pd6-with-386H-and-rear-usbc.step'
     base=cq.importers.importStep(str(source)).val().Solids()
     cavity=prism(WALL,WALL,Z)
     tray=prism(WALL+1,*PACK_Z)

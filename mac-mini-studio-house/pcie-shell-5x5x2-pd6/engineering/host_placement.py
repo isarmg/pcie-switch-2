@@ -5,18 +5,20 @@ import json
 from pathlib import Path
 import cadquery as cq
 from full_contour import prism, export, profile, wire, WALL, Z, PCB_T, HOST_TOP
-from cable_direct import make
+from cable_direct import make, ROWS
 from copper_core import block, EPS
+
+from ptl386h_contract import CPU, SKU, PKG_MAX_PRE_SMT_MM, RAM, validate
 
 BOARD_TOP=Z+PCB_T
 # [x, y, body width, body depth, height]. Asterisk = provisional package height.
 # Identifiers here are mechanical object names, not a schematic or a qualified BOM.
 PLACED={
- 'U1':('Core Ultra 7 265H*','CPU',(-13,-8.5,50,25,3.0),'https://www.intel.com/content/www/us/en/products/sku/241750/intel-core-ultra-7-processor-265h-24m-cache-up-to-5-30-ghz/specifications.html'),
- 'U2':('LPDDR5X candidate','RAM',(-46.5,-8.5,12.4,15,1.3),'https://www.micron.com/products/memory/lpddr-components/lpddr5x/part-catalog/part-detail/mt62f4g32d8dv-023-ait-c'),
- 'U3':('LPDDR5X candidate','RAM',(-29,16,12.4,15,1.3),'https://www.micron.com/products/memory/lpddr-components/lpddr5x/part-catalog/part-detail/mt62f4g32d8dv-023-ait-c'),
- 'U7':('LPDDR5X candidate','RAM',(-13,16,12.4,15,1.3),'https://www.micron.com/products/memory/lpddr-components/lpddr5x/part-catalog/part-detail/mt62f4g32d8dv-023-ait-c'),
- 'U8':('LPDDR5X candidate','RAM',(3,16,12.4,15,1.3),'https://www.micron.com/products/memory/lpddr-components/lpddr5x/part-catalog/part-detail/mt62f4g32d8dv-023-ait-c'),
+ 'U1':(CPU,'CPU',(-13,-8.5,50,25,PKG_MAX_PRE_SMT_MM),SKU),
+ 'U2':('192-Gbit x32 ODP reserve','RAM',(-46.5,-8.5,12.4,15,1.6),'https://cdrdv2-public.intel.com/872188/872188-001.pdf#page=157'),
+ 'U3':('192-Gbit x32 ODP reserve','RAM',(-29,16,12.4,15,1.6),'https://cdrdv2-public.intel.com/872188/872188-001.pdf#page=157'),
+ 'U7':('192-Gbit x32 ODP reserve','RAM',(-13,16,12.4,15,1.6),'https://cdrdv2-public.intel.com/872188/872188-001.pdf#page=157'),
+ 'U8':('192-Gbit x32 ODP reserve','RAM',(3,16,12.4,15,1.6),'https://cdrdv2-public.intel.com/872188/872188-001.pdf#page=157'),
  'U4':('TPS26750','PD',(41,43,4,4,1),'https://www.ti.com/lit/ds/symlink/tps26750.pdf'),
  'U5':('TPD4S480','PD',(42.5,50,3,3,1),'https://www.ti.com/product/TPD4S480/part-details/TPD4S480RUKR'),
  'U6':('BQ25756','PD',(34,34,6,5,1),'https://www.ti.com/lit/ds/symlink/bq25756.pdf'),
@@ -33,9 +35,9 @@ REGIONS={
  'EC / FLASH':(-52,9,-39,24),
 }
 for d,name in [(-1,'L'),(1,'R')]:
-    for i,y in enumerate((-32.7,0,32.7),1):
+    for i,y in enumerate(ROWS,1):
         x0,x1=sorted((d*54,d*58))
-        REGIONS[f'{name}{i} DRIVE CABLE LANDING']=(x0,y-4,x1,y+4)
+        REGIONS[f"{name}{i} DRIVE CABLE LANDING"]=(x0,y-4,x1,y+4)
 
 def layout(out):
     out.mkdir(parents=True,exist_ok=True)
@@ -71,7 +73,7 @@ def layout(out):
         'status':'mechanical placement candidate; no schematic, nets, qualified pinmap or power validation',
         'base_assembly_solids':len(base),'mounted_package_envelopes':len(bodies),
         'assembled_STEP_solids_after_readback':len(base)+len(bodies),
-        'lpddr5x_package_candidate_qty':4,'candidate_bus_width_bits':128,'candidate_capacity_GiB':64,
+        'cpu':CPU,'package':'FCBGA2540','memory':RAM,'active_slot_targets':validate(),
         'CPU_memory_topology_and_training_verified':False,
         'cpu_package_board_power_target_W':50,'pcb_max_height_mm':HOST_TOP-Z,'actual_draft_highest_point_mm':max(s.BoundingBox().zmax for s in bodies.values()),
         'package_xywhh_and_sources':PLACED,'reserved_regions_xyxy_mm':REGIONS,
@@ -117,9 +119,9 @@ def draw_preview(out,edge):
             offsets={'U4':(46,38),'U5':(24,45),'U6':(36,29)}
             ax.annotate(n,(x,y),xytext=offsets[ref],fontsize=7,arrowprops={'arrowstyle':'-','lw':.55})
         else:
-            ax.text(x,y,ref+'\n'+('265H' if k=='CPU' else 'LPDDR5X'),ha='center',va='center',fontsize=8,color='white')
+            ax.text(x,y,ref+'\n'+('386H' if k=='CPU' else 'LPDDR5X'),ha='center',va='center',fontsize=8,color='white')
     ax.set(xlim=(-65,65),ylim=(-65,65),aspect='equal');ax.axis('off')
-    fig.text(.11,.935,'PD6  |  265H motherboard placement',fontsize=22,weight='bold',color='#204049')
+    fig.text(.11,.935,'PD6  |  386H motherboard placement',fontsize=22,weight='bold',color='#204049')
     fig.text(.11,.891,'Four LPDDR5X x32 candidates · G4 full outline · no switch or daughterboard',fontsize=10,color='#375a50')
     fig.text(.11,.068,'Solid: package bodies   Dashed: allocated but unselected functions',fontsize=10,color='#375a50')
     fig.text(.11,.044,'Mechanical only. CPU height provisional. No netlist, routing or fabrication release.',fontsize=9,color='#4e5d59')

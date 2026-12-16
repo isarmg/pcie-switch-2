@@ -7,42 +7,42 @@
   "copper_lid_qty": 2,
   "left_high_axis_center_mm": 40.5,
   "right_low_axis_center_mm": 32.5,
-  "mating_axis_delta_z_mm": 8,
+  "mating_axis_delta_z_mm": 8.0,
   "left_right_device_row_y_mm": [
-    -32.7,
-    0,
-    32.7
+    -32.3,
+    0.0,
+    32.3
   ],
-  "device_nominal_thickness_mm": 6,
-  "copper_stack_nominal_height_mm": 18,
+  "device_nominal_thickness_mm": 6.0,
+  "copper_stack_nominal_height_mm": 18.0,
   "reserved_thermal_interface_and_stack_tolerance_mm": 0,
   "mating_alignment_note": "Opposing housing projections match exactly in Y; centered cable housing is an allocation, not a selected part.",
-  "socket_body_fore_aft_delta_mm": 0,
+  "socket_body_fore_aft_delta_mm": 0.0,
   "socket_body_fore_aft_ranges_mm": [
     [
-      -44.79,
-      -20.61
+      -44.39,
+      -20.21
     ],
     [
       -12.09,
       12.09
     ],
     [
-      20.61,
-      44.79
+      20.21,
+      44.39
     ]
   ],
   "cable_corridor_count": 6,
   "corridor_nominal_xy_mm": [
-    1.35,
-    7
+    0.87,
+    7.0
   ],
   "corridor_terminal_height_mm": 18.6,
   "connector_limits": "centered cable-mount housing envelope; exact part, offset, and cable exit unverified",
-  "assumed_not_approved_mating_depth_mm": 4,
+  "assumed_not_approved_mating_depth_mm": 4.0,
   "step_sha256": {
-    "pd6-one-pcb-cabled-assembly.step": "513cd2502fda1aa5147d66bb75908bfb263ab9fa9b333d01ab8142fcb0d3fa02",
-    "pd6-integral-copper-core.step": "c81af1940778517b3fc26e2c7ba325b1004bf4be109d391c5f83824ea6652d2d",
-    "pd6-cable-corridors-reference.step": "34b8f25a87eadce43b5a2ea8a46adb855619805aeb0df3cfd0395149a2cb62e6"
+    "pd6-one-pcb-cabled-assembly.step": "1a3503f9165ff2f5ba5f4bd075839921ed0e426e53d18e7a9f52c70ef7bdac3a",
+    "pd6-integral-copper-core.step": "00a2a26bad4601d7c2a7054d71d923bfecd52a5badd79df813781d9d98e0e26e",
+    "pd6-cable-corridors-reference.step": "0c150a30c9bbf8e8cf8f762c1a75c758675eff523f88a00ef4b28a1292b33dd4"
   }
 }

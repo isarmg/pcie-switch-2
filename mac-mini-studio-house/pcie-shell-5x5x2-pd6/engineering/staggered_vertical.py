@@ -25,18 +25,18 @@ Z_BOARD_LOW=26.0
 def bbox(xy,lo,hi):
     return block(xy,lo,hi)
 
-def boxes(engagement=ASSUMED_ENGAGEMENT, *, device_h=DEVICE_H, row_y_bias=.30):
+def boxes(engagement=ASSUMED_ENGAGEMENT, *, device_h=DEVICE_H, row_y_bias=.30, face=FACE, channels=CHANNELS):
     all={}
     for side,name,z,edge in ((-1,'LEFT-HIGH',40.5,45.5),(1,'RIGHT-LOW',32.5,36.5)):
-        thickness=sorted((side*FACE,side*(FACE+BOARD_T)))
+        thickness=sorted((side*face,side*(face+BOARD_T)))
         all['sideboard-'+name]=('sideboard',(thickness[0],-50.9,thickness[1],50.9),36.2 if side<0 else Z_BOARD_LOW,edge)
-        for i, nominal_y in enumerate(CHANNELS,1):
+        for i, nominal_y in enumerate(channels,1):
             cy=nominal_y+side*row_y_bias
             part=name+str(i)
-            x_end=side*(FACE-CONNECTOR_AXIAL+engagement)
+            x_end=side*(face-CONNECTOR_AXIAL+engagement)
             a,b=sorted((x_end,x_end-side*LENGTH))
             all['disk-'+part]=('disk',(a,cy-WIDTH/2,b,cy+WIDTH/2),z-device_h/2,z+device_h/2)
-            a,b=sorted((side*FACE,side*(FACE-CONNECTOR_AXIAL)))
+            a,b=sorted((side*face,side*(face-CONNECTOR_AXIAL)))
             yc=cy-side*CARD_DATUM_OFFSET
             all['socket-'+part]=('socket',(a,yc-CONNECTOR_ALONG_EDGE/2,b,yc+CONNECTOR_ALONG_EDGE/2),
                                 z-CONNECTOR_ACROSS_EDGE/2,z+CONNECTOR_ACROSS_EDGE/2)
@@ -152,7 +152,7 @@ def plot(out,reserves):
     b=axes[-1]
     b.set_title('侧剖：母座轴线相差 8 mm',fontproperties=bold,color=fg,fontsize=13)
     b.add_patch(Rectangle((-63.5,0),127,50.8,fc='#cbd8dd',ec=fg))
-    b.add_patch(Rectangle((-61.5,2),123,46.8,fc='#f7fafb',ec=fg,lw=.7))
+    b.add_patch(Rectangle((-60.5,WALL),121,HEIGHT-2*WALL,fc='#f7fafb',ec=fg,lw=.7))
     for z in (27.5,35.5,43.5):
         b.add_patch(Rectangle((-58.2,z),116.4,2,fc='#d99e73',ec='#875c44',lw=.75))
     for k,(part,(x,y,X,Y),lo,hi) in reserves.items():

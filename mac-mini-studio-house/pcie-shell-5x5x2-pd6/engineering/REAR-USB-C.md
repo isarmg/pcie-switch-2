@@ -1,17 +1,8 @@
-# 265H 六盘版：后面板双 USB-C 与 50 W CPU 预算
+# 后置双竖向 USB-C：单主板直接焊接
 
-- 主机换用 [Intel Core Ultra 7 265H](https://www.intel.com/content/www/us/en/products/sku/241750/intel-core-ultra-7-processor-265h-24m-cache-up-to-5-30-ghz/specifications.html)。封装 FCBGA2049，50×25 mm，Intel 标称 28 条 PCIe 通道，布局维持六路 x4 候选。不以封装尺寸相同推定球位、内存设计或 BIOS 已兼容。50 W 是本机 CPU 设计预算，不是公开规格或已有测试结果。
-- J1 后面板左位负责数据，目标走 265H 集成 Thunderbolt 4 路径，接口速率需整条链路验证，不靠占用六盘根端口实现；本板为主机，普通 TB4 不会自动把裸盘呈现给另一台电脑。
-- J2 后面板右位独立接收 USB PD 3.1 EPR，目标 48 V/5 A。主板集成 PD 控制和供电路径，不在底层新增小板。端子可参考 [Molex 支持 48 V/5 A 的系列](https://www.molex.com/content/dam/molex/molex-dot-com/en_us/pdf/datasheets/987651-4081.pdf)，系列标称不能替代具体料号、焊盘、接地和 EPR 验证。
-- 后面板两口 X 中心分别为 −38.1 与 +38.1 mm（左右按整机俯视、从机前定义），水平中心距 76.2 mm。两口 Z=25.4 mm，竖向居中。名义开孔宽 4.1×高 9.8 mm（长边竖向）、插口前端超出名义后缘 0.7 mm。端口轴线比 PCB 上表面高 6.8 mm，需选加高型或同板固定结构，不加转接小板。STEP 含真实实体布尔开孔与带插口空腔/舌片的端口占位，不是方块图；按实物公差、插头外壳、应力与 EMI 重新签核开孔。
-- 两只竖口背后分别给下铜盖和一体铜芯后缘作局部让位；三件铜件仍相互独立且各为单一实体。六盘、E1.S 母座及四层布局不变。总装 STEP 包含壳体、六盘、母座、铜件、主板和双口，不包含尚未定型的电池包。无电气、插拔、PD 或 TB4 合规结论。
+采用 [Mac mini 2024 后置端口](https://www.ifixit.com/News/104302/all-hail-the-return-of-upgradeable-storage-mac-mini-2024-teardown)的固定方式，而不是它可单独拆换的前置端口。两个母座由同一块主板焊接，不使用 USB 线束、独立托架、四颗旧 M2 固定孔或转接板；不复刻苹果连接器料号。
 
-复算：在本目录运行 `python -B rear_usbc.py --out ./dual-usbc-out`。从新输出目录生成带两个后壁开口的壳、265H 主板组件及总装，核查 STEP 回读、端口与板载封装、六路预留线束以及壳壁的碰撞。
-
-## 独立螺丝固定、免拆焊的端口
-
-参考 [Apple Mac mini 2024 的前 USB-C](https://support.apple.com/en-us/121002)：安装/维修将机械固定和可拔电气连接分开。不是复刻其焊接式后口，也不增加电气小板。J1/J2 各设一件被动托架与 2 个 M2 螺丝几何占位。通过主板的 Ø2.25 mm 非金属化通孔实现装配，背面只是支撑环包络。托架和最终承力柱、机壳链接、卡扣/止口及载荷仍需结构定版。两端口独立可拔线束，不把端口母座直接焊在主板上；板端插座如何装配不是“任何地方均无焊料”的承诺。
-
-数据线束必须按目标 USB4/TB4 链路验证，供电线束必须单独核查 48 V、5 A、温升与保持力，不复用未经认证的苹果线束。当前没有采购料号，也没有通过实际插拔或电气认证。
-
-复算螺丝版：在本目录运行 `python -B rear_usb_mounts.py --out ./dual-usbc-out`。该入口回读整机、输出两托架、四螺丝、四后支撑占位及钻孔后的主板。只签核名义模型不碰撞，不代表进行过承力或疲劳试验。
+- 两口同在后壁，X = ±38.1 mm，中心距 **76.2 mm**；中心 Z = **25.4 mm**，开口长边沿 Z。名义开口宽 4.1 × 高 9.8 mm；插口端面比后壁名义外缘突出 0.7 mm。
+- J1 左口目标为 TB4/USB4 数据；J2 右口目标为 USB PD 3.1 EPR 48 V/5 A。端口轴线须比 PCB 顶面高 6.8 mm，所画的是带开槽和一体下接区的占位，不含虚构针脚。[Amphenol 的 Upright 标准例](https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/customerpresentation/usb_type_c_connector_cable_productpresentation.pdf#page=9)只到 3.4 mm 中心高，不能拿来直接替本设计定型。须分别证明数据口速率、电源口额定值、板端焊盘／锚脚、整机插头间隙及实际插拔载荷。
+- 3 mm 壳厚按内缩重建，保留 G4 外轮廓；两口的后壁孔用实体差集开出。铜件随新内轮廓重算，盘组保持正交和左右对齐，盘位 Y 统一为 −32.3 / 0 / +32.3 mm。六个 SSD、母座及通道占位独立保留，但台阶及角部变紧，不把名义不碰撞当作量产。
+- [机械回读](rear-usbc-check.json)不包含实际电气焊接、接地、40 Gb/s 链路、EPR 或耐久测试。

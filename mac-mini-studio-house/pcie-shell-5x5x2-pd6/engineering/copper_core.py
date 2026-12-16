@@ -7,7 +7,7 @@ import sys
 from functools import reduce
 import cadquery as cq
 sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
-from build_pcie_shell import DEPTH, WALL, extend, export
+from full_contour import DEPTH, WALL, extend, export
 from print_models.build import wire
 from print_models.profiles import boundary
 
@@ -64,7 +64,7 @@ def front_view_plot(path,core):
     a.set_title('俯视：浅色为盘槽，周围保留铜料',fontproperties=bold,color=color,fontsize=13)
     # Section through the center of the long cavities, away from the connector.
     for lo,hi,fc in [(27.5,29.5,'#e4ad86'),(29.5,43.5,'#c98257'),(43.5,45.5,'#e4ad86')]:
-        b.add_patch(Rectangle((-61,lo),122,hi-lo,fc=fc,ec=color,lw=1))
+        b.add_patch(Rectangle((-60.25,lo),120.5,hi-lo,fc=fc,ec=color,lw=1))
     for z in (29.5,37.5):
         for col in COLS:
             b.add_patch(Rectangle((col-16.15,z),32.30,6,fc='#f8f6ef',ec='none'))
