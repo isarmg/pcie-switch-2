@@ -6,7 +6,7 @@ from pathlib import Path
 import cadquery as cq
 
 from build_pcie_shell import DEPTH, HEIGHT, TOP, WALL, bounds, export, extend, generate
-from print_models.build import wire
+from print_models.build import planar_face, verify_wire, wire
 from print_models.config import json_write, sha
 from print_models.profiles import boundary
 from check_compact_fit import BOARD
@@ -17,6 +17,10 @@ HOST_LIMIT = 8.5
 COPPER_Z = (27.5, 35.5, 43.5)
 INTERFACE_Z = (29.5, 35.45, 37.5, 43.45)
 COPPER_MM = 2.0
+COPPER_PROFILE_OFFSET_FROM_WALL_MM = 0.25
+BANK_SHIFT_Y_MM = -1.05
+BACKPLANE_RELIEF = (-48.5, 55.98, 48.5, 57.78)
+
 INTERFACE_ALLOWANCE_MM = 0.05
 PD_V, PD_A = 48, 5
 EFFICIENCY_BUDGET = 0.90
@@ -71,6 +75,16 @@ def block(box):
     return cq.Solid.makeBox(x1-x0, y1-y0, z1-z0, cq.Vector(x0, y0, z0))
 
 
+def plate_profile():
+    return extend(boundary("mac-mini", "g4", WALL+COPPER_PROFILE_OFFSET_FROM_WALL_MM)[0], DEPTH)
+
+
+def copper_plate(z):
+    plate = cq.Solid.extrudeLinear(wire(plate_profile(), z), [], (0, 0, COPPER_MM))
+    x0, y0, x1, y1 = BACKPLANE_RELIEF
+    return plate.cut(block((x0, y0, z-.1, x1, y1, z+COPPER_MM+.1)), tol=1e-7)
+
+
 def layout():
     boxes = {
         "PD and DC-DC reserve": (-56, -48, 3, -7, 48, 15),
@@ -78,8 +92,10 @@ def layout():
         "Host board full-height reserve": (-55, -51, 17, 55, 51, 17+HOST_LIMIT),
         "New backplane laminate reserve": (-48.25, 57.33, 28.3, 48.25, 58.53, 45.7),
     }
+    slim = DEPTH/2-WALL-COPPER_PROFILE_OFFSET_FROM_WALL_MM
     for i, z in enumerate(COPPER_Z, 1):
-        boxes[f"Copper plate {i}"] = (-48.25, -54, z, 48.25, 45, z+COPPER_MM)
+        # Bounding records; actual plate shape is the G4 wire and enclosed relief, not the rectangle.
+        boxes[f"Copper plate {i}"] = (-slim, -slim, z, slim, slim, z+COPPER_MM)
     # Reserved dielectric interface volumes, not validated film specifications.
     for i, z in enumerate(INTERFACE_Z, 1):
         boxes[f"Dielectric interface allowance {i}"] = (-48.25, -54, z, 48.25, 45,
@@ -91,6 +107,10 @@ def layout():
             boxes[drive] = (x-15.75, -57.33, z, x+15.75, 54.16, z+5.9)
             boxes[socket] = (x-14, 48.28, z-.05, x+14, 57.33, z+5.95)
             mating.add(frozenset((drive, socket)))
+    for name, original in tuple(boxes.items()):
+        if name.startswith(("E1S ", "Socket ", "Dielectric ", "New backplane")):
+            x0, y0, z0, x1, y1, z1=original
+            boxes[name]=(x0,y0+BANK_SHIFT_Y_MM,z0,x1,y1+BANK_SHIFT_Y_MM,z1)
     return boxes, mating
 
 
@@ -101,7 +121,8 @@ def volume(shape):
 def validate(boxes, mating):
     inner = extend(boundary("mac-mini", "g4", WALL)[0], DEPTH)
     cavity = cq.Solid.extrudeLinear(wire(inner, WALL), [], (0, 0, TOP-WALL))
-    pieces = {name: block(box) for name, box in boxes.items()}
+    pieces = {name: (copper_plate(box[2]) if name.startswith("Copper plate") else block(box))
+              for name, box in boxes.items()}
     for name, solid in pieces.items():
         missing = volume(solid.cut(cavity, tol=1e-7))
         if missing > EPS:
@@ -138,6 +159,14 @@ def main(out):
     basis = host_basis()
     boxes, mating = layout()
     parts = validate(boxes, mating)
+    plate_file = out/f"{STUDY}-copper-plate.step"
+    plate = export(copper_plate(0), plate_file)
+    copper_top = planar_face(plate, COPPER_MM)
+    copper_slot, = copper_top.innerWires()
+    web_mm = copper_top.outerWire().distance(copper_slot)
+    if web_mm < .9:
+        raise ValueError(f"Backplane slot wall ligament below packaging target: {web_mm}")
+    contour = verify_wire(plate_profile(), copper_top.outerWire(), COPPER_MM, 4)
     envelope = export(cq.Compound.makeCompound(list(parts.values())), out/f"{STUDY}-internals.step")
     complete = export(cq.Compound.makeCompound([shell, envelope]), out/f"{STUDY}-assembly.step")
     if len(envelope.Solids()) != 23 or len(complete.Solids()) != 25:
@@ -161,7 +190,14 @@ def main(out):
         "drive_sandwich": {"height_mm": 18.0, "copper_plates": 3, "plate_thickness_mm": COPPER_MM,
                            "interface_allowance_count": 4, "each_interface_allowance_mm": INTERFACE_ALLOWANCE_MM,
                            "no_pad_compression_or_part_tolerance_validated": True,
-                           "plate_body_xy_mm": [96.5, 99], "copper_estimated_mass_g": 513.6},
+                           "plate_maximum_xy_mm": [DEPTH-2*(WALL+COPPER_PROFILE_OFFSET_FROM_WALL_MM)]*2,
+                           "outline": "same underlying Mac mini G4; true inward normal clearance",
+                           "plate_edge_clearance_normal_mm": COPPER_PROFILE_OFFSET_FROM_WALL_MM,
+                           "bank_shift_toward_front_mm": abs(BANK_SHIFT_Y_MM),
+                           "backplane_pass_through_xyxy_mm": BACKPLANE_RELIEF,
+                           "smallest_web_around_backplane_slot_mm": round(float(web_mm), 4),
+                           "plate_outer_wire_STEP_check": contour,
+                           "copper_estimated_mass_g": round(volume(plate)*3*0.00896,1)},
         "static_cavity_and_nonmating_part_intersection_pass": True,
         "allowed_connector_card_edge_envelope_overlaps": len(mating),
         "shell_solids": len(shell.Solids()), "step_readback_solids": len(complete.Solids()),
@@ -169,7 +205,7 @@ def main(out):
                          "cables, supports and service stroke", "copper attachment, component-height tolerance, dielectric and heat extraction", "enclosure cutouts and assembly sequence",
                          "PD negotiation, sustained power, loss of source and battery safety",
                          "signal integrity, power integrity and cooling"],
-        "sha256": {p.name: sha(p) for p in (assembly, out/f"{STUDY}-internals.step",
+        "sha256": {p.name: sha(p) for p in (assembly, plate_file, out/f"{STUDY}-internals.step",
                                            out/f"{STUDY}-assembly.step")},
     }
     json_write(out/"pd6-layout-validation.json", report)

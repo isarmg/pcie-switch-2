@@ -132,6 +132,12 @@
       96,
       12
     ],
-    "pd_battery_separation_mm": 13
+    "pd_battery_separation_mm": 13,
+    "copper_planform": "G4 shell inside contour with machining allowance and enclosed backplane slot",
+    "copper_nominal_normal_clearance_mm": 0.25,
+    "copper_xy_envelope_mm": [
+      122.5,
+      122.5
+    ]
   }
 }

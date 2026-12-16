@@ -1,6 +1,6 @@
 import unittest
 
-from build_pd6_layout import layout, power_budget, validate
+from build_pd6_layout import BACKPLANE_RELIEF, copper_plate, layout, power_budget, validate
 
 
 class SixBayStudy(unittest.TestCase):
@@ -14,7 +14,11 @@ class SixBayStudy(unittest.TestCase):
                          boxes["PD and DC-DC reserve"][3], 13)
         self.assertAlmostEqual(boxes["Copper plate 3"][5] - boxes["Copper plate 1"][2], 18)
         self.assertAlmostEqual(boxes["E1S 2.1"][2]-boxes["E1S 1.1"][5], 2.1)
-        self.assertLess(boxes["Copper plate 2"][4], boxes["Socket 1.1"][1])
+        self.assertAlmostEqual(copper_plate(0).BoundingBox().xlen, 122.5, places=4)
+        backplane = boxes["New backplane laminate reserve"]
+        self.assertLess(BACKPLANE_RELIEF[1],backplane[1])
+        self.assertGreater(BACKPLANE_RELIEF[3],backplane[4])
+        self.assertGreater(boxes["Copper plate 2"][4], boxes["Socket 1.1"][1])
 
     def test_collision_and_protrusion_rejected(self):
         boxes, mating = layout()
