@@ -5,7 +5,7 @@ import hashlib
 import json
 from pathlib import Path
 import cadquery as cq
-from staggered_vertical import boxes, gross_space, FACE, ASSUMED_ENGAGEMENT, CLEAR, CARD_DATUM_OFFSET
+from staggered_vertical import boxes, gross_space, FACE, ASSUMED_ENGAGEMENT, CLEAR, CONNECTOR_ALONG_EDGE, CONNECTOR_AXIAL, CONNECTOR_ACROSS_EDGE
 from copper_core import blank, block, OUTER_Z, CORE_Z, WEB_Z, EPS
 from full_contour import prism, profile, wire, export, WALL, Z, PCB_T
 
@@ -17,6 +17,20 @@ DEVICE_H=DISK_Z[0][1]-DISK_Z[0][0]
 AXES=tuple((lo+hi)/2 for lo,hi in DISK_Z)
 STACK_H=OUTER_Z[1]-OUTER_Z[0]
 
+def direct_boxes():
+    """Centered cable receptacle allocations, not an approved part drawing."""
+    drives={n: v for n,v in boxes(device_h=DEVICE_H,row_y_bias=0).items() if v[0]=='disk'}
+    housings={}
+    for name,(_,xy,lo,hi) in drives.items():
+        side=-1 if 'LEFT' in name else 1
+        y=(xy[1]+xy[3])/2
+        z=(lo+hi)/2
+        x0,x1=sorted((side*FACE,side*(FACE-CONNECTOR_AXIAL)))
+        dy=CONNECTOR_ALONG_EDGE/2
+        dz=CONNECTOR_ACROSS_EDGE/2
+        housings['socket-'+name[5:]]=('socket',(x0,y-dy,x1,y+dy),z-dz,z+dz)
+    return drives,housings
+
 def check_alignment(drives,housings):
     assert len(drives)==len(housings)==6
     rows={-1:[],1:[]}
@@ -27,8 +41,14 @@ def check_alignment(drives,housings):
         axis=(lo+hi)/2
         assert hi-lo==DEVICE_H
         assert axis==(sz0+sz1)/2==AXES[side<0]
-        assert abs((socket[1]+socket[3])/2+side*CARD_DATUM_OFFSET-y)<EPS
+        assert abs((socket[1]+socket[3])/2-y)<EPS
         rows[side].append(y)
+    for i in range(1,4):
+        _,(lx0,ly0,lx1,ly1),lz0,lz1=housings[f'socket-LEFT-HIGH{i}']
+        _,(rx0,ry0,rx1,ry1),rz0,rz1=housings[f'socket-RIGHT-LOW{i}']
+        assert abs(lx0+rx1)<EPS and abs(lx1+rx0)<EPS
+        assert (ly0,ly1)==(ry0,ry1)
+        assert abs(lz0-rz0-8)<EPS and abs(lz1-rz1-8)<EPS
     assert sorted(rows[-1])==sorted(rows[1])
     assert AXES[1]-AXES[0]==8 and STACK_H==18
     return sorted(rows[-1])
@@ -36,9 +56,8 @@ def check_alignment(drives,housings):
 def make(out):
     out.mkdir(parents=True, exist_ok=True)
     cavity=gross_space()
-    original=boxes(device_h=DEVICE_H,row_y_bias=0)
-    drives={n:s for n,s in original.items() if s[0]=='disk'}
-    housings={n:s for n,s in original.items() if s[0]=='socket'}
+    drives,housings=direct_boxes()
+    original=drives|housings
     rows=check_alignment(drives,housings)
     main=prism(WALL+1,Z,Z+PCB_T)
     parts={n:block(xy,z0,z1) for n,(k,xy,z0,z1) in (drives|housings).items()}
@@ -111,10 +130,12 @@ def make(out):
        "left_right_device_row_y_mm":rows,
        "device_nominal_thickness_mm":DEVICE_H,"copper_stack_nominal_height_mm":STACK_H,
        "reserved_thermal_interface_and_stack_tolerance_mm":0,
-       "mating_alignment_note":"Disk rows share Y datums. Opposite orientations mirror the asymmetric reference housing; its envelope center is not the mating datum.",
+       "mating_alignment_note":"Opposing housing projections match exactly in Y; centered cable housing is an allocation, not a selected part.",
+       "socket_body_fore_aft_delta_mm":0.0,
+       "socket_body_fore_aft_ranges_mm":[[round(housings[f"socket-LEFT-HIGH{i}"][1][j],2) for j in (1,3)] for i in range(1,4)],
        "cable_corridor_count":6,"corridor_nominal_xy_mm":[round(CABLE_X[1]-CABLE_X[0],2),CABLE_WIDTH],
        "corridor_terminal_height_mm":CABLE_Z0,
-       "connector_limits":"reference geometry from previous sockets only; a real cable receptacle must be dimensioned separately",
+       "connector_limits":"centered cable-mount housing envelope; exact part, offset, and cable exit unverified",
        "assumed_not_approved_mating_depth_mm":ASSUMED_ENGAGEMENT,
        "step_sha256":hashes}
     (out/"pd6-no-daughterboards.json").write_text(json.dumps(r,indent=2)+"\n")
@@ -132,20 +153,20 @@ def draw(out,reserves,routes):
     f,(a,b)=p.subplots(1,2,figsize=(12,6.3),dpi=155,facecolor=bg,gridspec_kw={'width_ratios':[1,1.25]})
     f.subplots_adjust(top=.80,bottom=.16,left=.045,right=.96,wspace=.17)
     f.text(.055,.927,'只有一块主板，六个 E1.S 母座用线直连',fontproperties=bold,fontsize=25,color=fg)
-    f.text(.056,.869,'左侧接上层，右侧接下层；盘位纵向对齐，母座插合高度相差 8 mm。',fontproperties=font,fontsize=13,color=fg)
+    f.text(.056,.869,'左右母座本体逐个对齐，前后错位 0 mm；左侧比右侧高 8 mm。',fontproperties=font,fontsize=13,color=fg)
     pth=wire(profile(0),0)
     a.add_patch(Polygon([(v.x,v.y) for v in pth.positions([i/850 for i in range(850)])],fc='#dcE9ec',ec=fg,lw=1.65))
     a.set(xlim=(-68,68),ylim=(-70,68));a.set_aspect('equal');a.axis('off')
     for n,(_,(x,y,X,Y),lo,hi) in reserves.items():
         if not n.startswith('socket-'):continue
         left='LEFT' in n
-        a.add_patch(Rectangle((x,y),X-x,Y-y,fc='#286f83' if left else '#ba743f',ec='none',alpha=.28))
+        a.add_patch(Rectangle((x,y),X-x,Y-y,fc='#286f83' if left else '#ba743f',ec='none',alpha=.84))
     for y in sorted({round((xy[1]+xy[3])/2,5) for n,(_,xy,_,_) in reserves.items() if n.startswith('disk-')}):
         a.plot([-54,54],[y,y],ls='--',lw=.9,color=fg,alpha=.45)
         a.scatter([-54,54],[y,y],c=['#286f83','#aa5b30'],s=31,zorder=4)
     for x,name,col in [(-30,'左高 · 上层 ×3','#286f83'),(30,'右低 · 下层 ×3','#aa5b30')]:
         a.text(x,3,name,ha='center',va='center',fontproperties=bold,fontsize=10,color=col)
-    a.set_title('俯视：圆点为插合基准，浅色为母座占位',fontproperties=bold,color=fg,fontsize=14)
+    a.set_title('俯视：母座本体前后对齐',fontproperties=bold,color=fg,fontsize=14)
     b.add_patch(Rectangle((-63.5,0),127,50.8,fc='#f8fafb',ec=fg,lw=1.35))
     b.add_patch(Rectangle((-58.4,27.5),116.8,18,fc='#e3b293',ec='#906149',lw=1))
     for n,(k,(x,y,X,Y),lo,hi) in reserves.items():
@@ -162,7 +183,7 @@ def draw(out,reserves,routes):
     b.text(5,sum(AXES)/2,'8 mm',va='center',color=fg,fontsize=10,bbox=dict(fc=bg,ec='none',pad=1))
     b.set(xlim=(-67,67),ylim=(-5,56));b.axis('off')
     b.set_title('横剖：线缆沿两侧下到主板',fontproperties=bold,color=fg,fontsize=14)
-    f.text(.055,.081,'6 mm 盘体 ×2 + 2 mm 铜板 ×3 = 18 mm；未计绝缘导热层和装配公差。母座外形仍为参考。',fontproperties=font,color=fg,fontsize=11)
+    f.text(.055,.081,'6 mm 盘体 ×2 + 2 mm 铜板 ×3 = 18 mm；未计绝缘导热层和装配公差。母座为目标占位，尚未选定料号。',fontproperties=font,color=fg,fontsize=11)
     f.savefig(out/'no-daughterboards.png')
 
 if __name__=='__main__':

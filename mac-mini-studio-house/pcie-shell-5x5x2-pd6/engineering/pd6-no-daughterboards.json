@@ -7,27 +7,42 @@
   "copper_lid_qty": 2,
   "left_high_axis_center_mm": 40.5,
   "right_low_axis_center_mm": 32.5,
-  "mating_axis_delta_z_mm": 8.0,
+  "mating_axis_delta_z_mm": 8,
   "left_right_device_row_y_mm": [
     -32.7,
-    0.0,
+    0,
     32.7
   ],
-  "device_nominal_thickness_mm": 6.0,
-  "copper_stack_nominal_height_mm": 18.0,
+  "device_nominal_thickness_mm": 6,
+  "copper_stack_nominal_height_mm": 18,
   "reserved_thermal_interface_and_stack_tolerance_mm": 0,
-  "mating_alignment_note": "Disk rows share Y datums. Opposite orientations mirror the asymmetric reference housing; its envelope center is not the mating datum.",
+  "mating_alignment_note": "Opposing housing projections match exactly in Y; centered cable housing is an allocation, not a selected part.",
+  "socket_body_fore_aft_delta_mm": 0,
+  "socket_body_fore_aft_ranges_mm": [
+    [
+      -44.79,
+      -20.61
+    ],
+    [
+      -12.09,
+      12.09
+    ],
+    [
+      20.61,
+      44.79
+    ]
+  ],
   "cable_corridor_count": 6,
   "corridor_nominal_xy_mm": [
     1.35,
-    7.0
+    7
   ],
   "corridor_terminal_height_mm": 18.6,
-  "connector_limits": "reference geometry from previous sockets only; a real cable receptacle must be dimensioned separately",
-  "assumed_not_approved_mating_depth_mm": 4.0,
+  "connector_limits": "centered cable-mount housing envelope; exact part, offset, and cable exit unverified",
+  "assumed_not_approved_mating_depth_mm": 4,
   "step_sha256": {
-    "pd6-one-pcb-cabled-assembly.step": "62d12a4873ff845dd91b70e9a8f9801f34d9f4197f176a8e94e30ce35f197146",
-    "pd6-integral-copper-core.step": "6e57d581b565d40f477362e5a2e42bf89f3442412ef9461eb2ec6fe6a804c6a6",
-    "pd6-cable-corridors-reference.step": "aed02eedacf72394cced9c2f7217669662c95f6d064a22025a70d0d45f6eda1c"
+    "pd6-one-pcb-cabled-assembly.step": "513cd2502fda1aa5147d66bb75908bfb263ab9fa9b333d01ab8142fcb0d3fa02",
+    "pd6-integral-copper-core.step": "c81af1940778517b3fc26e2c7ba325b1004bf4be109d391c5f83824ea6652d2d",
+    "pd6-cable-corridors-reference.step": "34b8f25a87eadce43b5a2ea8a46adb855619805aeb0df3cfd0395149a2cb62e6"
   }
 }
