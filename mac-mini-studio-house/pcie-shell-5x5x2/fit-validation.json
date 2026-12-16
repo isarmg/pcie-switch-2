@@ -1,0 +1,24 @@
+{
+  "step_sha256": "4c07ff5195dd508fde72efaa58a2b5baacf5677e732b5d19f6d3cdb62bd59236",
+  "step_solids": 455,
+  "slots": 12,
+  "pitch_mm": 8,
+  "ssd_thickness_mm": 5.9,
+  "board_height_mm": 46.0,
+  "internal_height_mm": 46.8,
+  "nominal_vertical_free_mm": 0.8,
+  "full_mate_pcb_face_to_drive_front_mm": 114.66,
+  "through_panel_port_pieces_excluded": 10,
+  "rear_ports_aligned_to_global_skin": {
+    "front_mm": -0.5506,
+    "rear_mm": 0.1031
+  },
+  "rear_ports_shifted_to_curved_skin": {
+    "front_mm": -0.8645,
+    "rear_mm": 0.417
+  },
+  "best_front_plus_rear_free_mm": -0.4032,
+  "best_lateral_shift_mm": 0.9,
+  "clearance_model": "rectangular component/SSD envelopes; sampled G4; no tolerance, guides, service stroke or plug",
+  "full_fit_verified": false
+}

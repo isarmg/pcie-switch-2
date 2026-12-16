@@ -76,5 +76,23 @@
     "fabrication_ready": false,
     "drc_geometry_warnings": 8,
     "drc_reported_unconnected_items": 499
+  },
+  "active_E1S_mechanical_target": {
+    "profile": "5x5x2",
+    "external_mm": [
+      127,
+      127,
+      50.8
+    ],
+    "wall_roof_floor_mm": 2,
+    "slots": 12,
+    "slot_pitch_mm": 8,
+    "ssd_thickness_assumption_mm": 5.9,
+    "baseline": "current_E1S_PEX88096_review",
+    "shell_generator": "mac-mini-studio-house/build_pcie_shell.py",
+    "check": "mac-mini-studio-house/check_compact_fit.py",
+    "shell_validation": "mac-mini-studio-house/pcie-shell-5x5x2/validation.json",
+    "fit_validation": "mac-mini-studio-house/pcie-shell-5x5x2/fit-validation.json",
+    "assembled_fit_verified": false
   }
 }
