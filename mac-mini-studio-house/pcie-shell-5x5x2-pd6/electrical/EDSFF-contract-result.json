@@ -1,0 +1,15 @@
+{
+  "standard": "Published SFF-TA-1009 rev 4.1a, Table 5-3",
+  "snia": "https://members.snia.org/document/dl/26837",
+  "slots": 6,
+  "media_contacts_each": 56,
+  "total_media_contacts": 336,
+  "differential_pairs_each": {
+    "tx": 4,
+    "rx": 4,
+    "common_reference_clock": 1
+  },
+  "assigned_cpu_balls": 0,
+  "assigned_board_side_connector_pins": 0,
+  "released_for_power_on": false
+}
