@@ -83,7 +83,7 @@ the host-start-only button is pressed. Dock stop should never abruptly
 drop an operating host's PD connection. Actual transport authentication
 and capability are **not implemented** by the policy harness.
 
-[Current right fascia](DOCK-RIGHT-SERVICE.md): only right vertical face is cut; both switches, AC inlet, EPR output and exhaust are on that face. Concealed bottom intake stays. The model establishes envelope only, not wiring, mains or fan qualification.
+[Current right fascia](../cooling-dock/DOCK-RIGHT-SERVICE.md): only right vertical face is cut; both switches, AC inlet, EPR output and exhaust are on that face. Concealed bottom intake stays. The model establishes envelope only, not wiring, mains or fan qualification.
 
 Reproduce with `node pd6-epr-240w-policy.cjs > pd6-epr-240w-policy.json`.
 13 power checks, 12 dock-button interlock checks and 13,440 crossed input

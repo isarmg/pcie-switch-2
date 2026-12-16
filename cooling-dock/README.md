@@ -1,0 +1,8 @@
+# Storage Mini · 制冷供电底座
+
+200 × 200 × 100 mm，底进右出，两个按钮、AC 输入、USB-C EPR 输出都在右侧。其他三个立面不开孔。
+
+- [右侧风道和占位](DOCK-RIGHT-SERVICE.md) · [可复算 STEP 源码](dock_right_service.py)
+- [200 W 冷量核算](PD6-VC-200W.md) · [48 V 供电状态与接口](../mainboard/PD6-EPR-240W-QUALIFICATION.md)
+
+当前是工程方案，冷量、实际风量和市电安全未通过实物验证。

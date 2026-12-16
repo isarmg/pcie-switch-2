@@ -3,10 +3,8 @@ import argparse
 import hashlib
 from pathlib import Path
 import json
-import sys
 from functools import reduce
 import cadquery as cq
-sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
 from full_contour import DEPTH, WALL, extend, export
 from print_models.build import wire
 from print_models.profiles import boundary

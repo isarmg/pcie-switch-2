@@ -1,4 +1,4 @@
-"""Geometry-only near-wall G4 motherboard envelopes. Run from engineering/."""
+"""Geometry-only near-wall G4 motherboard envelopes. Run from host-assembly/."""
 import argparse
 from itertools import combinations
 import hashlib
@@ -6,11 +6,11 @@ import json
 from pathlib import Path
 import sys
 
-ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT))
+REPO_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO_ROOT / "mac-mini-studio-house"))
+sys.path.insert(0, str(REPO_ROOT / "mainboard"))
 import cadquery as cq
 from build_pcie_shell import DEPTH, HEIGHT, extend, export
-from pd6_platform import PLACEMENT
 from print_models.build import planar_face, verify_wire, wire
 from print_models.profiles import boundary
 
@@ -22,8 +22,15 @@ HOST_TOP = 25.5
 EPS = 1e-5
 
 # XY allocation only: boxes mean available area, not routed boards or validated components.
-ZONES = dict(PLACEMENT)
-ZONES.update(
+ZONES = dict(
+    CPU_386H_PACKAGE=(-38, -21, 12, 4),
+    SOLDERED_LPDDR5X_LEFT=(-53, -22, -40, 5),
+    SOLDERED_LPDDR5X_REAR=(-36, 8, -10, 28),
+    EC_AND_FLASH=(-53, 10, -39, 26),
+    STORAGE_REFCLK_AND_SIDEBANDS=(-6, 10, 15, 32),
+    STORAGE_CORRIDOR_A=(-48, 38, -19, 49),
+    STORAGE_CORRIDOR_B=(-14, 38, 14, 49),
+    STORAGE_CORRIDOR_C=(19, 38, 48, 49),
     CPU_LOW_PROFILE_VRM=(-55, -47, 15, -26),
     INTEGRATED_PD_EPR_DC_DC=(19, -50, 53, 22),
     REAR_DATA_IO_SIDEBAND=(31, 25, 55, 34),
