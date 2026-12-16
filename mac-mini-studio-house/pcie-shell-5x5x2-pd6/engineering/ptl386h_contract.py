@@ -1,14 +1,14 @@
 """Panther Lake H484 logical allocations. No CPU balls or end-to-end signoff."""
 CPU = 'Intel Core Ultra 9 386H'
 SKU = 'https://www.intel.com/content/www/us/en/products/sku/245529/intel-core-ultra-9-processor-386h-18m-cache-up-to-4-90-ghz/specifications.html'
-DATASHEET = 'https://cdrdv2-public.intel.com/872188/872188-001.pdf'
+DATASHEET = 'https://cdrdv2-public.intel.com/872188/872188-002.pdf'
 PKG_MAX_PRE_SMT_MM = 1.176 + .090
 RAM = dict(technology='LPDDR5X', channels_x16=8, package_refs=('U2','U3','U7','U8'),
            bits_per_package=32, package_density_Gbit=192, packages=4,
            ranks_per_subchannel=2, package_ball_count=315, target_GiB=96,
            supplier_part_number=None, firmware_training_verified=False)
-# Board-defined slot names. For D, keep all 8 lanes reserved for two x4 root groups;
-# two correctly ordered PCIe pairs per group are selected only after ballout/strap review.
+# Intel 872188-002 Fig. 21, non-reversed links. D is 2 x4 roots with lanes 0/1 in each routed to the drive.
+ROOT_PORTS = {"L1":1, "R1":5, "L2":9, "R2":10, "L3":11, "R3":12}
 PORTS = {
     'L1': ('A',4,(1,2,3,4),4),
     'R1': ('B',4,(1,2,3,4),4),
@@ -35,7 +35,7 @@ def validate(ports=PORTS, memory=RAM, use_native_gbe=False):
         seen.update(symbols)
         active[slot]={'controller':group,'generation':gen,'root_group':symbols,
                       'root_config_width':len(lanes),'target_width':trained,
-                      'wire_lane_subset':None if group=='D' else symbols}
+                      'root_port':ROOT_PORTS[slot],'wire_lane_subset':symbols[:trained]}
     for group,(_,widths) in MODES.items():
         pos=1
         groups=[]

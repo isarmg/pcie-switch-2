@@ -1,7 +1,7 @@
 {
   "cpu": "Intel Core Ultra 9 386H",
   "sku_source": "https://www.intel.com/content/www/us/en/products/sku/245529/intel-core-ultra-9-processor-386h-18m-cache-up-to-4-90-ghz/specifications.html",
-  "datasheet_source": "https://cdrdv2-public.intel.com/872188/872188-001.pdf",
+  "datasheet_source": "https://cdrdv2-public.intel.com/872188/872188-002.pdf",
   "package": "FCBGA2540",
   "memory": {
     "technology": "LPDDR5X",
@@ -33,6 +33,7 @@
       ],
       "root_config_width": 4,
       "target_width": 4,
+      "root_port": 1,
       "wire_lane_subset": [
         "A1",
         "A2",
@@ -51,6 +52,7 @@
       ],
       "root_config_width": 4,
       "target_width": 4,
+      "root_port": 5,
       "wire_lane_subset": [
         "B1",
         "B2",
@@ -67,6 +69,7 @@
       ],
       "root_config_width": 2,
       "target_width": 2,
+      "root_port": 9,
       "wire_lane_subset": [
         "C1",
         "C2"
@@ -81,6 +84,7 @@
       ],
       "root_config_width": 2,
       "target_width": 2,
+      "root_port": 10,
       "wire_lane_subset": [
         "C3",
         "C4"
@@ -97,7 +101,11 @@
       ],
       "root_config_width": 4,
       "target_width": 2,
-      "wire_lane_subset": null
+      "root_port": 11,
+      "wire_lane_subset": [
+        "D1",
+        "D2"
+      ]
     },
     "R3": {
       "controller": "D",
@@ -110,7 +118,11 @@
       ],
       "root_config_width": 4,
       "target_width": 2,
-      "wire_lane_subset": null
+      "root_port": 12,
+      "wire_lane_subset": [
+        "D5",
+        "D6"
+      ]
     }
   },
   "processor_lanes": 20,

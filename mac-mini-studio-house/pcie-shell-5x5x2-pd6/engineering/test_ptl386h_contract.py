@@ -7,11 +7,11 @@ class Contract(unittest.TestCase):
         self.assertEqual(sorted((v['generation'],v['target_width']) for v in links.values()),
                          [(4,4)]*2+[(5,2)]*4)
         self.assertEqual(len({lane for v in links.values() for lane in v['root_group']}),20)
-    def test_d_root_groups_are_x4_and_no_ungrounded_ball_assignment(self):
+    def test_d_root_groups_are_x4_and_logical_lane_numbers(self):
         for slot in ('L3','R3'):
             link=validate()[slot]
             self.assertEqual(link['root_config_width'],4)
-            self.assertIsNone(link['wire_lane_subset'])
+            self.assertEqual(link["wire_lane_subset"], ("D1","D2") if slot=="L3" else ("D5","D6"))
     def test_no_invented_d_x2_bifurcation(self):
         with self.assertRaises(ValueError):
             validate(PORTS | {'L3':('D',5,(1,2),2),'R3':('D',5,(5,6),2)})
