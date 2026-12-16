@@ -1,0 +1,164 @@
+{
+  "status": "mechanical placement candidate; no schematic, nets, qualified pinmap or power validation",
+  "base_assembly_solids": 16,
+  "mounted_package_envelopes": 6,
+  "assembled_STEP_solids_after_readback": 22,
+  "pcb_max_height_mm": 8.5,
+  "actual_draft_highest_point_mm": 21.6,
+  "package_xywhh_and_sources": {
+    "U1": [
+      "Core Ultra 5 225H*",
+      "CPU",
+      [
+        -13,
+        -8.5,
+        50,
+        25,
+        3.0
+      ],
+      "https://www.intel.com/content/www/us/en/products/sku/241749/intel-core-ultra-5-processor-225h-18m-cache-up-to-4-90-ghz/specifications.html"
+    ],
+    "U2": [
+      "LPDDR5X candidate",
+      "RAM",
+      [
+        -46.5,
+        -8.5,
+        12.4,
+        15,
+        1.3
+      ],
+      "https://www.micron.com/products/memory/lpddr-components/lpddr5x/part-catalog/part-detail/mt62f4g32d8dv-023-ait-c"
+    ],
+    "U3": [
+      "LPDDR5X candidate",
+      "RAM",
+      [
+        -29,
+        16,
+        12.4,
+        15,
+        1.3
+      ],
+      "https://www.micron.com/products/memory/lpddr-components/lpddr5x/part-catalog/part-detail/mt62f4g32d8dv-023-ait-c"
+    ],
+    "U4": [
+      "TPS26750",
+      "PD",
+      [
+        43,
+        -39,
+        4,
+        4,
+        1
+      ],
+      "https://www.ti.com/lit/ds/symlink/tps26750.pdf"
+    ],
+    "U5": [
+      "TPD4S480",
+      "PD",
+      [
+        48,
+        -47,
+        3,
+        3,
+        1
+      ],
+      "https://www.ti.com/product/TPD4S480/part-details/TPD4S480RUKR"
+    ],
+    "U6": [
+      "BQ25756",
+      "PD",
+      [
+        29,
+        -27,
+        6,
+        5,
+        1
+      ],
+      "https://www.ti.com/lit/ds/symlink/bq25756.pdf"
+    ]
+  },
+  "reserved_regions_xyxy_mm": {
+    "CPU VRM": [
+      -49,
+      -46,
+      12,
+      -25
+    ],
+    "EPR FILTER / MAIN DC-DC": [
+      19,
+      -21,
+      51,
+      8
+    ],
+    "DC IN / PACK POWER PATH": [
+      20,
+      11,
+      51,
+      22
+    ],
+    "USB-C EPR AT FRONT EDGE": [
+      29,
+      -57,
+      43,
+      -50
+    ],
+    "DATA I/O AT REAR": [
+      -19,
+      48,
+      27,
+      57
+    ],
+    "REFCLK / RESET": [
+      -4,
+      10,
+      16,
+      27
+    ],
+    "EC / FLASH": [
+      -52,
+      9,
+      -39,
+      24
+    ],
+    "L1 DRIVE CABLE LANDING": [
+      -58,
+      -36.7,
+      -54,
+      -28.700000000000003
+    ],
+    "L2 DRIVE CABLE LANDING": [
+      -58,
+      -4,
+      -54,
+      4
+    ],
+    "L3 DRIVE CABLE LANDING": [
+      -58,
+      28.700000000000003,
+      -54,
+      36.7
+    ],
+    "R1 DRIVE CABLE LANDING": [
+      54,
+      -36.7,
+      58,
+      -28.700000000000003
+    ],
+    "R2 DRIVE CABLE LANDING": [
+      54,
+      -4,
+      58,
+      4
+    ],
+    "R3 DRIVE CABLE LANDING": [
+      54,
+      28.700000000000003,
+      58,
+      36.7
+    ]
+  },
+  "battery_capacity_design_target_Wh_min": 100,
+  "battery_pack_fit_verified": false
+}
