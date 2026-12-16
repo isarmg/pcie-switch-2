@@ -1,26 +1,18 @@
-# 386H 六盘存储主机 · 5 × 5 × 2 英寸
+# Storage Mini · 六盘存储主机
 
-当前设计为 **Core Ultra 9 386H、板载 96 GB LPDDR5X、单主板直连六个 E1.S**。CPU 维持 50 W 封装功耗目标，不装 PEX88096 或其他 PCIe 交换芯片。较旧的 265H 和 2 mm 壳资料仅保留作历史参考，不能用于本版下单。
+当前基线：**Core Ultra 9 386H、板载 96 GB LPDDR5X 目标、单主板直连六块 E1.S、不装 PEX88096**。CPU 封装功率目标上限 50 W，外壳 127 × 127 × 50.8 mm，侧壁和顶底厚 3 mm，G4 圆角不变。
 
-| 项目 | 当前设计 |
-|---|---|
-| 主板 | G4 内轮廓，最大 119 × 119 mm；1.6 mm PCB 仅为机械占位 |
-| 盘位 | Gen5 ×2 四盘、Gen4 ×4 两盘；20 条根端口资源，目标实际链宽合计 16 条。详见[平台与盘位分配](engineering/PTL386H.md) |
-| 板载内存 | 四颗 192 Gbit ×32、315 球 ODP，八个 ×16 子通道，两 Rank。按 Intel 96 GB 配置预留，未锁定内存料号 |
-| 后置 USB-C | 同一块主板直焊两个竖口，取消 USB 线束、托架和独立螺丝固定；左数据目标 TB4，右 PD 3.1 EPR 输入目标 240 W。见[后壁与接口](engineering/REAR-USB-C.md) |
-| 外壳 | 外形 127 × 127 × 50.8 mm，不改 G4 圆角；侧壁、顶、底名义 3 mm，内腔最大 121 × 121 × 44.8 mm |
-| 铜与盘组 | 铜件 G4 外接 120.5 × 120.5 mm；上下各 2 mm 铜盖，中间一体铜芯。每盘 6.0 mm，18 mm 仅为无公差、无导热绝缘层的叠高 |
-| 底舱 | 仅电池和保护板；[100 Wh 是目标](engineering/BATTERY-BAY.md)，未确定电池 |
+- [双均热板、实心铜填充与底座接触](engineering/PD6-DUAL-VAPOR-CHAMBERS.md)：CPU 上方和两层 SSD 之间各一块 2 mm 密封均热板，上排盘保留侧向插拔空间。
+- [八节电池结构](engineering/PD6-DOCK-MOUNT.md)：19 mm 电池舱，8×18650 和四角保护板占位；电池侧 1 mm 铜背板和绝缘不接冷板。
+- [48 V EPR 供电和电池路径](engineering/PD6-EPR-240W-QUALIFICATION.md)：48 V / 5 A 额定输入，240 W 是供电能力，不是常态发热；[入口保护子图](engineering/epr_front/PD6-EPR-48V-EFUSE.md)。20 V 输入是旧备选。
+- [独立制冷供电底座](engineering/DOCK-RIGHT-SERVICE.md)：200 × 200 × 100 mm、底进右出、右面双按钮和 AC/PD 接口、其余三个立面封闭；[200 W 冷量敏感性](engineering/PD6-VC-200W.md)。
+- [主板平台与直连盘位的校核边界](engineering/PTL386H.md)：目标配置，不代表已验证全部根端口或已完成板载内存训练。
 
-## 复现当前机械包络
-
-在本目录执行：
+复算现行机械包络（CadQuery 2.7）：
 
 ```sh
 cd engineering
-python -B -m unittest -v test_ptl386h_contract test_budget
-python -B full_contour.py --out ./pd6-386h-out
-python -B battery_bay.py --out ./pd6-386h-out
+python pd6_dock_mount.py --with-vapor-chambers --out /tmp/storage-mini
 ```
 
-生成主板机械轮廓、后壁、铜芯、接口和带底舱占位的整机 STEP。[壳与接口](engineering/rear-usbc-check.json)、[主板放置](engineering/host-placement-check.json)和[底舱](engineering/battery-bay-check.json)均是机械报告；不是已布线的 KiCad 主板。386H BGA、96 GB 颗粒、固件训练、电源、信号完整性和装配公差尚未完成，**不可投产**。早期 265H [设计快照](https://github.com/isarmg/pcie-switch-2/tree/01cd863ee6c50c676e32abf2b3c63e248e70fc0e/mac-mini-studio-house/pcie-shell-5x5x2-pd6)不改作 386H 的球图、焊盘和接线。
+原脚本、文件名及内部工程代号保留，避免破坏复算和可追溯性。**当前不是制造发布版**：整板布局和布线、精确厂商资料、线束/接口、热测及电气安全台架待完成。

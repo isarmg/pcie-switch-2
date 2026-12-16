@@ -1,4 +1,20 @@
-# PCIe switch PCB 当前工程
+# Storage Mini
+
+**Storage Mini** 是一台 5 × 5 × 2 英寸、六盘 E1.S 的独立存储主机。老 PCIe Switch 设计与原文件路径作为历史参考保留。
+
+| 当前项目 | 设计基线 |
+| --- | --- |
+| 主机 | 127 × 127 × 50.8 mm，3 mm G4 圆角外壳；Core Ultra 9 386H、板载 96 GB 目标，CPU 50 W 上限 |
+| 存储 | 六块 E1.S，单主板直连，无 PEX88096；上游资源、精确球位和通道配置仍需平台验证 |
+| 供电 | USB‑C PD 3.1 EPR 48 V / 5 A 额定；八节 18650 的 19 mm 电池舱，支持备用、补峰和动态分配快充 |
+| 主机热路 | 两块 2 mm 均热板，上层 SSD 周围为实心铜填充，SSD 面可朝下贴冷板 |
+| 外置制冷供电底座 | 200 × 200 × 100 mm，200 W 冷量目标，明纬 LOP‑600‑48；底部进风，四个立面只在右侧开孔与安装双按钮 |
+
+[现行设计入口](mac-mini-studio-house/pcie-shell-5x5x2-pd6/README.md) · [48 V 入口保护原理图](mac-mini-studio-house/pcie-shell-5x5x2-pd6/engineering/epr_front/PD6-EPR-48V-eFuse.kicad_sch) · [右侧底座风道](mac-mini-studio-house/pcie-shell-5x5x2-pd6/engineering/DOCK-RIGHT-SERVICE.md)
+
+**状态：未达到可生产。** 已验证部分机械 STEP、功率策略、热敏感性和入口 eFuse 原理图。整板、关键器件资格、合规和实物台架未完成。
+
+## 历史 PCIe Switch 工程
 
 | 版本 | 规格 | KiCad 工程 | 最终 STEP |
 | --- | --- | --- | --- |
@@ -10,15 +26,11 @@
 
 100 × 46 mm 版采用实型号 PEX88096 和 Core Ultra 7 258V，已核对差分线端到端连通。制造审查仍有 499 项未连接，完整启动、供电和高速通道验证待完成。 [制造审查](outputs/E1S_PEX88096_Gen4/Compact_100x46/FAB_STATUS.md)
 
-## 当前装配目标：5 × 5 × 2 英寸 / 12 × E1.S
+### 历史十二盘外壳
 
-外包络 127 × 127 × 50.8 mm，侧壁、顶板和底板名义 2 mm；以 100 × 46 mm PEX88096 板为机械审核基线。旧 5 × 8 × 2 英寸不是当前版本。外壳 STEP 可复算并通过回读；含母座插合的现有 12 盘包络最优仍有约 0.40 mm 干涉，未通过整机装配，也不是可投板版本。[模型生成与装配复算](mac-mini-studio-house/pcie-shell-5x5x2/README.md)
+[5 × 5 × 2 英寸十二盘机械审核版本](mac-mini-studio-house/pcie-shell-5x5x2/README.md)
 
-## 六盘 PD 小机箱（独立方案）
-
-同一 5×5×2 英寸机箱内改作 6×E1.S（3 列×2 层），USB-PD 3.1 EPR 240 W 输入，PD 接收与 DC-DC 集成到主板，底层只放短时备用电池和保护板。主方案改用 28 通道 Core Ultra 5 225H，CPU 封装限 50 W，去掉外部 PCIe 交换芯片，六盘规划各走独立 ×4。新主板双面包络目标 8.5 mm；三片 2 mm 铜板和两层盘合计 18 mm。已通过静态 STEP 包络与重开；尚未选定电源及电池、完成 PCB 或实测功耗。[装配与功率预算](mac-mini-studio-house/pcie-shell-5x5x2-pd6/README.md)
-
-## 检查与导出
+## 历史工程的检查与导出
 
 在 Windows 上使用 KiCad 10。以下构建命令适用于 RevW 和 RevP。
 
