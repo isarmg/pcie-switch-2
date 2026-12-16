@@ -1,0 +1,27 @@
+{
+  "CT_charge_delay_estimate_ms": [
+    153.72262773722628,
+    322.52500000000003
+  ],
+  "VDD_0_PIN_max_V": 0.52217,
+  "fall_V": [
+    10.918486428143426,
+    11.3017513515502
+  ],
+  "input_data_sha256": {
+    "SNIA SFF-TA-1009 4.1a": "81c28f0e3e3ec860bafbe407255c9ff0045d8f5b0be53816e13f2a04a0d997c7",
+    "TI SN74LVC1G97 SCES416O": "e329ed48af78c08ebbb3be8954a1a44fc44741718c26281891e5ed0e5a17a943",
+    "TI TPS3890 SLVSD65A": "ee79599730e7606ba9718d9820b411020e3dcd9ff7d44572f8ee63fead15b9d0"
+  },
+  "nominal_VDD_assumed_for_logic_V": [
+    3.135,
+    3.465
+  ],
+  "powered_PIN_max_low_V": 0.452222,
+  "powered_PIN_min_high_V": 2.381231191489362,
+  "rise_V": [
+    10.953974312276891,
+    11.39498362712249
+  ],
+  "supervisor_logic_boundary": "unverified below regulated VDD except VDD=0 static case"
+}
