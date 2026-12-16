@@ -1,0 +1,23 @@
+{
+  "status": "mechanical feasibility only; no chosen production cable, bend-radius or bracket verification",
+  "system_pcb_qty": 1,
+  "independent_daughterboards_qty": 0,
+  "disk_receptacle_qty": 6,
+  "copper_core_qty": 1,
+  "copper_lid_qty": 2,
+  "left_high_axis_center_mm": 40.5,
+  "right_low_axis_center_mm": 32.5,
+  "cable_corridor_count": 6,
+  "corridor_nominal_xy_mm": [
+    1.35,
+    7.0
+  ],
+  "corridor_terminal_height_mm": 18.6,
+  "connector_limits": "reference geometry from previous sockets only; a real cable receptacle must be dimensioned separately",
+  "assumed_not_approved_mating_depth_mm": 4.0,
+  "step_sha256": {
+    "pd6-one-pcb-cabled-assembly.step": "15c38714cf95e254c4c99d4f1944a783790a72aceb56ef4a906eb78219413be0",
+    "pd6-integral-copper-core.step": "d44641f4c89c423d2f8c5e4843871e57041aeff7e26e02ec0985e2128d35e611",
+    "pd6-cable-corridors-reference.step": "64f1da1986024f90832f3e5d068f28d79b060a3ce92a1830ebcf05cae3fff1bb"
+  }
+}
