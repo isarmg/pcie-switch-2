@@ -1,0 +1,34 @@
+import unittest
+
+from build_pd6_layout import layout, power_budget, validate
+
+
+class SixBayStudy(unittest.TestCase):
+    def test_reference_geometry(self):
+        boxes, mating = layout()
+        self.assertEqual(len(validate(boxes, mating)), 23)
+        self.assertEqual(len(mating), 6)
+        self.assertAlmostEqual(boxes["Copper plate 3"][5] - boxes["Copper plate 1"][2], 18)
+        self.assertAlmostEqual(boxes["E1S 2.1"][2]-boxes["E1S 1.1"][5], 2.1)
+        self.assertLess(boxes["Copper plate 2"][4], boxes["Socket 1.1"][1])
+
+    def test_collision_and_protrusion_rejected(self):
+        boxes, mating = layout()
+        boxes["Battery including protection reserve"] = (-8, -35, 3, 40, 35, 15)
+        with self.assertRaisesRegex(ValueError, "Unexpected overlap"):
+            validate(boxes, mating)
+        boxes, mating = layout()
+        boxes["New backplane laminate reserve"] = (-48.25, 59.5, 27.5, 48.25, 60.7, 43.1)
+        with self.assertRaisesRegex(ValueError, "exceeds the actual G4 cavity"):
+            validate(boxes, mating)
+
+    def test_epr_input_not_output(self):
+        p = power_budget()
+        self.assertEqual(p["input_max_W"],240)
+        self.assertEqual(p["estimated_downstream_W"],216)
+        self.assertEqual(p["remaining_other_loads_all_disks_active_W"],9)
+        self.assertEqual(p["remaining_other_loads_three_disks_active_W"],69)
+
+
+if __name__ == "__main__":
+    unittest.main()

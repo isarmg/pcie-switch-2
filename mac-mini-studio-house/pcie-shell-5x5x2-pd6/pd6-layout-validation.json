@@ -1,0 +1,275 @@
+{
+  "profile": "5x5x2-6e1s-pd",
+  "units": "mm",
+  "external_mm": [
+    127.0,
+    127.0,
+    50.8
+  ],
+  "internal_height_mm": 46.8,
+  "fixed_slots": 6,
+  "drive_layout": [
+    3,
+    2
+  ],
+  "disk_nominal_mm": [
+    31.5,
+    111.49,
+    5.9
+  ],
+  "parts_and_reservations_xyzxyz_mm": {
+    "PD and DC-DC reserve": [
+      -55,
+      -35,
+      3,
+      -7,
+      35,
+      15
+    ],
+    "Battery including protection reserve": [
+      6,
+      -35,
+      3,
+      54,
+      35,
+      15
+    ],
+    "Host board full-height reserve": [
+      -50,
+      -23,
+      17,
+      50,
+      23,
+      25.5
+    ],
+    "New backplane laminate reserve": [
+      -48.25,
+      57.33,
+      28.3,
+      48.25,
+      58.53,
+      45.7
+    ],
+    "Copper plate 1": [
+      -48.25,
+      -54,
+      27.5,
+      48.25,
+      45,
+      29.5
+    ],
+    "Copper plate 2": [
+      -48.25,
+      -54,
+      35.5,
+      48.25,
+      45,
+      37.5
+    ],
+    "Copper plate 3": [
+      -48.25,
+      -54,
+      43.5,
+      48.25,
+      45,
+      45.5
+    ],
+    "Dielectric interface allowance 1": [
+      -48.25,
+      -54,
+      29.5,
+      48.25,
+      45,
+      29.55
+    ],
+    "Dielectric interface allowance 2": [
+      -48.25,
+      -54,
+      35.45,
+      48.25,
+      45,
+      35.5
+    ],
+    "Dielectric interface allowance 3": [
+      -48.25,
+      -54,
+      37.5,
+      48.25,
+      45,
+      37.55
+    ],
+    "Dielectric interface allowance 4": [
+      -48.25,
+      -54,
+      43.45,
+      48.25,
+      45,
+      43.5
+    ],
+    "E1S 1.1": [
+      -48.25,
+      -57.33,
+      29.55,
+      -16.75,
+      54.16,
+      35.45
+    ],
+    "Socket 1.1": [
+      -46.5,
+      48.28,
+      29.5,
+      -18.5,
+      57.33,
+      35.5
+    ],
+    "E1S 1.2": [
+      -15.75,
+      -57.33,
+      29.55,
+      15.75,
+      54.16,
+      35.45
+    ],
+    "Socket 1.2": [
+      -14,
+      48.28,
+      29.5,
+      14,
+      57.33,
+      35.5
+    ],
+    "E1S 1.3": [
+      16.75,
+      -57.33,
+      29.55,
+      48.25,
+      54.16,
+      35.45
+    ],
+    "Socket 1.3": [
+      18.5,
+      48.28,
+      29.5,
+      46.5,
+      57.33,
+      35.5
+    ],
+    "E1S 2.1": [
+      -48.25,
+      -57.33,
+      37.55,
+      -16.75,
+      54.16,
+      43.449999999999996
+    ],
+    "Socket 2.1": [
+      -46.5,
+      48.28,
+      37.5,
+      -18.5,
+      57.33,
+      43.5
+    ],
+    "E1S 2.2": [
+      -15.75,
+      -57.33,
+      37.55,
+      15.75,
+      54.16,
+      43.449999999999996
+    ],
+    "Socket 2.2": [
+      -14,
+      48.28,
+      37.5,
+      14,
+      57.33,
+      43.5
+    ],
+    "E1S 2.3": [
+      16.75,
+      -57.33,
+      37.55,
+      48.25,
+      54.16,
+      43.449999999999996
+    ],
+    "Socket 2.3": [
+      18.5,
+      48.28,
+      37.5,
+      46.5,
+      57.33,
+      43.5
+    ]
+  },
+  "host_basis": {
+    "step_sha256": "4c07ff5195dd508fde72efaa58a2b5baacf5677e732b5d19f6d3cdb62bd59236",
+    "solids_by_group": {
+      "backplane_socket": 12,
+      "panel_usbc": 10,
+      "host_remainder": 433
+    },
+    "remaining_host_height_mm": 6.99,
+    "host_packaging_target_mm": 8.5,
+    "remaining_host_excludes": [
+      "rear I/O daughterboard",
+      "SSD sockets",
+      "heatsinks and thermal pads"
+    ]
+  },
+  "power_budget": {
+    "standard": "USB PD 3.1 EPR",
+    "contract_48V_5A_required": true,
+    "input_max_W": 240,
+    "planning_dc_efficiency_assumption": 0.9,
+    "estimated_downstream_W": 216.0,
+    "downstream_design_reserve_W": 20,
+    "CPU_budget_W": 37,
+    "six_disks_max_avg_W": 150,
+    "three_active_three_idle_W": 90,
+    "remaining_other_loads_all_disks_active_W": 9.0,
+    "remaining_other_loads_three_disks_active_W": 69.0,
+    "status": "assumptions only; do not enable unrestricted six-drive load or charge concurrently until measured"
+  },
+  "clearances_mm": {
+    "PD_to_battery_gap_x": 13,
+    "floor_to_power": 1,
+    "power_to_mainboard": 2,
+    "mainboard_to_sandwich": 2,
+    "disk_body_to_disk_body_vertical": 2.1,
+    "socket_to_socket_vertical": 2,
+    "sandwich_to_roof": 3.3
+  },
+  "drive_sandwich": {
+    "height_mm": 18.0,
+    "copper_plates": 3,
+    "plate_thickness_mm": 2.0,
+    "interface_allowance_count": 4,
+    "each_interface_allowance_mm": 0.05,
+    "no_pad_compression_or_part_tolerance_validated": true,
+    "plate_body_xy_mm": [
+      96.5,
+      99
+    ],
+    "copper_estimated_mass_g": 513.6
+  },
+  "static_cavity_and_nonmating_part_intersection_pass": true,
+  "allowed_connector_card_edge_envelope_overlaps": 6,
+  "shell_solids": 2,
+  "step_readback_solids": 25,
+  "not_verified": [
+    "shipping module selection",
+    "actual connector pin and locator geometry",
+    "cables, supports and service stroke",
+    "copper attachment, component-height tolerance, dielectric and heat extraction",
+    "enclosure cutouts and assembly sequence",
+    "PD negotiation, sustained power, loss of source and battery safety",
+    "signal integrity, power integrity and cooling"
+  ],
+  "sha256": {
+    "pcie-5x5x2-g4-assembly.step": "97bc0fe8a4ccb712a18ea6c0df01b24045e97b21abe9dd68b193d18bbe57fc9c",
+    "5x5x2-6e1s-pd-internals.step": "edce341a2059ac2fe7c3ae24ef9045b00e6213c937a6953f1694dd96a47ff5b1",
+    "5x5x2-6e1s-pd-assembly.step": "1c5055c5d8f4b373f322ed38fbc061c823f7d05d9f7bda8882e1e2fb9718f473"
+  }
+}

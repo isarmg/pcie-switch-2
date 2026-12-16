@@ -94,5 +94,29 @@
     "shell_validation": "mac-mini-studio-house/pcie-shell-5x5x2/validation.json",
     "fit_validation": "mac-mini-studio-house/pcie-shell-5x5x2/fit-validation.json",
     "assembled_fit_verified": false
+  },
+  "compact_PD6_mechanical_variant": {
+    "profile": "5x5x2",
+    "external_mm": [
+      127,
+      127,
+      50.8
+    ],
+    "wall_roof_floor_mm": 2,
+    "slots": 6,
+    "drive_layout": [
+      3,
+      2
+    ],
+    "PD_standard": "USB PD 3.1 EPR sink",
+    "PD_input_max_W": 240,
+    "PD_and_battery_same_layer": true,
+    "host_packaging_target_mm": 8.5,
+    "copper_plates": 3,
+    "copper_plate_mm": 2,
+    "drive_sandwich_nominal_mm": 18,
+    "nominal_static_envelope_verified": true,
+    "production_ready": false,
+    "readme": "mac-mini-studio-house/pcie-shell-5x5x2-pd6/README.md"
   }
 }
