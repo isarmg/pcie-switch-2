@@ -19,27 +19,27 @@
   ],
   "parts_and_reservations_xyzxyz_mm": {
     "PD and DC-DC reserve": [
-      -55,
-      -35,
+      -56,
+      -48,
       3,
       -7,
-      35,
+      48,
       15
     ],
     "Battery including protection reserve": [
       6,
-      -35,
+      -48,
       3,
-      54,
-      35,
+      55,
+      48,
       15
     ],
     "Host board full-height reserve": [
-      -50,
-      -23,
+      -55,
+      -51,
       17,
-      50,
-      23,
+      55,
+      51,
       25.5
     ],
     "New backplane laminate reserve": [
@@ -203,6 +203,23 @@
       43.5
     ]
   },
+  "planar_packaging_targets": {
+    "host_mm": [
+      110,
+      102
+    ],
+    "pd_mm": [
+      49,
+      96
+    ],
+    "battery_including_protection_mm": [
+      49,
+      96
+    ],
+    "host_ground_area_ratio_vs_old_100_by_46": 2.439,
+    "central_separation_channel_mm": 13,
+    "no_thermal_isolation_performance_claim": true
+  },
   "host_basis": {
     "step_sha256": "4c07ff5195dd508fde72efaa58a2b5baacf5677e732b5d19f6d3cdb62bd59236",
     "solids_by_group": {
@@ -269,7 +286,7 @@
   ],
   "sha256": {
     "pcie-5x5x2-g4-assembly.step": "97bc0fe8a4ccb712a18ea6c0df01b24045e97b21abe9dd68b193d18bbe57fc9c",
-    "5x5x2-6e1s-pd-internals.step": "edce341a2059ac2fe7c3ae24ef9045b00e6213c937a6953f1694dd96a47ff5b1",
-    "5x5x2-6e1s-pd-assembly.step": "1c5055c5d8f4b373f322ed38fbc061c823f7d05d9f7bda8882e1e2fb9718f473"
+    "5x5x2-6e1s-pd-internals.step": "df6ba02367a940db53218da0d5f9d070b5704e042caca98c7c81d48706bfc6de",
+    "5x5x2-6e1s-pd-assembly.step": "595cf02be10c55c2eec5507a65b1b3fe46f3ff17580cedc5f739d8fa024dfeb4"
   }
 }

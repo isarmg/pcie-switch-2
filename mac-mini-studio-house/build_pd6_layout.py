@@ -73,9 +73,9 @@ def block(box):
 
 def layout():
     boxes = {
-        "PD and DC-DC reserve": (-55, -35, 3, -7, 35, 15),
-        "Battery including protection reserve": (6, -35, 3, 54, 35, 15),
-        "Host board full-height reserve": (-50, -23, 17, 50, 23, 17+HOST_LIMIT),
+        "PD and DC-DC reserve": (-56, -48, 3, -7, 48, 15),
+        "Battery including protection reserve": (6, -48, 3, 55, 48, 15),
+        "Host board full-height reserve": (-55, -51, 17, 55, 51, 17+HOST_LIMIT),
         "New backplane laminate reserve": (-48.25, 57.33, 28.3, 48.25, 58.53, 45.7),
     }
     for i, z in enumerate(COPPER_Z, 1):
@@ -148,6 +148,11 @@ def main(out):
         "external_mm": [DEPTH, DEPTH, HEIGHT], "internal_height_mm": round(HEIGHT-2*WALL, 3),
         "fixed_slots": 6, "drive_layout": [3, 2], "disk_nominal_mm": [31.5,111.49,5.9],
         "parts_and_reservations_xyzxyz_mm": boxes,
+        "planar_packaging_targets": {"host_mm": [110,102], "pd_mm": [49,96],
+                                     "battery_including_protection_mm": [49,96],
+                                     "host_ground_area_ratio_vs_old_100_by_46": round(110*102/(100*46), 3),
+                                     "central_separation_channel_mm": 13,
+                                     "no_thermal_isolation_performance_claim": True},
         "host_basis": basis, "power_budget": power_budget(),
         "clearances_mm": {"PD_to_battery_gap_x": 13, "floor_to_power": 1,
                           "power_to_mainboard": 2, "mainboard_to_sandwich": 2,

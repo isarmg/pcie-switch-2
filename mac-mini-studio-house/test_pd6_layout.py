@@ -8,6 +8,10 @@ class SixBayStudy(unittest.TestCase):
         boxes, mating = layout()
         self.assertEqual(len(validate(boxes, mating)), 23)
         self.assertEqual(len(mating), 6)
+        self.assertEqual(boxes["Host board full-height reserve"][:2], (-55,-51))
+        self.assertEqual(boxes["Host board full-height reserve"][3:5], (55,51))
+        self.assertEqual(boxes["Battery including protection reserve"][0] -
+                         boxes["PD and DC-DC reserve"][3], 13)
         self.assertAlmostEqual(boxes["Copper plate 3"][5] - boxes["Copper plate 1"][2], 18)
         self.assertAlmostEqual(boxes["E1S 2.1"][2]-boxes["E1S 1.1"][5], 2.1)
         self.assertLess(boxes["Copper plate 2"][4], boxes["Socket 1.1"][1])

@@ -117,6 +117,21 @@
     "drive_sandwich_nominal_mm": 18,
     "nominal_static_envelope_verified": true,
     "production_ready": false,
-    "readme": "mac-mini-studio-house/pcie-shell-5x5x2-pd6/README.md"
+    "readme": "mac-mini-studio-house/pcie-shell-5x5x2-pd6/README.md",
+    "host_outline_envelope_mm": [
+      110,
+      102
+    ],
+    "power_board_reserve_mm": [
+      49,
+      96,
+      12
+    ],
+    "battery_with_protection_reserve_mm": [
+      49,
+      96,
+      12
+    ],
+    "pd_battery_separation_mm": 13
   }
 }
