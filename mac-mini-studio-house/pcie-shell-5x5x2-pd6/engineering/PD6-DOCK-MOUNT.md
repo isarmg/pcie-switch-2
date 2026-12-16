@@ -40,3 +40,13 @@ Reproduce:
 `python pd6_dock_mount.py --out /tmp/pd6-dock`
 (CadQuery 2.7 used). Geometry and STEP reopen checks are in that generator.
 Do not use the study as manufacturing drawings.
+
+## Optional conductive-web geometry
+
+Run the same generator with `--with-bridges` for the two front/rear copper
+webs, each 40 × 5.5 mm in plan and 17.2 mm tall. They connect the shared CPU
+plate and middle SSD plate to the cold lid without crossing the six drive or
+socket envelopes. An ideal parallel 1D copper-only estimate is 9.98 W/K;
+pockets, spreading, lid/TIM interfaces and manufacturing bond resistance are
+not included. This does not implement the additional PCB-to-cold-lid pickup
+or independent battery-to-air path from the thermal network.

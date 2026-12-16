@@ -54,7 +54,7 @@ def cylinder(x,y,o,z):
         return cq.Solid.makeCylinder(r,l,cq.Vector(x-l/2,y,z),cq.Vector(1,0,0))
     return cq.Solid.makeCylinder(r,l,cq.Vector(x,y-l/2,z),cq.Vector(0,1,0))
 
-def run(out):
+def run(out, with_bridges=False):
     out.mkdir(parents=True,exist_ok=True)
     Z=z_stack()
     L,H=Z['battery']
@@ -132,13 +132,29 @@ def run(out):
     assert all(t.intersect(s,tol=1e-7).Volume()<EPS for t in targets for s in (notched,copper_back,copper))
     assert all(s.isValid() for s in (shell,notched,copper_back,copper,center))
     # No connector body in output: sockets are unselected; this model only shows apertures and reliefs.
-    structural=[shell,notched,copper_back,copper,center,*packs,*sockets,*cells.values(),*bms,*ribs,*isolators]
+    bridges=[]
+    if with_bridges:
+        # Candidate fore/aft copper webs, out of six E1.S lateral insertion envelopes.
+        z0,z1=Z['SSD_CPU_copper'][0],Z['roof'][0]
+        bridges=[block((-20,bot,20,top),z0,z1) for bot,top in
+                 ((-57.,-51.5),(51.5,57.))]
+        # Side-edge sockets and apertures, SSDs, insulating bay and main PCB cannot be removed.
+        for rail in bridges:
+            assert rail.cut(inside,tol=1e-7).Volume()<EPS
+            assert all(rail.intersect(b,tol=1e-7).Volume()<EPS
+                       for b in (*packs,*sockets,*targets,notched,copper_back,*cells.values(),*bms))
+            assert rail.intersect(copper,tol=1e-7).Volume()>100
+            assert rail.intersect(center,tol=1e-7).Volume()>100
+        copper=copper.fuse(center,*bridges,tol=1e-7).clean()
+        assert copper.isValid() and len(copper.Solids())==1
+    structural=[shell,notched,copper_back,copper,*([center] if not with_bridges else []),
+                *packs,*sockets,*cells.values(),*bms,*ribs,*isolators]
     assert all(v.intersect(shell,tol=1e-7).Volume()<EPS for v in structural[1:])
     shape=cq.Compound.makeCompound(structural)
     # Lid is the dock contact face. A rigid rotation mounts E1.S side downward.
     dock=shape.rotate((0,0,0),(0,1,0),180).translate((0,0,float(TOTAL)))
     assert abs(dock.BoundingBox().zmin)<1e-5 and abs(dock.BoundingBox().zmax-float(TOTAL))<1e-5
-    result=export(dock,out/'PD6-8x18650-dock-mounted.step')
+    result=export(dock,out/('PD6-8x18650-thermal-webs.study.step' if with_bridges else 'PD6-8x18650-dock-mounted.step'))
     assert len(result.Solids())==len(shape.Solids())
     report={
        'status':'G4 geometry feasibility only; no validated battery pack, high-speed connector, machining or power',
@@ -154,7 +170,13 @@ def run(out):
        'upper_SSD_component_face':'faces cold lid; mount-inverted in exported CAD',
        'lower_SSD_component_face':'faces middle copper; mount-inverted in exported CAD',
        'copper_capacitor_relief':'reserved, actual SSD component mapping unavailable',
-       'CPU_lowerSSD_to_cold_lid': 'thermal bridges need connector/drive insertion route and interface data',
+       'CPU_lowerSSD_to_cold_lid': ('two connected fore/aft copper web envelopes; real TIM, clamps, machining and board pickup TBD'
+           if with_bridges else 'thermal bridges need connector/drive insertion route and interface data'),
+       'optional_fore_aft_webs': ({
+           'count':2,'each_plan_mm':[40,5.5],'each_Z_length_mm':17.2,
+           'bulk_Cu_nominal_parallel_W_per_K':round(2*390*(40*5.5e-6)/(.0172),2),
+           'scope':'ideal 1D copper-only estimate, excludes source spreading, contacts and lid. Not an effective system value.'
+       } if with_bridges else None),
        'dock_contact_nominal_mm':COLD_FOOTPRINT,
        'dock_contact_rotation':'Y 180deg then +50.8mm Z',
        'surface_gel':'not present; individual test windows pending isolation and temperature validation',
@@ -165,10 +187,12 @@ def run(out):
        'port_solid_intersection_without_relief_mm3':[round(v,3) for v in ports_conflict],
        'USB_C_notch_only':True,'EDSFF_socket_envelopes_only':len(sockets),'harness_included':False,'STEP_solids':len(result.Solids())
     }
-    (out/'pd6-dock-mount-layout.json').write_text(json.dumps(report,indent=2)+'\n')
+    (out/('pd6-host-thermal-webs.json' if with_bridges else 'pd6-dock-mount-layout.json')).write_text(json.dumps(report,indent=2)+'\n')
     return report
 
 if __name__=='__main__':
     a=argparse.ArgumentParser(description=__doc__)
     a.add_argument('--out',type=Path,required=True)
-    print(json.dumps(run(a.parse_args().out),indent=2))
+    a.add_argument('--with-bridges',action='store_true')
+    args=a.parse_args()
+    print(json.dumps(run(args.out,args.with_bridges),indent=2))

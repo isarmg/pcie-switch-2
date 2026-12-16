@@ -1,0 +1,245 @@
+{
+  "status": "G4 geometry feasibility only; no validated battery pack, high-speed connector, machining or power",
+  "battery_model_reference": "Molicel INR-18650-P28A dimensions and typical energy; no approved battery pack",
+  "total_height_mm": 50.8,
+  "diameter_length_max_mm": [
+    18.6,
+    65.2
+  ],
+  "keep_out_length_width_height_mm": {
+    "axis_X": [
+      69.2,
+      19.5,
+      19.0
+    ],
+    "axis_Y": [
+      69.2,
+      20,
+      19.0
+    ]
+  },
+  "stack_from_external_bottom_mm": {
+    "floor": [
+      0.0,
+      3.0
+    ],
+    "floor_structure_reserve": [
+      3.0,
+      5.0
+    ],
+    "battery": [
+      5.0,
+      24.0
+    ],
+    "battery_side_PET": [
+      24.0,
+      24.1
+    ],
+    "backside_copper": [
+      24.1,
+      25.1
+    ],
+    "PCB_side_PET": [
+      25.1,
+      25.2
+    ],
+    "PCB": [
+      25.2,
+      26.8
+    ],
+    "components_CPU_TIM": [
+      26.8,
+      31.6
+    ],
+    "SSD_CPU_copper": [
+      31.6,
+      33.6
+    ],
+    "lower_SSD": [
+      33.6,
+      39.6
+    ],
+    "center_copper": [
+      39.6,
+      41.6
+    ],
+    "upper_SSD": [
+      41.6,
+      47.6
+    ],
+    "roof_dielectric_TIM": [
+      47.6,
+      47.8
+    ],
+    "roof": [
+      47.8,
+      50.8
+    ]
+  },
+  "P28A_cell_count_CAD": 8,
+  "energy_Wh_sum_nominal": 80.8,
+  "coordinates_mm": {
+    "B1": {
+      "x_mm": 0.0,
+      "y_mm": -49.0,
+      "axis": "X",
+      "keep_out_xy_mm": [
+        -34.6,
+        -58.75,
+        34.6,
+        -39.25
+      ]
+    },
+    "B2": {
+      "x_mm": 0.0,
+      "y_mm": -29.4,
+      "axis": "X",
+      "keep_out_xy_mm": [
+        -34.6,
+        -39.15,
+        34.6,
+        -19.65
+      ]
+    },
+    "B3": {
+      "x_mm": 0.0,
+      "y_mm": -9.8,
+      "axis": "X",
+      "keep_out_xy_mm": [
+        -34.6,
+        -19.55,
+        34.6,
+        -0.05000000000000071
+      ]
+    },
+    "B4": {
+      "x_mm": 0.0,
+      "y_mm": 9.8,
+      "axis": "X",
+      "keep_out_xy_mm": [
+        -34.6,
+        0.05000000000000071,
+        34.6,
+        19.55
+      ]
+    },
+    "B5": {
+      "x_mm": 0.0,
+      "y_mm": 29.4,
+      "axis": "X",
+      "keep_out_xy_mm": [
+        -34.6,
+        19.65,
+        34.6,
+        39.15
+      ]
+    },
+    "B8": {
+      "x_mm": 0.0,
+      "y_mm": 49.0,
+      "axis": "X",
+      "keep_out_xy_mm": [
+        -34.6,
+        39.25,
+        34.6,
+        58.75
+      ]
+    },
+    "B6": {
+      "x_mm": -46.0,
+      "y_mm": 0.0,
+      "axis": "Y",
+      "keep_out_xy_mm": [
+        -56.0,
+        -34.6,
+        -36.0,
+        34.6
+      ]
+    },
+    "B7": {
+      "x_mm": 46.0,
+      "y_mm": 0.0,
+      "axis": "Y",
+      "keep_out_xy_mm": [
+        36.0,
+        -34.6,
+        56.0,
+        34.6
+      ]
+    }
+  },
+  "BMS_reserve_xy_mm": [
+    [
+      -51.5,
+      -48.5,
+      -37.5,
+      -37.5
+    ],
+    [
+      37.5,
+      -48.5,
+      51.5,
+      -37.5
+    ],
+    [
+      -51.5,
+      37.5,
+      -37.5,
+      48.5
+    ],
+    [
+      37.5,
+      37.5,
+      51.5,
+      48.5
+    ]
+  ],
+  "BMS_Z_mm": [
+    5.0,
+    13.0
+  ],
+  "nominal_side_gap_mid_row_mm": 1.0,
+  "battery_height_free_total_mm": 0.4,
+  "valley_rib_count": 14,
+  "cell_relief_radial_mm": 0.25,
+  "intercell_insulation_count": 5,
+  "insulation_nominal_width_mm": 0.25,
+  "upper_SSD_component_face": "faces cold lid; mount-inverted in exported CAD",
+  "lower_SSD_component_face": "faces middle copper; mount-inverted in exported CAD",
+  "copper_capacitor_relief": "reserved, actual SSD component mapping unavailable",
+  "CPU_lowerSSD_to_cold_lid": "two connected fore/aft copper web envelopes; real TIM, clamps, machining and board pickup TBD",
+  "optional_fore_aft_webs": {
+    "count": 2,
+    "each_plan_mm": [
+      40,
+      5.5
+    ],
+    "each_Z_length_mm": 17.2,
+    "bulk_Cu_nominal_parallel_W_per_K": 9.98,
+    "scope": "ideal 1D copper-only estimate, excludes source spreading, contacts and lid. Not an effective system value."
+  },
+  "dock_contact_nominal_mm": [
+    110.0,
+    110.0
+  ],
+  "dock_contact_rotation": "Y 180deg then +50.8mm Z",
+  "surface_gel": "not present; individual test windows pending isolation and temperature validation",
+  "retention_and_venting": "not validated; ribs only, no end locks or routing",
+  "external_height_unchanged": true,
+  "port_centers_X_mm": [
+    -38.1,
+    38.1
+  ],
+  "port_center_Z_mm": 25.4,
+  "port_center_relative_to_new_board_top_mm": -1.4,
+  "new_board_top_mm": 26.8,
+  "old_board_top_mm": 18.6,
+  "port_solid_intersection_without_relief_mm3": [
+    19.946,
+    19.946
+  ],
+  "USB_C_notch_only": true,
+  "EDSFF_socket_envelopes_only": 6,
+  "harness_included": false,
+  "STEP_solids": 47
+}
