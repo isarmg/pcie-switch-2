@@ -1,0 +1,3073 @@
+{
+  "schema_version": 1,
+  "release": "2.0.0-beta.2",
+  "passed": true,
+  "units": "mm",
+  "geometry_count": 16,
+  "cad_file_count": 48,
+  "mathematical_document_count": 4,
+  "profile_definition_sha256": {
+    "mac-mini-g4.json": "77aee9a5f95357d752b481a2def55cbc27b918129c18ee812b418c37e5cd9f47",
+    "mac-mini-bezier7.json": "3adedbe0b2dfac4e0a9e787b286f925b8a0cbd023fd8fb4c0e00a78173516046",
+    "mac-studio-g4.json": "926166828772df7c7d17ed0a5c2ef49ac0efd6f06748b1c08f589637ba835320",
+    "mac-studio-bezier7.json": "b28f6ff4aea6c1b96c6712b4bb1b7a47cc6b93cbe4983aa7b276ddb14df39092"
+  },
+  "models": {
+    "mac-mini-g4-solid-1mm": {
+      "step": {
+        "id": "mac-mini-g4-solid-1mm",
+        "model": "mac-mini",
+        "family": "g4",
+        "variant": "solid-1mm",
+        "relative": "mac-mini/g4/solid-1mm/mac-mini-g4-solid-1mm",
+        "step_sha256": "c62ba4c66f15be3466f9272153b64d30113f496b6b6de500bb65d7d5913cd482",
+        "nominal_dimensions_mm": [
+          127.0,
+          127.0,
+          1.0
+        ],
+        "wall_mm": null,
+        "volume_mm3": 15561.654263523646,
+        "step_readback": {
+          "passed": true,
+          "solid_count": 1,
+          "bounds_mm": [
+            -63.5000001,
+            -63.5000001,
+            -1e-07,
+            63.5000001,
+            63.5000001,
+            1.0000001
+          ],
+          "bounds_max_difference_mm": 1.0000000116860974e-07,
+          "volume_mm3": 15561.654263543267,
+          "relative_volume_difference": 1.2609913113692528e-12,
+          "volume_quadrature_error_estimate": 1.579055540610282e-10,
+          "bottom_open": false,
+          "top_plate_thickness_mm": null,
+          "contours": {
+            "outer_top": {
+              "curve_difference_mm": 8.77010380834039e-12,
+              "tangent_vector_jump": 2.3346489814398392e-11,
+              "curvature_arc_derivative_jumps": [
+                1.0239378789300702e-11,
+                6.372693917312485e-11,
+                2.6712289993737905e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "outer_bottom": {
+              "curve_difference_mm": 8.77010380834039e-12,
+              "tangent_vector_jump": 2.3346489814398392e-11,
+              "curvature_arc_derivative_jumps": [
+                1.0239378789300702e-11,
+                6.372693917312485e-11,
+                2.6712289993737905e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            }
+          }
+        }
+      },
+      "rhino": {
+        "id": "mac-mini-g4-solid-1mm",
+        "passed": true,
+        "output_sha256": "191a4a5f4ede492254fe57a130d25ecdce463e71c51e1df3fb7218c091f6bc99",
+        "step_sha256": "c62ba4c66f15be3466f9272153b64d30113f496b6b6de500bb65d7d5913cd482",
+        "step_imported": false,
+        "native_reopen_performed": true,
+        "readback": {
+          "passed": true,
+          "units": "mm",
+          "solid_count": 1,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            1
+          ],
+          "bounds_max_difference_mm": 0,
+          "volume_mm3": 15561.654263523678,
+          "relative_volume_difference": 1.9984014443252818e-15,
+          "bottom_open": false,
+          "top_plate_thickness_mm": null,
+          "face_count": 14,
+          "contour_errors_mm": {
+            "outer_top_mm": 1.0658141036401503e-14,
+            "outer_bottom_mm": 2.0097183471152322e-14
+          },
+          "samples_per_contour_segment": 129,
+          "reference_surface_sample_count": 326,
+          "reference_surface_max_difference_mm": 2.246940276975244e-14
+        }
+      },
+      "solidworks": {
+        "id": "mac-mini-g4-solid-1mm",
+        "passed": true,
+        "step_sha256": "c62ba4c66f15be3466f9272153b64d30113f496b6b6de500bb65d7d5913cd482",
+        "output_sha256": "82a8c3b6640c5dce30c6611b5191572897718e6f422a484fa86c37769673be5f",
+        "representation": "native SolidWorks part with imported solid geometry",
+        "editable_feature_tree": false,
+        "import_errors": 0,
+        "save_errors": 0,
+        "save_warnings": 0,
+        "open_errors": 0,
+        "open_warnings": 0,
+        "reopened_without_source_copy": true,
+        "external_file_dependencies": [],
+        "imported_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 14,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            1
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 15561.654263523025,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 15562.20825902855,
+          "native_mass_property_relative_error": 3.5600039399598924e-05,
+          "outer_section_area_mm2": 15561.654263523025,
+          "inner_section_area_mm2": 0,
+          "relative_volume_error": 3.985921908463524e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 1,
+          "ceiling_plane_count": 0,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 0,
+          "cavity_open_at_z_zero": false,
+          "boundary_sample_count": 326,
+          "max_reference_sample_distance_mm": 5.7207725940265696e-11
+        },
+        "reopened_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 14,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            1
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 15561.654263523025,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 15562.20825902855,
+          "native_mass_property_relative_error": 3.5600039399598924e-05,
+          "outer_section_area_mm2": 15561.654263523025,
+          "inner_section_area_mm2": 0,
+          "relative_volume_error": 3.985921908463524e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 1,
+          "ceiling_plane_count": 0,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 0,
+          "cavity_open_at_z_zero": false,
+          "boundary_sample_count": 326,
+          "max_reference_sample_distance_mm": 5.7207725940265696e-11
+        }
+      },
+      "files_sha256": {
+        ".stp": "c62ba4c66f15be3466f9272153b64d30113f496b6b6de500bb65d7d5913cd482",
+        ".3dm": "191a4a5f4ede492254fe57a130d25ecdce463e71c51e1df3fb7218c091f6bc99",
+        ".sldprt": "82a8c3b6640c5dce30c6611b5191572897718e6f422a484fa86c37769673be5f"
+      }
+    },
+    "mac-mini-g4-solid-full": {
+      "step": {
+        "id": "mac-mini-g4-solid-full",
+        "model": "mac-mini",
+        "family": "g4",
+        "variant": "solid-full",
+        "relative": "mac-mini/g4/solid-full/mac-mini-g4-solid-full",
+        "step_sha256": "56a1245aa6cdfd518bb73f9c4b96593f1a528c655a1e99d8e15b09a9efb169d1",
+        "nominal_dimensions_mm": [
+          127.0,
+          127.0,
+          50.8
+        ],
+        "wall_mm": null,
+        "volume_mm3": 790532.0365870012,
+        "step_readback": {
+          "passed": true,
+          "solid_count": 1,
+          "bounds_mm": [
+            -63.5000001,
+            -63.5000001,
+            -1e-07,
+            63.5000001,
+            63.5000001,
+            50.8000001
+          ],
+          "bounds_max_difference_mm": 1.0000000116860974e-07,
+          "volume_mm3": 790532.0365879977,
+          "relative_volume_difference": 1.2605472221594027e-12,
+          "volume_quadrature_error_estimate": 1.2977158245361947e-10,
+          "bottom_open": false,
+          "top_plate_thickness_mm": null,
+          "contours": {
+            "outer_top": {
+              "curve_difference_mm": 8.77010380834039e-12,
+              "tangent_vector_jump": 2.3346489814398392e-11,
+              "curvature_arc_derivative_jumps": [
+                1.0239378789300702e-11,
+                6.372693917312485e-11,
+                2.6712289993737905e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "outer_bottom": {
+              "curve_difference_mm": 8.77010380834039e-12,
+              "tangent_vector_jump": 2.3346489814398392e-11,
+              "curvature_arc_derivative_jumps": [
+                1.0239378789300702e-11,
+                6.372693917312485e-11,
+                2.6712289993737905e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            }
+          }
+        }
+      },
+      "rhino": {
+        "id": "mac-mini-g4-solid-full",
+        "passed": true,
+        "output_sha256": "3e42aa0e23a3cfff5a49c11e8792d5ad8c82f6806c987cd28f77451e3851eeea",
+        "step_sha256": "56a1245aa6cdfd518bb73f9c4b96593f1a528c655a1e99d8e15b09a9efb169d1",
+        "step_imported": false,
+        "native_reopen_performed": true,
+        "readback": {
+          "passed": true,
+          "units": "mm",
+          "solid_count": 1,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            50.8
+          ],
+          "bounds_max_difference_mm": 0,
+          "volume_mm3": 790532.0365870013,
+          "relative_volume_difference": 2.220446049250313e-16,
+          "bottom_open": false,
+          "top_plate_thickness_mm": null,
+          "face_count": 14,
+          "contour_errors_mm": {
+            "outer_top_mm": 2.2469334198890888e-14,
+            "outer_bottom_mm": 2.0097183471152322e-14
+          },
+          "samples_per_contour_segment": 129,
+          "reference_surface_sample_count": 326,
+          "reference_surface_max_difference_mm": 2.929642751054232e-14
+        }
+      },
+      "solidworks": {
+        "id": "mac-mini-g4-solid-full",
+        "passed": true,
+        "step_sha256": "56a1245aa6cdfd518bb73f9c4b96593f1a528c655a1e99d8e15b09a9efb169d1",
+        "output_sha256": "a3b5b327cff10fff1596280acf5e59eaf9d90261b38b30780585fdcf1ae383b0",
+        "representation": "native SolidWorks part with imported solid geometry",
+        "editable_feature_tree": false,
+        "import_errors": 0,
+        "save_errors": 0,
+        "save_warnings": 0,
+        "open_errors": 0,
+        "open_warnings": 0,
+        "reopened_without_source_copy": true,
+        "external_file_dependencies": [],
+        "imported_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 14,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            50.8
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 790532.0365869696,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 790560.1795586504,
+          "native_mass_property_relative_error": 3.5600039399651386e-05,
+          "outer_section_area_mm2": 15561.654263523025,
+          "inner_section_area_mm2": 0,
+          "relative_volume_error": 3.990799961922516e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 1,
+          "ceiling_plane_count": 0,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 0,
+          "cavity_open_at_z_zero": false,
+          "boundary_sample_count": 326,
+          "max_reference_sample_distance_mm": 5.7207725940265696e-11
+        },
+        "reopened_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 14,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            50.8
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 790532.0365869696,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 790560.1795586504,
+          "native_mass_property_relative_error": 3.5600039399651386e-05,
+          "outer_section_area_mm2": 15561.654263523025,
+          "inner_section_area_mm2": 0,
+          "relative_volume_error": 3.990799961922516e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 1,
+          "ceiling_plane_count": 0,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 0,
+          "cavity_open_at_z_zero": false,
+          "boundary_sample_count": 326,
+          "max_reference_sample_distance_mm": 5.7207725940265696e-11
+        }
+      },
+      "files_sha256": {
+        ".stp": "56a1245aa6cdfd518bb73f9c4b96593f1a528c655a1e99d8e15b09a9efb169d1",
+        ".3dm": "3e42aa0e23a3cfff5a49c11e8792d5ad8c82f6806c987cd28f77451e3851eeea",
+        ".sldprt": "a3b5b327cff10fff1596280acf5e59eaf9d90261b38b30780585fdcf1ae383b0"
+      }
+    },
+    "mac-mini-g4-shell-2mm": {
+      "step": {
+        "id": "mac-mini-g4-shell-2mm",
+        "model": "mac-mini",
+        "family": "g4",
+        "variant": "shell-2mm",
+        "relative": "mac-mini/g4/shell-2mm/mac-mini-g4-shell-2mm",
+        "step_sha256": "b8af2e02da5637b70bec31a77ddd99e382cb8d0c24361626c21223079a19e36b",
+        "nominal_dimensions_mm": [
+          127.0,
+          127.0,
+          50.8
+        ],
+        "wall_mm": 2.0,
+        "volume_mm3": 75811.21835802519,
+        "step_readback": {
+          "passed": true,
+          "solid_count": 1,
+          "bounds_mm": [
+            -63.5000001,
+            -63.5000001,
+            -1e-07,
+            63.5000001,
+            63.5000001,
+            50.8000001
+          ],
+          "bounds_max_difference_mm": 1.0000000116860974e-07,
+          "volume_mm3": 75811.21835879637,
+          "relative_volume_difference": 1.0172307440825534e-11,
+          "volume_quadrature_error_estimate": 2.045527641109342e-09,
+          "bottom_open": true,
+          "top_plate_thickness_mm": 2.0,
+          "contours": {
+            "outer_top": {
+              "curve_difference_mm": 8.77010380834039e-12,
+              "tangent_vector_jump": 2.3346489814398392e-11,
+              "curvature_arc_derivative_jumps": [
+                1.0239378789300702e-11,
+                6.372693917312485e-11,
+                2.6712289993737905e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "outer_bottom": {
+              "curve_difference_mm": 8.77010380834039e-12,
+              "tangent_vector_jump": 2.3346489814398392e-11,
+              "curvature_arc_derivative_jumps": [
+                1.0239378789300702e-11,
+                6.372693917312485e-11,
+                2.6712289993737905e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "inner_bottom": {
+              "curve_difference_mm": 1.3012926297571128e-11,
+              "tangent_vector_jump": 2.570806588150466e-11,
+              "curvature_arc_derivative_jumps": [
+                8.816503083153293e-12,
+                7.90528675891763e-11,
+                6.070494239262101e-13
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "inner_ceiling": {
+              "curve_difference_mm": 1.3012926297571128e-11,
+              "tangent_vector_jump": 2.570806588150466e-11,
+              "curvature_arc_derivative_jumps": [
+                8.816503083153293e-12,
+                7.90528675891763e-11,
+                6.070494239262101e-13
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            }
+          }
+        }
+      },
+      "rhino": {
+        "id": "mac-mini-g4-shell-2mm",
+        "passed": true,
+        "output_sha256": "cac21730723439a755507554515c03fde9fec9f17cd5956b29a2435f4c902ffb",
+        "step_sha256": "b8af2e02da5637b70bec31a77ddd99e382cb8d0c24361626c21223079a19e36b",
+        "step_imported": false,
+        "native_reopen_performed": true,
+        "readback": {
+          "passed": true,
+          "units": "mm",
+          "solid_count": 1,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            50.8
+          ],
+          "bounds_max_difference_mm": 0,
+          "volume_mm3": 75811.21835802635,
+          "relative_volume_difference": 1.532107773982716e-14,
+          "bottom_open": true,
+          "top_plate_thickness_mm": 2,
+          "face_count": 27,
+          "contour_errors_mm": {
+            "outer_top_mm": 2.2469334198890888e-14,
+            "outer_bottom_mm": 2.0097183471152322e-14,
+            "inner_bottom_mm": 2.2469334198890888e-14,
+            "inner_ceiling_mm": 2.1316282072803006e-14
+          },
+          "samples_per_contour_segment": 129,
+          "reference_surface_sample_count": 650,
+          "reference_surface_max_difference_mm": 2.929642751054232e-14
+        }
+      },
+      "solidworks": {
+        "id": "mac-mini-g4-shell-2mm",
+        "passed": true,
+        "step_sha256": "b8af2e02da5637b70bec31a77ddd99e382cb8d0c24361626c21223079a19e36b",
+        "output_sha256": "774f6f36dff620c0263214f4f7f82f9fe2586a0c3baf9050ca2e2e054a3522d2",
+        "representation": "native SolidWorks part with imported solid geometry",
+        "editable_feature_tree": false,
+        "import_errors": 0,
+        "save_errors": 0,
+        "save_warnings": 0,
+        "open_errors": 0,
+        "open_warnings": 0,
+        "reopened_without_source_copy": true,
+        "external_file_dependencies": [],
+        "imported_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 27,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            50.8
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 75811.21835801739,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 75827.66652733942,
+          "native_mass_property_relative_error": 0.00021696220784306366,
+          "outer_section_area_mm2": 15561.654263523025,
+          "inner_section_area_mm2": 14645.918406330988,
+          "relative_volume_error": 1.0288485967300065e-13,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 2,
+          "ceiling_plane_count": 1,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 4,
+          "cavity_open_at_z_zero": true,
+          "boundary_sample_count": 650,
+          "max_reference_sample_distance_mm": 5.325803707230802e-08
+        },
+        "reopened_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 27,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            50.8
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 75811.21835801739,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 75827.66652733942,
+          "native_mass_property_relative_error": 0.00021696220784306366,
+          "outer_section_area_mm2": 15561.654263523025,
+          "inner_section_area_mm2": 14645.918406330988,
+          "relative_volume_error": 1.0288485967300065e-13,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 2,
+          "ceiling_plane_count": 1,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 4,
+          "cavity_open_at_z_zero": true,
+          "boundary_sample_count": 650,
+          "max_reference_sample_distance_mm": 5.325803707230802e-08
+        }
+      },
+      "files_sha256": {
+        ".stp": "b8af2e02da5637b70bec31a77ddd99e382cb8d0c24361626c21223079a19e36b",
+        ".3dm": "cac21730723439a755507554515c03fde9fec9f17cd5956b29a2435f4c902ffb",
+        ".sldprt": "774f6f36dff620c0263214f4f7f82f9fe2586a0c3baf9050ca2e2e054a3522d2"
+      }
+    },
+    "mac-mini-g4-shell-3mm": {
+      "step": {
+        "id": "mac-mini-g4-shell-3mm",
+        "model": "mac-mini",
+        "family": "g4",
+        "variant": "shell-3mm",
+        "relative": "mac-mini/g4/shell-3mm/mac-mini-g4-shell-3mm",
+        "step_sha256": "6dc16e9db3376a17266a2ae80c21d01021a86861991cfd6559735eec8541c8fa",
+        "nominal_dimensions_mm": [
+          127.0,
+          127.0,
+          50.8
+        ],
+        "wall_mm": 3.0,
+        "volume_mm3": 111892.7193871045,
+        "step_readback": {
+          "passed": true,
+          "solid_count": 1,
+          "bounds_mm": [
+            -63.5000001,
+            -63.5000001,
+            -1e-07,
+            63.5000001,
+            63.5000001,
+            50.8000001
+          ],
+          "bounds_max_difference_mm": 1.0000000116860974e-07,
+          "volume_mm3": 111892.71938798713,
+          "relative_volume_difference": 7.888134589961737e-12,
+          "volume_quadrature_error_estimate": 1.218171384801926e-09,
+          "bottom_open": true,
+          "top_plate_thickness_mm": 3.0,
+          "contours": {
+            "outer_top": {
+              "curve_difference_mm": 8.77010380834039e-12,
+              "tangent_vector_jump": 2.3346489814398392e-11,
+              "curvature_arc_derivative_jumps": [
+                1.0239378789300702e-11,
+                6.372693917312485e-11,
+                2.6712289993737905e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "outer_bottom": {
+              "curve_difference_mm": 8.77010380834039e-12,
+              "tangent_vector_jump": 2.3346489814398392e-11,
+              "curvature_arc_derivative_jumps": [
+                1.0239378789300702e-11,
+                6.372693917312485e-11,
+                2.6712289993737905e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "inner_bottom": {
+              "curve_difference_mm": 1.0075227907449852e-11,
+              "tangent_vector_jump": 2.712648740867958e-12,
+              "curvature_arc_derivative_jumps": [
+                1.1250542164553679e-11,
+                5.923384930223849e-11,
+                2.317306979144456e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "inner_ceiling": {
+              "curve_difference_mm": 1.0075227907449852e-11,
+              "tangent_vector_jump": 2.712648740867958e-12,
+              "curvature_arc_derivative_jumps": [
+                1.1250542164553679e-11,
+                5.923384930223849e-11,
+                2.317306979144456e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            }
+          }
+        }
+      },
+      "rhino": {
+        "id": "mac-mini-g4-shell-3mm",
+        "passed": true,
+        "output_sha256": "f57b75ed9b3f26cc2b7f2a26a8333758048b2561129463568826fe8fa954250a",
+        "step_sha256": "6dc16e9db3376a17266a2ae80c21d01021a86861991cfd6559735eec8541c8fa",
+        "step_imported": false,
+        "native_reopen_performed": true,
+        "readback": {
+          "passed": true,
+          "units": "mm",
+          "solid_count": 1,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            50.8
+          ],
+          "bounds_max_difference_mm": 0,
+          "volume_mm3": 111892.7193871066,
+          "relative_volume_difference": 1.865174681370263e-14,
+          "bottom_open": true,
+          "top_plate_thickness_mm": 3,
+          "face_count": 27,
+          "contour_errors_mm": {
+            "outer_top_mm": 2.2469334198890888e-14,
+            "outer_bottom_mm": 2.0097183471152322e-14,
+            "inner_bottom_mm": 2.2469334198890888e-14,
+            "inner_ceiling_mm": 2.2469334198890888e-14
+          },
+          "samples_per_contour_segment": 129,
+          "reference_surface_sample_count": 650,
+          "reference_surface_max_difference_mm": 3.117493601007525e-14
+        }
+      },
+      "solidworks": {
+        "id": "mac-mini-g4-shell-3mm",
+        "passed": true,
+        "step_sha256": "6dc16e9db3376a17266a2ae80c21d01021a86861991cfd6559735eec8541c8fa",
+        "output_sha256": "a4edbcbafb58fe62f88fd88c7d0ba5b124c957f062510015f278bf3e990c9a03",
+        "representation": "native SolidWorks part with imported solid geometry",
+        "editable_feature_tree": false,
+        "import_errors": 0,
+        "save_errors": 0,
+        "save_warnings": 0,
+        "open_errors": 0,
+        "open_warnings": 0,
+        "reopened_without_source_copy": true,
+        "external_file_dependencies": [],
+        "imported_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 27,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            50.8
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 111892.719387113,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 111907.82834140377,
+          "native_mass_property_relative_error": 0.00013503071854925082,
+          "outer_section_area_mm2": 15561.654263523025,
+          "inner_section_area_mm2": 14197.475255227124,
+          "relative_volume_error": 7.59505939252886e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 2,
+          "ceiling_plane_count": 1,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 4,
+          "cavity_open_at_z_zero": true,
+          "boundary_sample_count": 650,
+          "max_reference_sample_distance_mm": 1.441329910558138e-07
+        },
+        "reopened_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 27,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            50.8
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 111892.719387113,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 111907.82834140377,
+          "native_mass_property_relative_error": 0.00013503071854925082,
+          "outer_section_area_mm2": 15561.654263523025,
+          "inner_section_area_mm2": 14197.475255227124,
+          "relative_volume_error": 7.59505939252886e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 2,
+          "ceiling_plane_count": 1,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 4,
+          "cavity_open_at_z_zero": true,
+          "boundary_sample_count": 650,
+          "max_reference_sample_distance_mm": 1.441329910558138e-07
+        }
+      },
+      "files_sha256": {
+        ".stp": "6dc16e9db3376a17266a2ae80c21d01021a86861991cfd6559735eec8541c8fa",
+        ".3dm": "f57b75ed9b3f26cc2b7f2a26a8333758048b2561129463568826fe8fa954250a",
+        ".sldprt": "a4edbcbafb58fe62f88fd88c7d0ba5b124c957f062510015f278bf3e990c9a03"
+      }
+    },
+    "mac-mini-bezier7-solid-1mm": {
+      "step": {
+        "id": "mac-mini-bezier7-solid-1mm",
+        "model": "mac-mini",
+        "family": "bezier7",
+        "variant": "solid-1mm",
+        "relative": "mac-mini/bezier7/solid-1mm/mac-mini-bezier7-solid-1mm",
+        "step_sha256": "d4f4188aa32df866853219c880d336af5f7ca62fcd9d21c71aeda9360beeca99",
+        "nominal_dimensions_mm": [
+          127.0,
+          127.0,
+          1.0
+        ],
+        "wall_mm": null,
+        "volume_mm3": 15561.654263523642,
+        "step_readback": {
+          "passed": true,
+          "solid_count": 1,
+          "bounds_mm": [
+            -63.5000001,
+            -63.5000001,
+            -1e-07,
+            63.5000001,
+            63.5000001,
+            1.0000001
+          ],
+          "bounds_max_difference_mm": 1.0000000116860974e-07,
+          "volume_mm3": 15561.654263522953,
+          "relative_volume_difference": 4.4297898682543746e-14,
+          "volume_quadrature_error_estimate": 4.715063814010538e-16,
+          "bottom_open": false,
+          "top_plate_thickness_mm": null,
+          "contours": {
+            "outer_top": {
+              "curve_difference_mm": 1.0326513412555136e-11,
+              "tangent_vector_jump": 2.3346489814398392e-11,
+              "curvature_arc_derivative_jumps": [
+                3.3555047629363344e-11,
+                7.67879887279832e-11,
+                1.6265501358997403e-10
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "outer_bottom": {
+              "curve_difference_mm": 1.0326513412555136e-11,
+              "tangent_vector_jump": 2.3346489814398392e-11,
+              "curvature_arc_derivative_jumps": [
+                3.3555047629363344e-11,
+                7.67879887279832e-11,
+                1.6265501358997403e-10
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            }
+          }
+        }
+      },
+      "rhino": {
+        "id": "mac-mini-bezier7-solid-1mm",
+        "passed": true,
+        "output_sha256": "eea8fecd1157c21e277a7b5983c5de1db0da45ef5b37aab5579cdc5c6279852b",
+        "step_sha256": "d4f4188aa32df866853219c880d336af5f7ca62fcd9d21c71aeda9360beeca99",
+        "step_imported": false,
+        "native_reopen_performed": true,
+        "readback": {
+          "passed": true,
+          "units": "mm",
+          "solid_count": 1,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            1
+          ],
+          "bounds_max_difference_mm": 0,
+          "volume_mm3": 15561.654263523662,
+          "relative_volume_difference": 1.3322676295501878e-15,
+          "bottom_open": false,
+          "top_plate_thickness_mm": null,
+          "face_count": 70,
+          "contour_errors_mm": {
+            "outer_top_mm": 2.842170943040401e-14,
+            "outer_bottom_mm": 2.842170943040401e-14
+          },
+          "samples_per_contour_segment": 129,
+          "reference_surface_sample_count": 1838,
+          "reference_surface_max_difference_mm": 4.322119766237317e-14
+        }
+      },
+      "solidworks": {
+        "id": "mac-mini-bezier7-solid-1mm",
+        "passed": true,
+        "step_sha256": "d4f4188aa32df866853219c880d336af5f7ca62fcd9d21c71aeda9360beeca99",
+        "output_sha256": "1f24dec94dcb9ea6e62d8e99d2c2ecd57fdea886c733de9df49fe4db3a2963db",
+        "representation": "native SolidWorks part with imported solid geometry",
+        "editable_feature_tree": false,
+        "import_errors": 0,
+        "save_errors": 0,
+        "save_warnings": 0,
+        "open_errors": 0,
+        "open_warnings": 0,
+        "reopened_without_source_copy": true,
+        "external_file_dependencies": [],
+        "imported_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 70,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            1
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 15561.654263522978,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 15561.654232988085,
+          "native_mass_property_relative_error": 1.9622307820987697e-09,
+          "outer_section_area_mm2": 15561.654263522978,
+          "inner_section_area_mm2": 0,
+          "relative_volume_error": 4.2664560017278203e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 1,
+          "ceiling_plane_count": 0,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 0,
+          "cavity_open_at_z_zero": false,
+          "boundary_sample_count": 1838,
+          "max_reference_sample_distance_mm": 2.603904248700278e-08
+        },
+        "reopened_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 70,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            1
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 15561.654263522978,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 15561.654232988085,
+          "native_mass_property_relative_error": 1.9622307820987697e-09,
+          "outer_section_area_mm2": 15561.654263522978,
+          "inner_section_area_mm2": 0,
+          "relative_volume_error": 4.2664560017278203e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 1,
+          "ceiling_plane_count": 0,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 0,
+          "cavity_open_at_z_zero": false,
+          "boundary_sample_count": 1838,
+          "max_reference_sample_distance_mm": 2.603904248700278e-08
+        }
+      },
+      "files_sha256": {
+        ".stp": "d4f4188aa32df866853219c880d336af5f7ca62fcd9d21c71aeda9360beeca99",
+        ".3dm": "eea8fecd1157c21e277a7b5983c5de1db0da45ef5b37aab5579cdc5c6279852b",
+        ".sldprt": "1f24dec94dcb9ea6e62d8e99d2c2ecd57fdea886c733de9df49fe4db3a2963db"
+      }
+    },
+    "mac-mini-bezier7-solid-full": {
+      "step": {
+        "id": "mac-mini-bezier7-solid-full",
+        "model": "mac-mini",
+        "family": "bezier7",
+        "variant": "solid-full",
+        "relative": "mac-mini/bezier7/solid-full/mac-mini-bezier7-solid-full",
+        "step_sha256": "b1a5aa20d86105f524e526efb438aff7b66a003613fabc8a3c013deed06339a9",
+        "nominal_dimensions_mm": [
+          127.0,
+          127.0,
+          50.8
+        ],
+        "wall_mm": null,
+        "volume_mm3": 790532.0365870009,
+        "step_readback": {
+          "passed": true,
+          "solid_count": 1,
+          "bounds_mm": [
+            -63.5000001,
+            -63.5000001,
+            -1e-07,
+            63.5000001,
+            63.5000001,
+            50.8000001
+          ],
+          "bounds_max_difference_mm": 1.0000000116860974e-07,
+          "volume_mm3": 790532.0365869659,
+          "relative_volume_difference": 4.4297898682543746e-14,
+          "volume_quadrature_error_estimate": 4.901085387657313e-16,
+          "bottom_open": false,
+          "top_plate_thickness_mm": null,
+          "contours": {
+            "outer_top": {
+              "curve_difference_mm": 1.0326513412555136e-11,
+              "tangent_vector_jump": 2.3346489814398392e-11,
+              "curvature_arc_derivative_jumps": [
+                3.3555047629363344e-11,
+                7.67879887279832e-11,
+                1.6265501358997403e-10
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "outer_bottom": {
+              "curve_difference_mm": 1.0326513412555136e-11,
+              "tangent_vector_jump": 2.3346489814398392e-11,
+              "curvature_arc_derivative_jumps": [
+                3.3555047629363344e-11,
+                7.67879887279832e-11,
+                1.6265501358997403e-10
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            }
+          }
+        }
+      },
+      "rhino": {
+        "id": "mac-mini-bezier7-solid-full",
+        "passed": true,
+        "output_sha256": "0b0e476ffd6055d426a51954dc7a307ff856a2bc1ed60d3c986cb770db54ef2d",
+        "step_sha256": "b1a5aa20d86105f524e526efb438aff7b66a003613fabc8a3c013deed06339a9",
+        "step_imported": false,
+        "native_reopen_performed": true,
+        "readback": {
+          "passed": true,
+          "units": "mm",
+          "solid_count": 1,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            50.8
+          ],
+          "bounds_max_difference_mm": 0,
+          "volume_mm3": 790532.0365870022,
+          "relative_volume_difference": 1.5543122344752192e-15,
+          "bottom_open": false,
+          "top_plate_thickness_mm": null,
+          "face_count": 70,
+          "contour_errors_mm": {
+            "outer_top_mm": 3.1776437161565096e-14,
+            "outer_bottom_mm": 2.842170943040401e-14
+          },
+          "samples_per_contour_segment": 129,
+          "reference_surface_sample_count": 1838,
+          "reference_surface_max_difference_mm": 5.90221124448794e-14
+        }
+      },
+      "solidworks": {
+        "id": "mac-mini-bezier7-solid-full",
+        "passed": true,
+        "step_sha256": "b1a5aa20d86105f524e526efb438aff7b66a003613fabc8a3c013deed06339a9",
+        "output_sha256": "511b3fe9e4adf53fe2223f44303cce2c4ac7cfde4c98cd522e66659afdff71ad",
+        "representation": "native SolidWorks part with imported solid geometry",
+        "editable_feature_tree": false,
+        "import_errors": 0,
+        "save_errors": 0,
+        "save_warnings": 0,
+        "open_errors": 0,
+        "open_warnings": 0,
+        "reopened_without_source_copy": true,
+        "external_file_dependencies": [],
+        "imported_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 70,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            50.8
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 790532.0365869672,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 790532.035035795,
+          "native_mass_property_relative_error": 1.9622303955360428e-09,
+          "outer_section_area_mm2": 15561.654263522978,
+          "inner_section_area_mm2": 0,
+          "relative_volume_error": 4.270597745230738e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 1,
+          "ceiling_plane_count": 0,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 0,
+          "cavity_open_at_z_zero": false,
+          "boundary_sample_count": 1838,
+          "max_reference_sample_distance_mm": 2.603904248700278e-08
+        },
+        "reopened_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 70,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            50.8
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 790532.0365869672,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 790532.035035795,
+          "native_mass_property_relative_error": 1.9622303955360428e-09,
+          "outer_section_area_mm2": 15561.654263522978,
+          "inner_section_area_mm2": 0,
+          "relative_volume_error": 4.270597745230738e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 1,
+          "ceiling_plane_count": 0,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 0,
+          "cavity_open_at_z_zero": false,
+          "boundary_sample_count": 1838,
+          "max_reference_sample_distance_mm": 2.603904248700278e-08
+        }
+      },
+      "files_sha256": {
+        ".stp": "b1a5aa20d86105f524e526efb438aff7b66a003613fabc8a3c013deed06339a9",
+        ".3dm": "0b0e476ffd6055d426a51954dc7a307ff856a2bc1ed60d3c986cb770db54ef2d",
+        ".sldprt": "511b3fe9e4adf53fe2223f44303cce2c4ac7cfde4c98cd522e66659afdff71ad"
+      }
+    },
+    "mac-mini-bezier7-shell-2mm": {
+      "step": {
+        "id": "mac-mini-bezier7-shell-2mm",
+        "model": "mac-mini",
+        "family": "bezier7",
+        "variant": "shell-2mm",
+        "relative": "mac-mini/bezier7/shell-2mm/mac-mini-bezier7-shell-2mm",
+        "step_sha256": "921713470ad60709fb25e53a46eb8a0b4566d8627aa47964c86f35b72cddbf22",
+        "nominal_dimensions_mm": [
+          127.0,
+          127.0,
+          50.8
+        ],
+        "wall_mm": 2.0,
+        "volume_mm3": 75811.21835802507,
+        "step_readback": {
+          "passed": true,
+          "solid_count": 1,
+          "bounds_mm": [
+            -63.5000001,
+            -63.5000001,
+            -1e-07,
+            63.5000001,
+            63.5000001,
+            50.8000001
+          ],
+          "bounds_max_difference_mm": 1.0000000116860974e-07,
+          "volume_mm3": 75811.2183580221,
+          "relative_volume_difference": 3.9190872769268026e-14,
+          "volume_quadrature_error_estimate": 8.99553119497252e-15,
+          "bottom_open": true,
+          "top_plate_thickness_mm": 2.0,
+          "contours": {
+            "outer_top": {
+              "curve_difference_mm": 1.0326513412555136e-11,
+              "tangent_vector_jump": 2.3346489814398392e-11,
+              "curvature_arc_derivative_jumps": [
+                3.3555047629363344e-11,
+                7.67879887279832e-11,
+                1.6265501358997403e-10
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "outer_bottom": {
+              "curve_difference_mm": 1.0326513412555136e-11,
+              "tangent_vector_jump": 2.3346489814398392e-11,
+              "curvature_arc_derivative_jumps": [
+                3.3555047629363344e-11,
+                7.67879887279832e-11,
+                1.6265501358997403e-10
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "inner_bottom": {
+              "curve_difference_mm": 1.3012926297571128e-11,
+              "tangent_vector_jump": 2.570806588150466e-11,
+              "curvature_arc_derivative_jumps": [
+                6.188861229050602e-11,
+                9.016751364651632e-11,
+                2.21201970694411e-10
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "inner_ceiling": {
+              "curve_difference_mm": 1.3012926297571128e-11,
+              "tangent_vector_jump": 2.570806588150466e-11,
+              "curvature_arc_derivative_jumps": [
+                6.188861229050602e-11,
+                9.016751364651632e-11,
+                2.21201970694411e-10
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            }
+          }
+        }
+      },
+      "rhino": {
+        "id": "mac-mini-bezier7-shell-2mm",
+        "passed": true,
+        "output_sha256": "f784765475b27344c1399e57ca4d8e6c1582cbf396369e1a05319b5bd9d9cd8e",
+        "step_sha256": "921713470ad60709fb25e53a46eb8a0b4566d8627aa47964c86f35b72cddbf22",
+        "step_imported": false,
+        "native_reopen_performed": true,
+        "readback": {
+          "passed": true,
+          "units": "mm",
+          "solid_count": 1,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            50.8
+          ],
+          "bounds_max_difference_mm": 0,
+          "volume_mm3": 75811.21835802728,
+          "relative_volume_difference": 2.90878432451791e-14,
+          "bottom_open": true,
+          "top_plate_thickness_mm": 2,
+          "face_count": 139,
+          "contour_errors_mm": {
+            "outer_top_mm": 3.1776437161565096e-14,
+            "outer_bottom_mm": 2.842170943040401e-14,
+            "inner_bottom_mm": 3.552713678800501e-15,
+            "inner_ceiling_mm": 3.1776437161565096e-14
+          },
+          "samples_per_contour_segment": 129,
+          "reference_surface_sample_count": 3674,
+          "reference_surface_max_difference_mm": 5.90221124448794e-14
+        }
+      },
+      "solidworks": {
+        "id": "mac-mini-bezier7-shell-2mm",
+        "passed": true,
+        "step_sha256": "921713470ad60709fb25e53a46eb8a0b4566d8627aa47964c86f35b72cddbf22",
+        "output_sha256": "92edc3461ca42d1f2034fb4f9d26930ae1e45013280e39f121207715b08d73f6",
+        "representation": "native SolidWorks part with imported solid geometry",
+        "editable_feature_tree": false,
+        "import_errors": 0,
+        "save_errors": 0,
+        "save_warnings": 0,
+        "open_errors": 0,
+        "open_warnings": 0,
+        "reopened_without_source_copy": true,
+        "external_file_dependencies": [],
+        "imported_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 139,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            50.8
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 75811.21835802251,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 75811.21776206567,
+          "native_mass_property_relative_error": 7.861097751820054e-09,
+          "outer_section_area_mm2": 15561.654263522978,
+          "inner_section_area_mm2": 14645.918406330833,
+          "relative_volume_error": 3.3783088250836085e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 2,
+          "ceiling_plane_count": 1,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 4,
+          "cavity_open_at_z_zero": true,
+          "boundary_sample_count": 3674,
+          "max_reference_sample_distance_mm": 2.603904248700278e-08
+        },
+        "reopened_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 139,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            50.8
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 75811.21835802251,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 75811.21776206567,
+          "native_mass_property_relative_error": 7.861097751820054e-09,
+          "outer_section_area_mm2": 15561.654263522978,
+          "inner_section_area_mm2": 14645.918406330833,
+          "relative_volume_error": 3.3783088250836085e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 2,
+          "ceiling_plane_count": 1,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 4,
+          "cavity_open_at_z_zero": true,
+          "boundary_sample_count": 3674,
+          "max_reference_sample_distance_mm": 2.603904248700278e-08
+        }
+      },
+      "files_sha256": {
+        ".stp": "921713470ad60709fb25e53a46eb8a0b4566d8627aa47964c86f35b72cddbf22",
+        ".3dm": "f784765475b27344c1399e57ca4d8e6c1582cbf396369e1a05319b5bd9d9cd8e",
+        ".sldprt": "92edc3461ca42d1f2034fb4f9d26930ae1e45013280e39f121207715b08d73f6"
+      }
+    },
+    "mac-mini-bezier7-shell-3mm": {
+      "step": {
+        "id": "mac-mini-bezier7-shell-3mm",
+        "model": "mac-mini",
+        "family": "bezier7",
+        "variant": "shell-3mm",
+        "relative": "mac-mini/bezier7/shell-3mm/mac-mini-bezier7-shell-3mm",
+        "step_sha256": "5e99a34b12d7d7623eb803dbf7dd2d719983af0ba45fb8febf4f87f9a0910d34",
+        "nominal_dimensions_mm": [
+          127.0,
+          127.0,
+          50.8
+        ],
+        "wall_mm": 3.0,
+        "volume_mm3": 111892.71938710415,
+        "step_readback": {
+          "passed": true,
+          "solid_count": 1,
+          "bounds_mm": [
+            -63.5000001,
+            -63.5000001,
+            -1e-07,
+            63.5000001,
+            63.5000001,
+            50.8000001
+          ],
+          "bounds_max_difference_mm": 1.0000000116860974e-07,
+          "volume_mm3": 111892.71938710257,
+          "relative_volume_difference": 1.4210854715202004e-14,
+          "volume_quadrature_error_estimate": 5.9024187281349644e-15,
+          "bottom_open": true,
+          "top_plate_thickness_mm": 3.0,
+          "contours": {
+            "outer_top": {
+              "curve_difference_mm": 1.0326513412555136e-11,
+              "tangent_vector_jump": 2.3346489814398392e-11,
+              "curvature_arc_derivative_jumps": [
+                3.3555047629363344e-11,
+                7.67879887279832e-11,
+                1.6265501358997403e-10
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "outer_bottom": {
+              "curve_difference_mm": 1.0326513412555136e-11,
+              "tangent_vector_jump": 2.3346489814398392e-11,
+              "curvature_arc_derivative_jumps": [
+                3.3555047629363344e-11,
+                7.67879887279832e-11,
+                1.6265501358997403e-10
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "inner_bottom": {
+              "curve_difference_mm": 9.679819424027671e-12,
+              "tangent_vector_jump": 1.7787988203323534e-11,
+              "curvature_arc_derivative_jumps": [
+                3.8245413780391146e-11,
+                1.6359407752075672e-10,
+                1.5596168692448564e-10
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "inner_ceiling": {
+              "curve_difference_mm": 9.679819424027671e-12,
+              "tangent_vector_jump": 1.7787988203323534e-11,
+              "curvature_arc_derivative_jumps": [
+                3.8245413780391146e-11,
+                1.6359407752075672e-10,
+                1.5596168692448564e-10
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            }
+          }
+        }
+      },
+      "rhino": {
+        "id": "mac-mini-bezier7-shell-3mm",
+        "passed": true,
+        "output_sha256": "fd2bc2d5a2dc50d79d08a1b6efbd9d3c68e4c7b634c051368a09cec1a72e09dd",
+        "step_sha256": "5e99a34b12d7d7623eb803dbf7dd2d719983af0ba45fb8febf4f87f9a0910d34",
+        "step_imported": false,
+        "native_reopen_performed": true,
+        "readback": {
+          "passed": true,
+          "units": "mm",
+          "solid_count": 1,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            50.8
+          ],
+          "bounds_max_difference_mm": 0,
+          "volume_mm3": 111892.7193871073,
+          "relative_volume_difference": 2.7977620220553945e-14,
+          "bottom_open": true,
+          "top_plate_thickness_mm": 3,
+          "face_count": 139,
+          "contour_errors_mm": {
+            "outer_top_mm": 3.1776437161565096e-14,
+            "outer_bottom_mm": 2.842170943040401e-14,
+            "inner_bottom_mm": 7.105427357601002e-15,
+            "inner_ceiling_mm": 3.623071274882353e-14
+          },
+          "samples_per_contour_segment": 129,
+          "reference_surface_sample_count": 3674,
+          "reference_surface_max_difference_mm": 5.90221124448794e-14
+        }
+      },
+      "solidworks": {
+        "id": "mac-mini-bezier7-shell-3mm",
+        "passed": true,
+        "step_sha256": "5e99a34b12d7d7623eb803dbf7dd2d719983af0ba45fb8febf4f87f9a0910d34",
+        "output_sha256": "6979b80f5c51e3f1eedde082cde9c5397cd2cbeee428ce04826a5688b7036d3e",
+        "representation": "native SolidWorks part with imported solid geometry",
+        "editable_feature_tree": false,
+        "import_errors": 0,
+        "save_errors": 0,
+        "save_warnings": 0,
+        "open_errors": 0,
+        "open_warnings": 0,
+        "reopened_without_source_copy": true,
+        "external_file_dependencies": [],
+        "imported_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 139,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            50.8
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 111892.71938710334,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 111892.7185109654,
+          "native_mass_property_relative_error": 7.830167707334286e-09,
+          "outer_section_area_mm2": 15561.654263522978,
+          "inner_section_area_mm2": 14197.475255227275,
+          "relative_volume_error": 7.282933664068793e-15,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 2,
+          "ceiling_plane_count": 1,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 4,
+          "cavity_open_at_z_zero": true,
+          "boundary_sample_count": 3674,
+          "max_reference_sample_distance_mm": 7.647918029608615e-08
+        },
+        "reopened_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 139,
+          "bounds_mm": [
+            -63.5,
+            -63.5,
+            0,
+            63.5,
+            63.5,
+            50.8
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 111892.71938710334,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 111892.7185109654,
+          "native_mass_property_relative_error": 7.830167707334286e-09,
+          "outer_section_area_mm2": 15561.654263522978,
+          "inner_section_area_mm2": 14197.475255227275,
+          "relative_volume_error": 7.282933664068793e-15,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 2,
+          "ceiling_plane_count": 1,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 4,
+          "cavity_open_at_z_zero": true,
+          "boundary_sample_count": 3674,
+          "max_reference_sample_distance_mm": 7.647918029608615e-08
+        }
+      },
+      "files_sha256": {
+        ".stp": "5e99a34b12d7d7623eb803dbf7dd2d719983af0ba45fb8febf4f87f9a0910d34",
+        ".3dm": "fd2bc2d5a2dc50d79d08a1b6efbd9d3c68e4c7b634c051368a09cec1a72e09dd",
+        ".sldprt": "6979b80f5c51e3f1eedde082cde9c5397cd2cbeee428ce04826a5688b7036d3e"
+      }
+    },
+    "mac-studio-g4-solid-1mm": {
+      "step": {
+        "id": "mac-studio-g4-solid-1mm",
+        "model": "mac-studio",
+        "family": "g4",
+        "variant": "solid-1mm",
+        "relative": "mac-studio/g4/solid-1mm/mac-studio-g4-solid-1mm",
+        "step_sha256": "5c545f760b41aa26e02f454e275b1b4ab2c069b8a17bf054b5711fe92eb54e2e",
+        "nominal_dimensions_mm": [
+          197.0,
+          197.0,
+          1.0
+        ],
+        "wall_mm": null,
+        "volume_mm3": 37953.099305824435,
+        "step_readback": {
+          "passed": true,
+          "solid_count": 1,
+          "bounds_mm": [
+            -98.5000001,
+            -98.5000001,
+            -1e-07,
+            98.5000001,
+            98.5000001,
+            1.0000001
+          ],
+          "bounds_max_difference_mm": 1.0000000005838672e-07,
+          "volume_mm3": 37953.0993058623,
+          "relative_volume_difference": 9.976464099281657e-13,
+          "volume_quadrature_error_estimate": 1.2364817657143308e-10,
+          "bottom_open": false,
+          "top_plate_thickness_mm": null,
+          "contours": {
+            "outer_top": {
+              "curve_difference_mm": 1.3143557990133617e-11,
+              "tangent_vector_jump": 1.8994350528172836e-11,
+              "curvature_arc_derivative_jumps": [
+                4.7568060601577145e-12,
+                1.792044229012569e-11,
+                1.946754021597594e-12
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "outer_bottom": {
+              "curve_difference_mm": 1.3143557990133617e-11,
+              "tangent_vector_jump": 1.8994350528172836e-11,
+              "curvature_arc_derivative_jumps": [
+                4.7568060601577145e-12,
+                1.792044229012569e-11,
+                1.946754021597594e-12
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            }
+          }
+        }
+      },
+      "rhino": {
+        "id": "mac-studio-g4-solid-1mm",
+        "passed": true,
+        "output_sha256": "e351383069925757a953b4f4666f9c0f4bba57da02a11ebe7bf041078ee6e065",
+        "step_sha256": "5c545f760b41aa26e02f454e275b1b4ab2c069b8a17bf054b5711fe92eb54e2e",
+        "step_imported": false,
+        "native_reopen_performed": true,
+        "readback": {
+          "passed": true,
+          "units": "mm",
+          "solid_count": 1,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            1
+          ],
+          "bounds_max_difference_mm": 0,
+          "volume_mm3": 37953.09930582442,
+          "relative_volume_difference": 3.3306690738754696e-16,
+          "bottom_open": false,
+          "top_plate_thickness_mm": null,
+          "face_count": 14,
+          "contour_errors_mm": {
+            "outer_top_mm": 1.4210854715202004e-14,
+            "outer_bottom_mm": 4.263256414560601e-14
+          },
+          "samples_per_contour_segment": 129,
+          "reference_surface_sample_count": 326,
+          "reference_surface_max_difference_mm": 4.019440527462178e-14
+        }
+      },
+      "solidworks": {
+        "id": "mac-studio-g4-solid-1mm",
+        "passed": true,
+        "step_sha256": "5c545f760b41aa26e02f454e275b1b4ab2c069b8a17bf054b5711fe92eb54e2e",
+        "output_sha256": "460226b1a0fc593814007c9d21b1e13f38243d04ac91c134aa2a79f0d88371ef",
+        "representation": "native SolidWorks part with imported solid geometry",
+        "editable_feature_tree": false,
+        "import_errors": 0,
+        "save_errors": 0,
+        "save_warnings": 0,
+        "open_errors": 0,
+        "open_warnings": 0,
+        "reopened_without_source_copy": true,
+        "external_file_dependencies": [],
+        "imported_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 14,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            1
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 37953.09930582362,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 37954.24032236925,
+          "native_mass_property_relative_error": 3.0063856857211276e-05,
+          "outer_section_area_mm2": 37953.09930582362,
+          "inner_section_area_mm2": 0,
+          "relative_volume_error": 2.1471428360094027e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 1,
+          "ceiling_plane_count": 0,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 0,
+          "cavity_open_at_z_zero": false,
+          "boundary_sample_count": 326,
+          "max_reference_sample_distance_mm": 5.839079385055195e-11
+        },
+        "reopened_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 14,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            1
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 37953.09930582362,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 37954.24032236925,
+          "native_mass_property_relative_error": 3.0063856857211276e-05,
+          "outer_section_area_mm2": 37953.09930582362,
+          "inner_section_area_mm2": 0,
+          "relative_volume_error": 2.1471428360094027e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 1,
+          "ceiling_plane_count": 0,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 0,
+          "cavity_open_at_z_zero": false,
+          "boundary_sample_count": 326,
+          "max_reference_sample_distance_mm": 5.839079385055195e-11
+        }
+      },
+      "files_sha256": {
+        ".stp": "5c545f760b41aa26e02f454e275b1b4ab2c069b8a17bf054b5711fe92eb54e2e",
+        ".3dm": "e351383069925757a953b4f4666f9c0f4bba57da02a11ebe7bf041078ee6e065",
+        ".sldprt": "460226b1a0fc593814007c9d21b1e13f38243d04ac91c134aa2a79f0d88371ef"
+      }
+    },
+    "mac-studio-g4-solid-full": {
+      "step": {
+        "id": "mac-studio-g4-solid-full",
+        "model": "mac-studio",
+        "family": "g4",
+        "variant": "solid-full",
+        "relative": "mac-studio/g4/solid-full/mac-studio-g4-solid-full",
+        "step_sha256": "e1600ed1809ae09b0fc51b60ce75b30583405b677d947773b6b24bc82105c7df",
+        "nominal_dimensions_mm": [
+          197.0,
+          197.0,
+          100.0
+        ],
+        "wall_mm": null,
+        "volume_mm3": 3795309.9305824433,
+        "step_readback": {
+          "passed": true,
+          "solid_count": 1,
+          "bounds_mm": [
+            -98.5000001,
+            -98.5000001,
+            -1e-07,
+            98.5000001,
+            98.5000001,
+            100.0000001
+          ],
+          "bounds_max_difference_mm": 1e-07,
+          "volume_mm3": 3795309.930586229,
+          "relative_volume_difference": 9.974243653232406e-13,
+          "volume_quadrature_error_estimate": 1.0074680341272784e-10,
+          "bottom_open": false,
+          "top_plate_thickness_mm": null,
+          "contours": {
+            "outer_top": {
+              "curve_difference_mm": 1.3143557990133617e-11,
+              "tangent_vector_jump": 1.8994350528172836e-11,
+              "curvature_arc_derivative_jumps": [
+                4.7568060601577145e-12,
+                1.792044229012569e-11,
+                1.946754021597594e-12
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "outer_bottom": {
+              "curve_difference_mm": 1.3143557990133617e-11,
+              "tangent_vector_jump": 1.8994350528172836e-11,
+              "curvature_arc_derivative_jumps": [
+                4.7568060601577145e-12,
+                1.792044229012569e-11,
+                1.946754021597594e-12
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            }
+          }
+        }
+      },
+      "rhino": {
+        "id": "mac-studio-g4-solid-full",
+        "passed": true,
+        "output_sha256": "a90e1893516ea29993cab092f8e0673cdb802d896fe22dc85890421d52dedd93",
+        "step_sha256": "e1600ed1809ae09b0fc51b60ce75b30583405b677d947773b6b24bc82105c7df",
+        "step_imported": false,
+        "native_reopen_performed": true,
+        "readback": {
+          "passed": true,
+          "units": "mm",
+          "solid_count": 1,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            100
+          ],
+          "bounds_max_difference_mm": 0,
+          "volume_mm3": 3795309.9305824423,
+          "relative_volume_difference": 2.220446049250313e-16,
+          "bottom_open": false,
+          "top_plate_thickness_mm": null,
+          "face_count": 14,
+          "contour_errors_mm": {
+            "outer_top_mm": 1.4210854715202004e-14,
+            "outer_bottom_mm": 4.263256414560601e-14
+          },
+          "samples_per_contour_segment": 129,
+          "reference_surface_sample_count": 326,
+          "reference_surface_max_difference_mm": 3.256115871121665e-14
+        }
+      },
+      "solidworks": {
+        "id": "mac-studio-g4-solid-full",
+        "passed": true,
+        "step_sha256": "e1600ed1809ae09b0fc51b60ce75b30583405b677d947773b6b24bc82105c7df",
+        "output_sha256": "35bf6e37df211fec076ad8b119d9251f85a33cd1733624c32a38e09dd58f6a77",
+        "representation": "native SolidWorks part with imported solid geometry",
+        "editable_feature_tree": false,
+        "import_errors": 0,
+        "save_errors": 0,
+        "save_warnings": 0,
+        "open_errors": 0,
+        "open_warnings": 0,
+        "reopened_without_source_copy": true,
+        "external_file_dependencies": [],
+        "imported_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 14,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            100
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 3795309.930582362,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 3795424.0322369263,
+          "native_mass_property_relative_error": 3.006385685753335e-05,
+          "outer_section_area_mm2": 37953.09930582362,
+          "inner_section_area_mm2": 0,
+          "relative_volume_error": 2.1348734483750635e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 1,
+          "ceiling_plane_count": 0,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 0,
+          "cavity_open_at_z_zero": false,
+          "boundary_sample_count": 326,
+          "max_reference_sample_distance_mm": 5.839079385055195e-11
+        },
+        "reopened_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 14,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            100
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 3795309.930582362,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 3795424.0322369263,
+          "native_mass_property_relative_error": 3.006385685753335e-05,
+          "outer_section_area_mm2": 37953.09930582362,
+          "inner_section_area_mm2": 0,
+          "relative_volume_error": 2.1348734483750635e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 1,
+          "ceiling_plane_count": 0,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 0,
+          "cavity_open_at_z_zero": false,
+          "boundary_sample_count": 326,
+          "max_reference_sample_distance_mm": 5.839079385055195e-11
+        }
+      },
+      "files_sha256": {
+        ".stp": "e1600ed1809ae09b0fc51b60ce75b30583405b677d947773b6b24bc82105c7df",
+        ".3dm": "a90e1893516ea29993cab092f8e0673cdb802d896fe22dc85890421d52dedd93",
+        ".sldprt": "35bf6e37df211fec076ad8b119d9251f85a33cd1733624c32a38e09dd58f6a77"
+      }
+    },
+    "mac-studio-g4-shell-2mm": {
+      "step": {
+        "id": "mac-studio-g4-shell-2mm",
+        "model": "mac-studio",
+        "family": "g4",
+        "variant": "shell-2mm",
+        "relative": "mac-studio/g4/shell-2mm/mac-studio-g4-shell-2mm",
+        "step_sha256": "a6089cb002dd6038ef9c95f19586c5027fc6665a9c2934215aee621658a680d8",
+        "nominal_dimensions_mm": [
+          197.0,
+          197.0,
+          100.0
+        ],
+        "wall_mm": 2.0,
+        "volume_mm3": 218566.6202238747,
+        "step_readback": {
+          "passed": true,
+          "solid_count": 1,
+          "bounds_mm": [
+            -98.5000001,
+            -98.5000001,
+            -1e-07,
+            98.5000001,
+            98.5000001,
+            100.0000001
+          ],
+          "bounds_max_difference_mm": 1e-07,
+          "volume_mm3": 218566.62022666424,
+          "relative_volume_difference": 1.2762901846485875e-11,
+          "volume_quadrature_error_estimate": 2.844314730961965e-09,
+          "bottom_open": true,
+          "top_plate_thickness_mm": 2.0,
+          "contours": {
+            "outer_top": {
+              "curve_difference_mm": 1.3143557990133617e-11,
+              "tangent_vector_jump": 1.8994350528172836e-11,
+              "curvature_arc_derivative_jumps": [
+                4.7568060601577145e-12,
+                1.792044229012569e-11,
+                1.946754021597594e-12
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "outer_bottom": {
+              "curve_difference_mm": 1.3143557990133617e-11,
+              "tangent_vector_jump": 1.8994350528172836e-11,
+              "curvature_arc_derivative_jumps": [
+                4.7568060601577145e-12,
+                1.792044229012569e-11,
+                1.946754021597594e-12
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "inner_bottom": {
+              "curve_difference_mm": 9.862220549659689e-12,
+              "tangent_vector_jump": 1.1102230246251565e-16,
+              "curvature_arc_derivative_jumps": [
+                6.082148673591803e-13,
+                1.2795609081286285e-12,
+                2.3095734712691257e-12
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "inner_ceiling": {
+              "curve_difference_mm": 9.862220549659689e-12,
+              "tangent_vector_jump": 1.1102230246251565e-16,
+              "curvature_arc_derivative_jumps": [
+                6.082148673591803e-13,
+                1.2795609081286285e-12,
+                2.3095734712691257e-12
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            }
+          }
+        }
+      },
+      "rhino": {
+        "id": "mac-studio-g4-shell-2mm",
+        "passed": true,
+        "output_sha256": "137c9739aedca0f0cd5ef6cce4e26789d347acf0cd4303c9a3131b72eb49401a",
+        "step_sha256": "a6089cb002dd6038ef9c95f19586c5027fc6665a9c2934215aee621658a680d8",
+        "step_imported": false,
+        "native_reopen_performed": true,
+        "readback": {
+          "passed": true,
+          "units": "mm",
+          "solid_count": 1,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            100
+          ],
+          "bounds_max_difference_mm": 0,
+          "volume_mm3": 218566.62022386864,
+          "relative_volume_difference": 2.7644553313166398e-14,
+          "bottom_open": true,
+          "top_plate_thickness_mm": 2,
+          "face_count": 27,
+          "contour_errors_mm": {
+            "outer_top_mm": 1.4210854715202004e-14,
+            "outer_bottom_mm": 4.263256414560601e-14,
+            "inner_bottom_mm": 4.4938668397781776e-14,
+            "inner_ceiling_mm": 1.4210854715202004e-14
+          },
+          "samples_per_contour_segment": 129,
+          "reference_surface_sample_count": 650,
+          "reference_surface_max_difference_mm": 4.5496934130773415e-14
+        }
+      },
+      "solidworks": {
+        "id": "mac-studio-g4-shell-2mm",
+        "passed": true,
+        "step_sha256": "a6089cb002dd6038ef9c95f19586c5027fc6665a9c2934215aee621658a680d8",
+        "output_sha256": "7fbda09c97d727331a6c3efb87e7c4fae576af00296352baa0dbf874648dc0ba",
+        "representation": "native SolidWorks part with imported solid geometry",
+        "editable_feature_tree": false,
+        "import_errors": 0,
+        "save_errors": 0,
+        "save_warnings": 0,
+        "open_errors": 0,
+        "open_warnings": 0,
+        "reopened_without_source_copy": true,
+        "external_file_dependencies": [],
+        "imported_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 27,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            100
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 218566.62022386398,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 218633.99504744736,
+          "native_mass_property_relative_error": 0.00030825760815469445,
+          "outer_section_area_mm2": 37953.09930582362,
+          "inner_section_area_mm2": 36497.38071794386,
+          "relative_volume_error": 4.900203698582925e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 2,
+          "ceiling_plane_count": 1,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 4,
+          "cavity_open_at_z_zero": true,
+          "boundary_sample_count": 650,
+          "max_reference_sample_distance_mm": 1.1963947155735516e-07
+        },
+        "reopened_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 27,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            100
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 218566.62022386398,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 218633.99504744736,
+          "native_mass_property_relative_error": 0.00030825760815469445,
+          "outer_section_area_mm2": 37953.09930582362,
+          "inner_section_area_mm2": 36497.38071794386,
+          "relative_volume_error": 4.900203698582925e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 2,
+          "ceiling_plane_count": 1,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 4,
+          "cavity_open_at_z_zero": true,
+          "boundary_sample_count": 650,
+          "max_reference_sample_distance_mm": 1.1963947155735516e-07
+        }
+      },
+      "files_sha256": {
+        ".stp": "a6089cb002dd6038ef9c95f19586c5027fc6665a9c2934215aee621658a680d8",
+        ".3dm": "137c9739aedca0f0cd5ef6cce4e26789d347acf0cd4303c9a3131b72eb49401a",
+        ".sldprt": "7fbda09c97d727331a6c3efb87e7c4fae576af00296352baa0dbf874648dc0ba"
+      }
+    },
+    "mac-studio-g4-shell-3mm": {
+      "step": {
+        "id": "mac-studio-g4-shell-3mm",
+        "model": "mac-studio",
+        "family": "g4",
+        "variant": "shell-3mm",
+        "relative": "mac-studio/g4/shell-3mm/mac-studio-g4-shell-3mm",
+        "step_sha256": "5e48d031faad9b2a48b43a93395d15bb8b5d7723fbbf9d070a1b64b1e4c46704",
+        "nominal_dimensions_mm": [
+          197.0,
+          197.0,
+          100.0
+        ],
+        "wall_mm": 3.0,
+        "volume_mm3": 324752.1490372149,
+        "step_readback": {
+          "passed": true,
+          "solid_count": 1,
+          "bounds_mm": [
+            -98.5000001,
+            -98.5000001,
+            -1e-07,
+            98.5000001,
+            98.5000001,
+            100.0000001
+          ],
+          "bounds_max_difference_mm": 1e-07,
+          "volume_mm3": 324752.14904028666,
+          "relative_volume_difference": 9.458656080596484e-12,
+          "volume_quadrature_error_estimate": 1.6796972735665347e-09,
+          "bottom_open": true,
+          "top_plate_thickness_mm": 3.0,
+          "contours": {
+            "outer_top": {
+              "curve_difference_mm": 1.3143557990133617e-11,
+              "tangent_vector_jump": 1.8994350528172836e-11,
+              "curvature_arc_derivative_jumps": [
+                4.7568060601577145e-12,
+                1.792044229012569e-11,
+                1.946754021597594e-12
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "outer_bottom": {
+              "curve_difference_mm": 1.3143557990133617e-11,
+              "tangent_vector_jump": 1.8994350528172836e-11,
+              "curvature_arc_derivative_jumps": [
+                4.7568060601577145e-12,
+                1.792044229012569e-11,
+                1.946754021597594e-12
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "inner_bottom": {
+              "curve_difference_mm": 6.30611781864959e-12,
+              "tangent_vector_jump": 1.6875320345173966e-17,
+              "curvature_arc_derivative_jumps": [
+                6.905379046351356e-13,
+                1.49933479057226e-11,
+                8.188313807220365e-13
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "inner_ceiling": {
+              "curve_difference_mm": 6.30611781864959e-12,
+              "tangent_vector_jump": 1.6875320345173966e-17,
+              "curvature_arc_derivative_jumps": [
+                6.905379046351356e-13,
+                1.49933479057226e-11,
+                8.188313807220365e-13
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            }
+          }
+        }
+      },
+      "rhino": {
+        "id": "mac-studio-g4-shell-3mm",
+        "passed": true,
+        "output_sha256": "5743225eb48136caf1bb263d33fbd75bf226dc9ca7785e483c5cc440f468a5fd",
+        "step_sha256": "5e48d031faad9b2a48b43a93395d15bb8b5d7723fbbf9d070a1b64b1e4c46704",
+        "step_imported": false,
+        "native_reopen_performed": true,
+        "readback": {
+          "passed": true,
+          "units": "mm",
+          "solid_count": 1,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            100
+          ],
+          "bounds_max_difference_mm": 0,
+          "volume_mm3": 324752.14903721353,
+          "relative_volume_difference": 4.3298697960381105e-15,
+          "bottom_open": true,
+          "top_plate_thickness_mm": 3,
+          "face_count": 27,
+          "contour_errors_mm": {
+            "outer_top_mm": 1.4210854715202004e-14,
+            "outer_bottom_mm": 4.263256414560601e-14,
+            "inner_bottom_mm": 3.1776437161565096e-14,
+            "inner_ceiling_mm": 7.105427357601002e-15
+          },
+          "samples_per_contour_segment": 129,
+          "reference_surface_sample_count": 650,
+          "reference_surface_max_difference_mm": 3.256115871121665e-14
+        }
+      },
+      "solidworks": {
+        "id": "mac-studio-g4-shell-3mm",
+        "passed": true,
+        "step_sha256": "5e48d031faad9b2a48b43a93395d15bb8b5d7723fbbf9d070a1b64b1e4c46704",
+        "output_sha256": "837a001aea57b08f321157b1508e105b24f5627893d6aa3a519b2e702e035a6d",
+        "representation": "native SolidWorks part with imported solid geometry",
+        "editable_feature_tree": false,
+        "import_errors": 0,
+        "save_errors": 0,
+        "save_warnings": 0,
+        "open_errors": 0,
+        "open_warnings": 0,
+        "reopened_without_source_copy": true,
+        "external_file_dependencies": [],
+        "imported_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 27,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            100
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 324752.1490371614,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 324814.8174190616,
+          "native_mass_property_relative_error": 0.00019297295501346482,
+          "outer_section_area_mm2": 37953.09930582362,
+          "inner_section_area_mm2": 35778.94620149692,
+          "relative_volume_error": 1.6489820990916164e-13,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 2,
+          "ceiling_plane_count": 1,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 4,
+          "cavity_open_at_z_zero": true,
+          "boundary_sample_count": 650,
+          "max_reference_sample_distance_mm": 1.2227386549375969e-07
+        },
+        "reopened_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 27,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            100
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 324752.1490371614,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 324814.8174190616,
+          "native_mass_property_relative_error": 0.00019297295501346482,
+          "outer_section_area_mm2": 37953.09930582362,
+          "inner_section_area_mm2": 35778.94620149692,
+          "relative_volume_error": 1.6489820990916164e-13,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 2,
+          "ceiling_plane_count": 1,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 4,
+          "cavity_open_at_z_zero": true,
+          "boundary_sample_count": 650,
+          "max_reference_sample_distance_mm": 1.2227386549375969e-07
+        }
+      },
+      "files_sha256": {
+        ".stp": "5e48d031faad9b2a48b43a93395d15bb8b5d7723fbbf9d070a1b64b1e4c46704",
+        ".3dm": "5743225eb48136caf1bb263d33fbd75bf226dc9ca7785e483c5cc440f468a5fd",
+        ".sldprt": "837a001aea57b08f321157b1508e105b24f5627893d6aa3a519b2e702e035a6d"
+      }
+    },
+    "mac-studio-bezier7-solid-1mm": {
+      "step": {
+        "id": "mac-studio-bezier7-solid-1mm",
+        "model": "mac-studio",
+        "family": "bezier7",
+        "variant": "solid-1mm",
+        "relative": "mac-studio/bezier7/solid-1mm/mac-studio-bezier7-solid-1mm",
+        "step_sha256": "4f14efe89980be94d62202811edc7617848429d31d5544895613860ab64dbdd4",
+        "nominal_dimensions_mm": [
+          197.0,
+          197.0,
+          1.0
+        ],
+        "wall_mm": null,
+        "volume_mm3": 37953.09930582442,
+        "step_readback": {
+          "passed": true,
+          "solid_count": 1,
+          "bounds_mm": [
+            -98.5000001,
+            -98.5000001,
+            -1e-07,
+            98.5000001,
+            98.5000001,
+            1.0000001
+          ],
+          "bounds_max_difference_mm": 1.0000000005838672e-07,
+          "volume_mm3": 37953.09930582345,
+          "relative_volume_difference": 2.55351295663786e-14,
+          "volume_quadrature_error_estimate": 4.746567975100387e-16,
+          "bottom_open": false,
+          "top_plate_thickness_mm": null,
+          "contours": {
+            "outer_top": {
+              "curve_difference_mm": 1.3143557990133617e-11,
+              "tangent_vector_jump": 1.8994350528172836e-11,
+              "curvature_arc_derivative_jumps": [
+                2.8537561203023643e-11,
+                4.424561303277563e-11,
+                5.189745393141803e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "outer_bottom": {
+              "curve_difference_mm": 1.3143557990133617e-11,
+              "tangent_vector_jump": 1.8994350528172836e-11,
+              "curvature_arc_derivative_jumps": [
+                2.8537561203023643e-11,
+                4.424561303277563e-11,
+                5.189745393141803e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            }
+          }
+        }
+      },
+      "rhino": {
+        "id": "mac-studio-bezier7-solid-1mm",
+        "passed": true,
+        "output_sha256": "3523e532855aa50ca72ca30ab8303a07ce0647f161c54068e21f4850cfa0f0ae",
+        "step_sha256": "4f14efe89980be94d62202811edc7617848429d31d5544895613860ab64dbdd4",
+        "step_imported": false,
+        "native_reopen_performed": true,
+        "readback": {
+          "passed": true,
+          "units": "mm",
+          "solid_count": 1,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            1
+          ],
+          "bounds_max_difference_mm": 0,
+          "volume_mm3": 37953.09930582449,
+          "relative_volume_difference": 1.9984014443252818e-15,
+          "bottom_open": false,
+          "top_plate_thickness_mm": null,
+          "face_count": 70,
+          "contour_errors_mm": {
+            "outer_top_mm": 5.684341886080802e-14,
+            "outer_bottom_mm": 5.684341886080802e-14
+          },
+          "samples_per_contour_segment": 129,
+          "reference_surface_sample_count": 1838,
+          "reference_surface_max_difference_mm": 7.65281168209918e-14
+        }
+      },
+      "solidworks": {
+        "id": "mac-studio-bezier7-solid-1mm",
+        "passed": true,
+        "step_sha256": "4f14efe89980be94d62202811edc7617848429d31d5544895613860ab64dbdd4",
+        "output_sha256": "8583d37468b42a748648c1afbc3d5125c5397c803b4286e5900a0defe3a7f480",
+        "representation": "native SolidWorks part with imported solid geometry",
+        "editable_feature_tree": false,
+        "import_errors": 0,
+        "save_errors": 0,
+        "save_warnings": 0,
+        "open_errors": 0,
+        "open_warnings": 0,
+        "reopened_without_source_copy": true,
+        "external_file_dependencies": [],
+        "imported_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 70,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            1
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 37953.099305823474,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 37953.09924592592,
+          "native_mass_property_relative_error": 1.578224175920263e-09,
+          "outer_section_area_mm2": 37953.099305823474,
+          "inner_section_area_mm2": 0,
+          "relative_volume_error": 2.4922193632252006e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 1,
+          "ceiling_plane_count": 0,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 0,
+          "cavity_open_at_z_zero": false,
+          "boundary_sample_count": 1838,
+          "max_reference_sample_distance_mm": 3.1982347503834966e-08
+        },
+        "reopened_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 70,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            1
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 37953.099305823474,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 37953.09924592592,
+          "native_mass_property_relative_error": 1.578224175920263e-09,
+          "outer_section_area_mm2": 37953.099305823474,
+          "inner_section_area_mm2": 0,
+          "relative_volume_error": 2.4922193632252006e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 1,
+          "ceiling_plane_count": 0,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 0,
+          "cavity_open_at_z_zero": false,
+          "boundary_sample_count": 1838,
+          "max_reference_sample_distance_mm": 3.1982347503834966e-08
+        }
+      },
+      "files_sha256": {
+        ".stp": "4f14efe89980be94d62202811edc7617848429d31d5544895613860ab64dbdd4",
+        ".3dm": "3523e532855aa50ca72ca30ab8303a07ce0647f161c54068e21f4850cfa0f0ae",
+        ".sldprt": "8583d37468b42a748648c1afbc3d5125c5397c803b4286e5900a0defe3a7f480"
+      }
+    },
+    "mac-studio-bezier7-solid-full": {
+      "step": {
+        "id": "mac-studio-bezier7-solid-full",
+        "model": "mac-studio",
+        "family": "bezier7",
+        "variant": "solid-full",
+        "relative": "mac-studio/bezier7/solid-full/mac-studio-bezier7-solid-full",
+        "step_sha256": "3173ab7df9d059564a8d2dc4f27c2de65358cfd40c28259e98db3a1e9d33d968",
+        "nominal_dimensions_mm": [
+          197.0,
+          197.0,
+          100.0
+        ],
+        "wall_mm": null,
+        "volume_mm3": 3795309.930582442,
+        "step_readback": {
+          "passed": true,
+          "solid_count": 1,
+          "bounds_mm": [
+            -98.5000001,
+            -98.5000001,
+            -1e-07,
+            98.5000001,
+            98.5000001,
+            100.0000001
+          ],
+          "bounds_max_difference_mm": 1e-07,
+          "volume_mm3": 3795309.930582346,
+          "relative_volume_difference": 2.531308496145357e-14,
+          "volume_quadrature_error_estimate": 5.175882386085563e-16,
+          "bottom_open": false,
+          "top_plate_thickness_mm": null,
+          "contours": {
+            "outer_top": {
+              "curve_difference_mm": 1.3143557990133617e-11,
+              "tangent_vector_jump": 1.8994350528172836e-11,
+              "curvature_arc_derivative_jumps": [
+                2.8537561203023643e-11,
+                4.424561303277563e-11,
+                5.189745393141803e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "outer_bottom": {
+              "curve_difference_mm": 1.3143557990133617e-11,
+              "tangent_vector_jump": 1.8994350528172836e-11,
+              "curvature_arc_derivative_jumps": [
+                2.8537561203023643e-11,
+                4.424561303277563e-11,
+                5.189745393141803e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            }
+          }
+        }
+      },
+      "rhino": {
+        "id": "mac-studio-bezier7-solid-full",
+        "passed": true,
+        "output_sha256": "9a4b542571453bbd9222cd4048e369894a07ee00974e62da458ce105d6ff97f0",
+        "step_sha256": "3173ab7df9d059564a8d2dc4f27c2de65358cfd40c28259e98db3a1e9d33d968",
+        "step_imported": false,
+        "native_reopen_performed": true,
+        "readback": {
+          "passed": true,
+          "units": "mm",
+          "solid_count": 1,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            100
+          ],
+          "bounds_max_difference_mm": 0,
+          "volume_mm3": 3795309.9305824502,
+          "relative_volume_difference": 2.220446049250313e-15,
+          "bottom_open": false,
+          "top_plate_thickness_mm": null,
+          "face_count": 70,
+          "contour_errors_mm": {
+            "outer_top_mm": 5.684341886080802e-14,
+            "outer_bottom_mm": 5.684341886080802e-14
+          },
+          "samples_per_contour_segment": 129,
+          "reference_surface_sample_count": 1838,
+          "reference_surface_max_difference_mm": 7.384176715712886e-14
+        }
+      },
+      "solidworks": {
+        "id": "mac-studio-bezier7-solid-full",
+        "passed": true,
+        "step_sha256": "3173ab7df9d059564a8d2dc4f27c2de65358cfd40c28259e98db3a1e9d33d968",
+        "output_sha256": "9be842a33818edbab4d4e6f42d0ac7feba94b250b6b410d82dbf435278fe8cab",
+        "representation": "native SolidWorks part with imported solid geometry",
+        "editable_feature_tree": false,
+        "import_errors": 0,
+        "save_errors": 0,
+        "save_warnings": 0,
+        "open_errors": 0,
+        "open_warnings": 0,
+        "reopened_without_source_copy": true,
+        "external_file_dependencies": [],
+        "imported_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 70,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            100
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 3795309.9305823473,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 3795309.924592592,
+          "native_mass_property_relative_error": 1.5782242142620995e-09,
+          "outer_section_area_mm2": 37953.099305823474,
+          "inner_section_area_mm2": 0,
+          "relative_volume_error": 2.490685689770908e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 1,
+          "ceiling_plane_count": 0,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 0,
+          "cavity_open_at_z_zero": false,
+          "boundary_sample_count": 1838,
+          "max_reference_sample_distance_mm": 3.1982347503834966e-08
+        },
+        "reopened_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 70,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            100
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 3795309.9305823473,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 3795309.924592592,
+          "native_mass_property_relative_error": 1.5782242142620995e-09,
+          "outer_section_area_mm2": 37953.099305823474,
+          "inner_section_area_mm2": 0,
+          "relative_volume_error": 2.490685689770908e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 1,
+          "ceiling_plane_count": 0,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 0,
+          "cavity_open_at_z_zero": false,
+          "boundary_sample_count": 1838,
+          "max_reference_sample_distance_mm": 3.1982347503834966e-08
+        }
+      },
+      "files_sha256": {
+        ".stp": "3173ab7df9d059564a8d2dc4f27c2de65358cfd40c28259e98db3a1e9d33d968",
+        ".3dm": "9a4b542571453bbd9222cd4048e369894a07ee00974e62da458ce105d6ff97f0",
+        ".sldprt": "9be842a33818edbab4d4e6f42d0ac7feba94b250b6b410d82dbf435278fe8cab"
+      }
+    },
+    "mac-studio-bezier7-shell-2mm": {
+      "step": {
+        "id": "mac-studio-bezier7-shell-2mm",
+        "model": "mac-studio",
+        "family": "bezier7",
+        "variant": "shell-2mm",
+        "relative": "mac-studio/bezier7/shell-2mm/mac-studio-bezier7-shell-2mm",
+        "step_sha256": "ba09d81956f487383c70203dfbebbdc3b8065d4f6e4af34eb0108351e4820192",
+        "nominal_dimensions_mm": [
+          197.0,
+          197.0,
+          100.0
+        ],
+        "wall_mm": 2.0,
+        "volume_mm3": 218566.6202238733,
+        "step_readback": {
+          "passed": true,
+          "solid_count": 1,
+          "bounds_mm": [
+            -98.5000001,
+            -98.5000001,
+            -1e-07,
+            98.5000001,
+            98.5000001,
+            100.0000001
+          ],
+          "bounds_max_difference_mm": 1e-07,
+          "volume_mm3": 218566.62022384943,
+          "relative_volume_difference": 1.0913492332065289e-13,
+          "volume_quadrature_error_estimate": 1.7847671867360126e-14,
+          "bottom_open": true,
+          "top_plate_thickness_mm": 2.0,
+          "contours": {
+            "outer_top": {
+              "curve_difference_mm": 1.3143557990133617e-11,
+              "tangent_vector_jump": 1.8994350528172836e-11,
+              "curvature_arc_derivative_jumps": [
+                2.8537561203023643e-11,
+                4.424561303277563e-11,
+                5.189745393141803e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "outer_bottom": {
+              "curve_difference_mm": 1.3143557990133617e-11,
+              "tangent_vector_jump": 1.8994350528172836e-11,
+              "curvature_arc_derivative_jumps": [
+                2.8537561203023643e-11,
+                4.424561303277563e-11,
+                5.189745393141803e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "inner_bottom": {
+              "curve_difference_mm": 9.769019487184804e-12,
+              "tangent_vector_jump": 1.3851680395375041e-11,
+              "curvature_arc_derivative_jumps": [
+                3.1642001518950025e-11,
+                4.8766159296484424e-11,
+                6.177982788974773e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "inner_ceiling": {
+              "curve_difference_mm": 9.769019487184804e-12,
+              "tangent_vector_jump": 1.3851680395375041e-11,
+              "curvature_arc_derivative_jumps": [
+                3.1642001518950025e-11,
+                4.8766159296484424e-11,
+                6.177982788974773e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            }
+          }
+        }
+      },
+      "rhino": {
+        "id": "mac-studio-bezier7-shell-2mm",
+        "passed": true,
+        "output_sha256": "870a563fa3585eb59e0b38cce5751827aeb4ac009571e3048087522e4b2fcb2a",
+        "step_sha256": "ba09d81956f487383c70203dfbebbdc3b8065d4f6e4af34eb0108351e4820192",
+        "step_imported": false,
+        "native_reopen_performed": true,
+        "readback": {
+          "passed": true,
+          "units": "mm",
+          "solid_count": 1,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            100
+          ],
+          "bounds_max_difference_mm": 0,
+          "volume_mm3": 218566.6202238747,
+          "relative_volume_difference": 6.439293542825908e-15,
+          "bottom_open": true,
+          "top_plate_thickness_mm": 2,
+          "face_count": 139,
+          "contour_errors_mm": {
+            "outer_top_mm": 5.684341886080802e-14,
+            "outer_bottom_mm": 5.684341886080802e-14,
+            "inner_bottom_mm": 1.4210854715202004e-14,
+            "inner_ceiling_mm": 5.684341886080802e-14
+          },
+          "samples_per_contour_segment": 129,
+          "reference_surface_sample_count": 3674,
+          "reference_surface_max_difference_mm": 7.652779469160725e-14
+        }
+      },
+      "solidworks": {
+        "id": "mac-studio-bezier7-shell-2mm",
+        "passed": true,
+        "step_sha256": "ba09d81956f487383c70203dfbebbdc3b8065d4f6e4af34eb0108351e4820192",
+        "output_sha256": "86a57bdb55bdb777708a7ad6f0ef2fe89a5c70986bb078e5c65ec2ae978c8f0b",
+        "representation": "native SolidWorks part with imported solid geometry",
+        "editable_feature_tree": false,
+        "import_errors": 0,
+        "save_errors": 0,
+        "save_warnings": 0,
+        "open_errors": 0,
+        "open_warnings": 0,
+        "reopened_without_source_copy": true,
+        "external_file_dependencies": [],
+        "imported_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 139,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            100
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 218566.62022384908,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 218566.61839785348,
+          "native_mass_property_relative_error": 8.35452280074662e-09,
+          "outer_section_area_mm2": 37953.099305823474,
+          "inner_section_area_mm2": 36497.38071794386,
+          "relative_volume_error": 1.1078721405491902e-13,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 2,
+          "ceiling_plane_count": 1,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 4,
+          "cavity_open_at_z_zero": true,
+          "boundary_sample_count": 3674,
+          "max_reference_sample_distance_mm": 3.1982347503834966e-08
+        },
+        "reopened_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 139,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            100
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 218566.62022384908,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 218566.61839785348,
+          "native_mass_property_relative_error": 8.35452280074662e-09,
+          "outer_section_area_mm2": 37953.099305823474,
+          "inner_section_area_mm2": 36497.38071794386,
+          "relative_volume_error": 1.1078721405491902e-13,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 2,
+          "ceiling_plane_count": 1,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 4,
+          "cavity_open_at_z_zero": true,
+          "boundary_sample_count": 3674,
+          "max_reference_sample_distance_mm": 3.1982347503834966e-08
+        }
+      },
+      "files_sha256": {
+        ".stp": "ba09d81956f487383c70203dfbebbdc3b8065d4f6e4af34eb0108351e4820192",
+        ".3dm": "870a563fa3585eb59e0b38cce5751827aeb4ac009571e3048087522e4b2fcb2a",
+        ".sldprt": "86a57bdb55bdb777708a7ad6f0ef2fe89a5c70986bb078e5c65ec2ae978c8f0b"
+      }
+    },
+    "mac-studio-bezier7-shell-3mm": {
+      "step": {
+        "id": "mac-studio-bezier7-shell-3mm",
+        "model": "mac-studio",
+        "family": "bezier7",
+        "variant": "shell-3mm",
+        "relative": "mac-studio/bezier7/shell-3mm/mac-studio-bezier7-shell-3mm",
+        "step_sha256": "cbdba8a6a12876910705d4d7642909f332ca1dcb1e042eb3ee40a6093c9a737c",
+        "nominal_dimensions_mm": [
+          197.0,
+          197.0,
+          100.0
+        ],
+        "wall_mm": 3.0,
+        "volume_mm3": 324752.1490372112,
+        "step_readback": {
+          "passed": true,
+          "solid_count": 1,
+          "bounds_mm": [
+            -98.5000001,
+            -98.5000001,
+            -1e-07,
+            98.5000001,
+            98.5000001,
+            100.0000001
+          ],
+          "bounds_max_difference_mm": 1e-07,
+          "volume_mm3": 324752.1490371921,
+          "relative_volume_difference": 5.88418203051333e-14,
+          "volume_quadrature_error_estimate": 1.0919799261577162e-14,
+          "bottom_open": true,
+          "top_plate_thickness_mm": 3.0,
+          "contours": {
+            "outer_top": {
+              "curve_difference_mm": 1.3143557990133617e-11,
+              "tangent_vector_jump": 1.8994350528172836e-11,
+              "curvature_arc_derivative_jumps": [
+                2.8537561203023643e-11,
+                4.424561303277563e-11,
+                5.189745393141803e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "outer_bottom": {
+              "curve_difference_mm": 1.3143557990133617e-11,
+              "tangent_vector_jump": 1.8994350528172836e-11,
+              "curvature_arc_derivative_jumps": [
+                2.8537561203023643e-11,
+                4.424561303277563e-11,
+                5.189745393141803e-11
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "inner_bottom": {
+              "curve_difference_mm": 9.89667429991883e-12,
+              "tangent_vector_jump": 1.4177441240107848e-11,
+              "curvature_arc_derivative_jumps": [
+                3.416663479915982e-11,
+                9.000867027236857e-11,
+                1.269348633839494e-10
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            },
+            "inner_ceiling": {
+              "curve_difference_mm": 9.89667429991883e-12,
+              "tangent_vector_jump": 1.4177441240107848e-11,
+              "curvature_arc_derivative_jumps": [
+                3.416663479915982e-11,
+                9.000867027236857e-11,
+                1.269348633839494e-10
+              ],
+              "samples_per_segment": 129,
+              "verified_continuity": "G4"
+            }
+          }
+        }
+      },
+      "rhino": {
+        "id": "mac-studio-bezier7-shell-3mm",
+        "passed": true,
+        "output_sha256": "9e0e6a43070ee07f77c73cba7e1d3ffccaaab5ee38620e1e9c32112b6c2ec588",
+        "step_sha256": "cbdba8a6a12876910705d4d7642909f332ca1dcb1e042eb3ee40a6093c9a737c",
+        "step_imported": false,
+        "native_reopen_performed": true,
+        "readback": {
+          "passed": true,
+          "units": "mm",
+          "solid_count": 1,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            100
+          ],
+          "bounds_max_difference_mm": 0,
+          "volume_mm3": 324752.1490372247,
+          "relative_volume_difference": 4.1522341120980855e-14,
+          "bottom_open": true,
+          "top_plate_thickness_mm": 3,
+          "face_count": 139,
+          "contour_errors_mm": {
+            "outer_top_mm": 5.684341886080802e-14,
+            "outer_bottom_mm": 5.684341886080802e-14,
+            "inner_bottom_mm": 7.105427357601002e-15,
+            "inner_ceiling_mm": 5.684341886080802e-14
+          },
+          "samples_per_contour_segment": 129,
+          "reference_surface_sample_count": 3674,
+          "reference_surface_max_difference_mm": 7.944109290391274e-14
+        }
+      },
+      "solidworks": {
+        "id": "mac-studio-bezier7-shell-3mm",
+        "passed": true,
+        "step_sha256": "cbdba8a6a12876910705d4d7642909f332ca1dcb1e042eb3ee40a6093c9a737c",
+        "output_sha256": "79c8527c316e9ed7294af632aed4f155e727c011e40f42b73b3464c2c181e0a3",
+        "representation": "native SolidWorks part with imported solid geometry",
+        "editable_feature_tree": false,
+        "import_errors": 0,
+        "save_errors": 0,
+        "save_warnings": 0,
+        "open_errors": 0,
+        "open_warnings": 0,
+        "reopened_without_source_copy": true,
+        "external_file_dependencies": [],
+        "imported_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 139,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            100
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 324752.14903719025,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 324752.146325056,
+          "native_mass_property_relative_error": 8.351461983111569e-09,
+          "outer_section_area_mm2": 37953.099305823474,
+          "inner_section_area_mm2": 35778.94620149647,
+          "relative_volume_error": 6.452538648619443e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 2,
+          "ceiling_plane_count": 1,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 4,
+          "cavity_open_at_z_zero": true,
+          "boundary_sample_count": 3674,
+          "max_reference_sample_distance_mm": 4.8901099746659686e-08
+        },
+        "reopened_geometry": {
+          "solid_count": 1,
+          "sheet_body_count": 0,
+          "check3_faults": 0,
+          "face_count": 139,
+          "bounds_mm": [
+            -98.5,
+            -98.5,
+            0,
+            98.5,
+            98.5,
+            100
+          ],
+          "max_bound_error_mm": 0,
+          "volume_mm3": 324752.14903719025,
+          "volume_method": "Green integral of native horizontal edges and measured prismatic heights",
+          "volume_check_passed": true,
+          "edge_integral_diagnostic": null,
+          "native_mass_property_volume_estimate_mm3": 324752.146325056,
+          "native_mass_property_relative_error": 8.351461983111569e-09,
+          "outer_section_area_mm2": 37953.099305823474,
+          "inner_section_area_mm2": 35778.94620149647,
+          "relative_volume_error": 6.452538648619443e-14,
+          "top_plane_count": 1,
+          "bottom_plane_count": 1,
+          "bottom_loop_count": 2,
+          "ceiling_plane_count": 1,
+          "outer_straight_plane_count": 4,
+          "inner_straight_plane_count": 4,
+          "cavity_open_at_z_zero": true,
+          "boundary_sample_count": 3674,
+          "max_reference_sample_distance_mm": 4.8901099746659686e-08
+        }
+      },
+      "files_sha256": {
+        ".stp": "cbdba8a6a12876910705d4d7642909f332ca1dcb1e042eb3ee40a6093c9a737c",
+        ".3dm": "9e0e6a43070ee07f77c73cba7e1d3ffccaaab5ee38620e1e9c32112b6c2ec588",
+        ".sldprt": "79c8527c316e9ed7294af632aed4f155e727c011e40f42b73b3464c2c181e0a3"
+      }
+    }
+  }
+}

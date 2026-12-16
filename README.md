@@ -8,4 +8,6 @@ Storage Mini 是 127 × 127 × 50.8 mm 的六盘 E1.S 存储主机，配独立�
 
 [主机现行工程](mac-mini-studio-house/pcie-shell-5x5x2-pd6/README.md) · [供电与保护](mac-mini-studio-house/pcie-shell-5x5x2-pd6/engineering/PD6-EPR-240W-QUALIFICATION.md) · [底座右侧风道](mac-mini-studio-house/pcie-shell-5x5x2-pd6/engineering/DOCK-RIGHT-SERVICE.md) · [Mac mini / Studio 外形生成项目](mac-mini-studio-house/README.md)
 
+[外形项目的 Release 原始文件](mac-mini-studio-house/release-files/v2.0.0-beta.2/CONTENTS.md) 已解包入库，可以直接查看或下载，不需要再下 ZIP。
+
 整板、真实器件接口、台架及合规验证未完成，尚未达到可生产。旧版 PCIe Switch 工程只保留在 Git 历史。
