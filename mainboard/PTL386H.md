@@ -18,7 +18,7 @@
 
 已把六只盘端的 [336 个触点](PD6-386H-EDSFF-boundary.csv)和 64 个 CPU TX/RX 逻辑端点列出来。标准采用 [SNIA SFF-TA-1009 Rev.4.1a 表 5-3](https://members.snia.org/document/dl/26837#page=20)。对应 [KiCad 分图](PD6-386H-Storage-Media.kicad_sch)可编辑，网表回读与 CSV 对账覆盖 6 个符号、107 个网络及 244 个标记触点。未决电源保护、边带驱动、CPU 焊球和线束板端不能从此图推定。
 
-[实际下载的 Intel Rev.002 PDF](https://cdrdv2-public.intel.com/872188/872188-002.pdf)（SHA-256 `bb8e2722b4ff7d9a9a69352d9dab65faddf17b642d22429cdbdf986885f99407`）第 25 页指向工作簿，但其 PDF 容器只有 `Press Quality.joboptions`，不含球表；公开 Rev.001 文件请求返回 403。CPU 球位列留空，不继承其他 SKU。
+[实际下载的 Intel Rev.002 PDF](https://cdrdv2-public.intel.com/872188/872188-002.pdf)（SHA-256 `bb8e2722b4ff7d9a9a69352d9dab65faddf17b642d22429cdbdf986885f99407`）第 25 页指向工作簿，但其 PDF 容器只有 `Press Quality.joboptions`，不含球表；公开 Rev.001 文件请求返回 403。CPU 球位待取得对应工作簿后填写。
 
 复核：
 ```sh
