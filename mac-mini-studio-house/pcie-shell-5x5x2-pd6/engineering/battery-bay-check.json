@@ -1,0 +1,27 @@
+{
+  "status": "CAD pack allocation only; no battery or BMS ratings verified",
+  "energy_target_Wh": 100,
+  "pack_volume_mL": 144.68,
+  "pack_required_external_Wh_L": 691.2,
+  "bounding_dimensions_mm": [
+    121.0,
+    101.5,
+    12.0
+  ],
+  "bms_reserved_xy_bounds_mm": [
+    -40,
+    44,
+    40,
+    57
+  ],
+  "bms_reserved_z_span_mm": [
+    3,
+    11
+  ],
+  "bottom_from_shell_inner_mm": 1.0,
+  "top_from_main_PCB_mm": 2.0,
+  "rear_wire_service_zone_start_y_mm": 41,
+  "includes_cell_BOM": false,
+  "measured_pack_fit": false,
+  "step_readback_solids": 39
+}

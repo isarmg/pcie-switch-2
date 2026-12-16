@@ -4,6 +4,8 @@
 
 **后面板双 USB-C**：[左数据／右 PD、76.2 mm 中心距、25.4 mm 中心高度](engineering/REAR-USB-C.md)。端口高于主板，具体固定件与板载连接方式尚未定型。
 
+**底舱**：[100 Wh 整底电池占位与保护板](engineering/BATTERY-BAY.md)，尚无已验证电池料号。
+
 **主板**：[265H 器件布局草案、STEP 与 KiCad 复算](engineering/HOST-PLACEMENT.md)。
 
 这是 **5 × 5 × 2 英寸（127 × 127 × 50.8 mm）** 的独立六盘方案，保留 2 mm G4 壁厚。既有 [12 盘方案](../pcie-shell-5x5x2/README.md)不删、不改原 PCB。这里交付的是独立三维包络、断电及限功率设计约束；还没有六盘背板电路图、可投板文件或带载实测。
