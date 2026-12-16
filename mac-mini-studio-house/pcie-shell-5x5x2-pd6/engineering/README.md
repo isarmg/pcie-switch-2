@@ -6,9 +6,9 @@
 
 | 项目 | 设计结论 |
 | --- | --- |
-| 主机 | Core Ultra 5 225H；PL1/PL2 目标不超过 50 W。板载 LPDDR5X；主板 110×102 mm、元件与 PCB 总包络目标 ≤8.5 mm，暂不当作工艺上限。 |
+| 主机 | Core Ultra 7 265H；PL1/PL2 目标不超过 50 W。板载 LPDDR5X；主板 110×102 mm、元件与 PCB 总包络目标 ≤8.5 mm，暂不当作工艺上限。 |
 | PCIe | [Intel 200H 公共手册 p.28](https://cdrdv2-public.intel.com/842704/842704-002.pdf#page=28) 的逻辑组：1–4 → 下左，5–8 → 下右，9–12 → 上左，13–16 → 上中，17–20 → 上右，21–28 根端口只接一个下中盘。每盘 ×4，不使用 ×4+×4 拆分。最后一组哪四条物理 lane、时钟请求、复位时序、HSIO 与平台外设共存均需针对 BIOS 与球图核对。Gen5 是最后一组链路资格目标；若使用 Gen4 样盘，全盘按 Gen4 验收功能，不把 Gen5 当作已通过。 |
-| 工作角色 | 225H 是主机，六盘由本机枚举。交流适配器置于外部，独立 USB-C EPR 电源口不交换数据。普通 TB4/USB4 主机口不会自动把内部 NVMe 暴露给另一台电脑。首版作为独立存储主机验收；免改主板的外部测试接入可经 USB 网卡，不能临时借走盘的根端口。 |
+| 工作角色 | 265H 是主机，六盘由本机枚举。交流适配器置于外部，独立 USB-C EPR 电源口不交换数据。普通 TB4/USB4 主机口不会自动把内部 NVMe 暴露给另一台电脑。首版作为独立存储主机验收；免改主板的外部测试接入可经 USB 网卡，不能临时借走盘的根端口。 |
 | 盘 | [Solidigm D7‑PS1010 原装 E1.S](https://www.solidigm.com/content/dam/solidigm/en/site/products/data-center/product-briefs/e1-s-product-brief/d7-ps1010-e1-s-product-brief.pdf#page=1) 为 9.5/15 mm。即使不加绝缘、导热界面及公差，9.5 mm ×2＋2 mm 铜板 ×3 已是 **25 mm**。不把拆壳后的改造盘当作量产料号。 |
 | 5.9 mm 样盘 | [Micron 7450 PRO 零件目录](https://assets.micron.com/adobe/assets/urn%3Aaaid%3Aaem%3A55f2def2-2eda-4480-80a8-6372dacf3ef9/original/as/7450-product-catalog.pdf#page=4) 记载 7.68 TB 非 SED 的 MTFDKBZ7T6TFR-1BC1ZABYY；作为外形和 Gen4 功能样品，**未确认可订货**。同容量 SED 料号在 [在线目录](https://www.micron.com/products/storage/ssd/data-center-ssd/7450-ssd/part-catalog) 标记 EOL；不能据历史目录锁定量产供应。供应商应确认 MTBF 工况、尺寸实测、剩余生命周期和功耗档。 |
 | 夹层 | 18 mm 名义堆叠仅留 0.20 mm 总界面。一个待验证的公差分配是三片铜板各 ≤2.03 mm、两层盘各 ≤5.90 mm、四界面各 ≤0.20 mm、平面度/装配额外留 0.50 mm，共 **19.19 mm**。建议评估夹层上限 **19.50 mm**，沿用当前 Z27.50 的下铜面可留 **1.80 mm** 顶部净空，未改现有 CAD。若坚持 18 mm，需要经盘厂确认的新限高盘体/界面或新铜板接触面方案，不能用挤压电路板来补公差。 |
@@ -23,7 +23,7 @@
 
 ## PCB、实物调试与量产放行顺序
 
-1. **原理图输入**：取得 225H 对应封装球图、Intel 平台参考原理图/电源顺序/内存指南与 OEM BIOS 支持。逐盘核对 TX/RX、参考时钟、PERST#、CLKREQ#、在位/管理信号和供电；硬件与固件同时定版。主板与背板的板间连接器、母座可用厂商图纸先做机械评估，例如 [Amphenol ME1005610101011 所属 56 pin 直插系列](https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/ssio/ssio_mini_cooledge_0_60mm.pdf#page=3)。不生成假球脚、假封装或与上一代共用的生产图纸。
+1. **原理图输入**：取得 265H 对应封装球图、Intel 平台参考原理图/电源顺序/内存指南与 OEM BIOS 支持。逐盘核对 TX/RX、参考时钟、PERST#、CLKREQ#、在位/管理信号和供电；硬件与固件同时定版。主板与背板的板间连接器、母座可用厂商图纸先做机械评估，例如 [Amphenol ME1005610101011 所属 56 pin 直插系列](https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/ssio/ssio_mini_cooledge_0_60mm.pdf#page=3)。不生成假球脚、假封装或与上一代共用的生产图纸。
 2. **EVT 投板前**：拿到板厂确认的低损耗堆叠、铜箔粗糙度和走线/过孔工艺；为 LPDDR5X、供电网络、六条实际链路按返板实际连接建立模型，含 BGA、过孔、连接器、卡边和可能的线束；用厂商损耗数据/模型验证最终链路预算与回损/串扰。完成原理图 ERC、PCB DRC、BOM/坐标、独立电源/绝缘及装配审查；仿真和 ERC/DRC 通过也只意味着可以制 EVT，不是批量生产。
 3. **EVT 样机**：冻结样机 MPN、BIOS、操作系统、测试指令与验收表。A) 100 次冷启动、100 次复位，六盘每次枚举且维持设计速率/宽度，无非预期降速或 PCIe AER；B) PD 线缆与电源协商、插拔/掉电、低电量和充电隔离；C) 全盘顺序/随机加 CPU 压测并记录电压、峰值电流、CPU 功率、SSD/PD 芯片/电芯温度；D) 带写入校验记录的断电恢复确认已确认写入无损、无 ext4 损坏及反复重启；E) 实测插深、止挡、开口及返修顺序。次数是本项目建议工程目标，不是外部合规声明。
 4. **DVT/PVT**：EMC、ESD、安规/运输（按目标市场、成品分类和实际电池包核对）、振动与装配一致性验证。建立治具、电测点、AOI/X-ray 和出厂六盘读取/掉电测试。发布包应包含签核原理图、Gerber/钻孔、坐标/BOM(AVL)、装配检验图、STEP/DXF、固件及烧录办法、测试记录。未真实获得这些证据，不标“生产版”。

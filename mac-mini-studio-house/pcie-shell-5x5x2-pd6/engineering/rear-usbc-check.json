@@ -1,0 +1,49 @@
+{
+  "status": "same CAD alignment verified; connectors are mechanical envelopes, no production footprints or electrical compliance",
+  "processor": "Intel Core Ultra 7 265H",
+  "cpu_power_limit_target_W": 50,
+  "rear_copper_clearance_reliefs_qty": 2,
+  "copper_removed_mm3": [
+    32.283,
+    106.546
+  ],
+  "case_external_mm": [
+    127,
+    127,
+    50.8
+  ],
+  "ports": {
+    "J1": {
+      "role": "USB-C data / integrated Thunderbolt 4 candidate",
+      "rear_position": "left",
+      "x_mm": -38.1,
+      "center_Z_mm": 25.4,
+      "opening_XxZ_mm": [
+        4.1,
+        9.8
+      ],
+      "connector_long_axis": "Z",
+      "lip_Y_mm": 64.2,
+      "nominal_beyond_127mm_envelope_each_side_mm": 0.7
+    },
+    "J2": {
+      "role": "USB-C EPR input, 48 V / 5 A target",
+      "rear_position": "right",
+      "x_mm": 38.1,
+      "center_Z_mm": 25.4,
+      "opening_XxZ_mm": [
+        4.1,
+        9.8
+      ],
+      "connector_long_axis": "Z",
+      "lip_Y_mm": 64.2,
+      "nominal_beyond_127mm_envelope_each_side_mm": 0.7
+    }
+  },
+  "rear_center_spacing_mm": 76.2,
+  "vertical_centerline_mm": 25.4,
+  "vertical_offset_from_PCB_top_to_USB_axis_mm": 6.8,
+  "assembled_solid_count": 25,
+  "includes_battery": false,
+  "assembled_volume_check": "no intersection with shell after opening, existing package bodies, PCB, storage copper or six cable reserve volumes"
+}

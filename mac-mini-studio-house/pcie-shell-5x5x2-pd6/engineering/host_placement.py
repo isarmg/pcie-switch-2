@@ -12,19 +12,20 @@ BOARD_TOP=Z+PCB_T
 # [x, y, body width, body depth, height]. Asterisk = provisional package height.
 # Identifiers here are mechanical object names, not a schematic or a qualified BOM.
 PLACED={
- 'U1':('Core Ultra 5 225H*','CPU',(-13,-8.5,50,25,3.0),'https://www.intel.com/content/www/us/en/products/sku/241749/intel-core-ultra-5-processor-225h-18m-cache-up-to-4-90-ghz/specifications.html'),
+ 'U1':('Core Ultra 7 265H*','CPU',(-13,-8.5,50,25,3.0),'https://www.intel.com/content/www/us/en/products/sku/241750/intel-core-ultra-7-processor-265h-24m-cache-up-to-5-30-ghz/specifications.html'),
  'U2':('LPDDR5X candidate','RAM',(-46.5,-8.5,12.4,15,1.3),'https://www.micron.com/products/memory/lpddr-components/lpddr5x/part-catalog/part-detail/mt62f4g32d8dv-023-ait-c'),
  'U3':('LPDDR5X candidate','RAM',(-29,16,12.4,15,1.3),'https://www.micron.com/products/memory/lpddr-components/lpddr5x/part-catalog/part-detail/mt62f4g32d8dv-023-ait-c'),
- 'U4':('TPS26750','PD',(43,-39,4,4,1),'https://www.ti.com/lit/ds/symlink/tps26750.pdf'),
- 'U5':('TPD4S480','PD',(48,-47,3,3,1),'https://www.ti.com/product/TPD4S480/part-details/TPD4S480RUKR'),
- 'U6':('BQ25756','PD',(29,-27,6,5,1),'https://www.ti.com/lit/ds/symlink/bq25756.pdf'),
+ 'U4':('TPS26750','PD',(41,43,4,4,1),'https://www.ti.com/lit/ds/symlink/tps26750.pdf'),
+ 'U5':('TPD4S480','PD',(42.5,50,3,3,1),'https://www.ti.com/product/TPD4S480/part-details/TPD4S480RUKR'),
+ 'U6':('BQ25756','PD',(34,34,6,5,1),'https://www.ti.com/lit/ds/symlink/bq25756.pdf'),
 }
 # These areas are reserved on the board, not introduced into STEP as actual packages.
 REGIONS={
  'CPU VRM':(-49,-46,12,-25),
  'EPR FILTER / MAIN DC-DC':(19,-21,51,8),
  'DC IN / PACK POWER PATH':(20,11,51,22),
- 'USB-C EPR AT FRONT EDGE':(29,-57,43,-50),
+ 'REAR LEFT USB-C DATA':(-44,54,-32,58),
+ 'REAR RIGHT USB-C EPR':(32,54,44,58),
  'DATA I/O AT REAR':(-19,48,27,57),
  'REFCLK / RESET':(-4,10,16,27),
  'EC / FLASH':(-52,9,-39,24),
@@ -68,7 +69,7 @@ def layout(out):
         'status':'mechanical placement candidate; no schematic, nets, qualified pinmap or power validation',
         'base_assembly_solids':len(base),'mounted_package_envelopes':len(bodies),
         'assembled_STEP_solids_after_readback':len(base)+len(bodies),
-        'pcb_max_height_mm':HOST_TOP-Z,'actual_draft_highest_point_mm':max(s.BoundingBox().zmax for s in bodies.values()),
+        'cpu_package_board_power_target_W':50,'pcb_max_height_mm':HOST_TOP-Z,'actual_draft_highest_point_mm':max(s.BoundingBox().zmax for s in bodies.values()),
         'package_xywhh_and_sources':PLACED,'reserved_regions_xyxy_mm':REGIONS,
         'battery_capacity_design_target_Wh_min':100,'battery_pack_fit_verified':False,
     },indent=2)+'\n')
@@ -109,12 +110,12 @@ def draw_preview(out,edge):
     for ref,(n,k,(x,y,w,l,h),url) in PLACED.items():
         ax.add_patch(Rectangle((x-w/2,y-l/2),w,l,facecolor=C[k],edgecolor='none'))
         if k=='PD':
-            offsets={'U4':(36,-36),'U5':(34,-46),'U6':(37,-29)}
+            offsets={'U4':(46,38),'U5':(24,45),'U6':(36,29)}
             ax.annotate(n,(x,y),xytext=offsets[ref],fontsize=7,arrowprops={'arrowstyle':'-','lw':.55})
         else:
-            ax.text(x,y,ref+'\n'+('225H' if k=='CPU' else 'LPDDR5X'),ha='center',va='center',fontsize=8,color='white')
+            ax.text(x,y,ref+'\n'+('265H' if k=='CPU' else 'LPDDR5X'),ha='center',va='center',fontsize=8,color='white')
     ax.set(xlim=(-65,65),ylim=(-65,65),aspect='equal');ax.axis('off')
-    fig.text(.11,.935,'PD6  |  225H motherboard placement',fontsize=22,weight='bold',color='#204049')
+    fig.text(.11,.935,'PD6  |  265H motherboard placement',fontsize=22,weight='bold',color='#204049')
     fig.text(.11,.891,'G4 full outline · 121 x 121 mm max. · no PCIe switch or daughterboard',fontsize=10,color='#375a50')
     fig.text(.11,.068,'Solid: package bodies   Dashed: allocated but unselected functions',fontsize=10,color='#375a50')
     fig.text(.11,.044,'Mechanical only. CPU height provisional. No netlist, routing or fabrication release.',fontsize=9,color='#4e5d59')

@@ -29,7 +29,7 @@ def record():
     nominal=stack([2]*3,[5.9]*2,[.05]*4)
     trial=stack([2.03]*3,[5.9]*2,[.20]*4,.50)
     evidence = {k:False for k in (
-        "225H_package_design_and_OEM_firmware",
+        "265H_package_design_and_OEM_firmware",
         "in_production_5p9mm_SSD_and_actual_breakout",
         "component_STEP_tolerance_mating_and_thermal_path",
         "PCB_signal_power_manufacturing_review",

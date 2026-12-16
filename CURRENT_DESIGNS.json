@@ -133,12 +133,14 @@
       122.5
     ],
     "architecture": "CPU-direct, six NVMe, no external PCIe switch",
-    "cpu": "Intel Core Ultra 5 225H",
+    "cpu": "Intel Core Ultra 7 265H",
     "cpu_lanes_advertised": 28,
     "planned_Nvme_lanes": 24,
     "cpu_package_power_limit_target_W": 50,
     "six_SIMULTANEOUS_nvme_enumeration_verified": false,
     "PD_on_host_board": true,
+    "rear_usb_c_ports": {"left": "data, target integrated TB4", "right": "240W USB PD 3.1 EPR input", "horizontal_center_spacing_mm": 76.2, "height_center_mm": 25.4},
+    "rear_usb_c_mechanical_validation": "mac-mini-studio-house/pcie-shell-5x5x2-pd6/engineering/rear-usbc-check.json",
     "PD_host_zone_mm": [
       34,
       70

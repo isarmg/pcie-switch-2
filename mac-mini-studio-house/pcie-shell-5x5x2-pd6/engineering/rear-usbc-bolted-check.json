@@ -1,0 +1,13 @@
+{
+  "status": "mechanical placement only; actual cable/strain relief, mounting receiver, EPR and TB4 not qualified",
+  "connector_mechanical_holders": 2,
+  "nominal_M2_screw_envelopes": 4,
+  "pcb_unplated_holes": 4,
+  "PCB_mechanical_bore_mm": 2.25,
+  "per_port_screw_centers_separation_mm": 10.2,
+  "port_center_spacing_mm": 76.2,
+  "port_center_Z_mm": 25.4,
+  "connector_electrical_connection": "separate plug-in tails, no direct receptacle-to-PCB solder joints; harness not supplied",
+  "machining_and_load_validation": "not done",
+  "assembled_solids_after_STEP_readback": 35
+}

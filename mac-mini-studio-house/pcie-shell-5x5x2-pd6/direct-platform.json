@@ -1,6 +1,6 @@
 {
-  "processor": "Intel Core Ultra 5 225H",
-  "processor_public_source": "https://www.intel.com/content/www/us/en/products/sku/241749/intel-core-ultra-5-processor-225h-18m-cache-up-to-4-90-ghz/specifications.html",
+  "processor": "Intel Core Ultra 7 265H",
+  "processor_public_source": "https://www.intel.com/content/www/us/en/products/sku/241750/intel-core-ultra-7-processor-265h-24m-cache-up-to-5-30-ghz/specifications.html",
   "retired_switch_in_this_revision": "PEX88096",
   "active_switch": null,
   "package": "FCBGA2049",
@@ -14,7 +14,7 @@
     8.5
   ],
   "board_reservations_xyxy_mm": {
-    "CPU_225H_PACKAGE": [
+    "CPU_265H_PACKAGE": [
       -38,
       -21,
       12,

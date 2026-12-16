@@ -2,7 +2,9 @@
 
 **当前版（六盘线缆直连）**：[6 mm 盘体、左右母座本体对齐与复算](engineering/CABLED-NO-DAUGHTERBOARDS.md)。该版在 18 mm 名义厚度内不计绝缘导热层与装配公差；下文的 5.9 mm / 0.20 mm 和背板开槽属于旧参考结构。
 
-**主板**：[225H 器件布局草案、STEP 与 KiCad 复算](engineering/HOST-PLACEMENT.md)。
+**后面板双 USB-C**：[左数据／右 PD、76.2 mm 中心距、25.4 mm 中心高度](engineering/REAR-USB-C.md)。端口高于主板，具体固定件与板载连接方式尚未定型。
+
+**主板**：[265H 器件布局草案、STEP 与 KiCad 复算](engineering/HOST-PLACEMENT.md)。
 
 这是 **5 × 5 × 2 英寸（127 × 127 × 50.8 mm）** 的独立六盘方案，保留 2 mm G4 壁厚。既有 [12 盘方案](../pcie-shell-5x5x2/README.md)不删、不改原 PCB。这里交付的是独立三维包络、断电及限功率设计约束；还没有六盘背板电路图、可投板文件或带载实测。
 
@@ -25,13 +27,13 @@
 
 目标 **USB‑PD 3.1 EPR Sink 48 V / 5 A，240 W 输入**。适配器、线缆、接收控制与外部开关路径都要支持 EPR。可评估 [TI TPS26750](https://www.ti.com/product/TPS26750)；不能将其内部低压通路视为可直接承载 48 V / 5 A。PD 接收、外部开关路径与 DC-DC 全部在主板的供电分区；底层只装电池及其保护电路。供电口独立于数据口；未建立适用的 EPR 合约时不能开放全盘负载，断电回切及储能保护待专门验证。参见 [USB‑IF 240 W EPR 线缆标识](https://www.usb.org/sites/default/files/usb_type-c_cable_power_rating_logo_usage_guidelines_020222.pdf#page=14)。
 
-新版以 [Intel Core Ultra 5 225H](https://www.intel.com/content/www/us/en/products/sku/241749/intel-core-ultra-5-processor-225h-18m-cache-up-to-4-90-ghz/specifications.html) 替换 258V，**处理器封装功率只按 50 W 分配**。Intel 规格 28 W 基础、115 W 最大睿频；115 W 不是本机许可值。方案要求板级固件持续与短时功率设置均不超过 50 W，并以压力测试验证实际遥测及输入瞬态。CPU 封装和整机输入的功耗边界不同；PL1/PL2 不能单独保证适配器在毫秒瞬态不掉电。
+新版以 [Intel Core Ultra 7 265H](https://www.intel.com/content/www/us/en/products/sku/241750/intel-core-ultra-7-processor-265h-24m-cache-up-to-5-30-ghz/specifications.html) 替换 258V，**处理器封装功率只按 50 W 分配**。Intel 规格 28 W 基础、115 W 最大睿频；115 W 不是本机许可值。方案要求板级固件持续与短时功率设置均不超过 50 W，并以压力测试验证实际遥测及输入瞬态。CPU 封装和整机输入的功耗边界不同；PL1/PL2 不能单独保证适配器在毫秒瞬态不掉电。
 
 以 90% 为**预算假设**，240 W 输入约折合 216 W 下游；扣 20 W 设计余量后按 196 W 分配。6 块 [Solidigm D7‑PS1010 E1.S](https://www.solidigm.com/content/dam/solidigm/en/site/products/data-center/product-briefs/e1-s-product-brief/d7-ps1010-e1-s-product-brief.pdf#page=1) 每块 25 W，合计 150 W。加 50 W CPU，单这两项便超过带余量的预算 4 W，不能按此承诺六盘全功率持续。若每盘能够设定并验证 15 W 档，或在 3 块 25 W 活跃、另 3 块每块 5 W 确实空闲时，盘约 90 W，其他负载预算剩 56 W。未实测时，暂停高负载充电和无 EPR 合约的满载策略；软件并发数不等于硬件功率上限。
 
 ## CPU 直连六盘，无独立 PCIe 交换芯片
 
-225H 为 FCBGA2049、50×25 mm，Intel 标称 28 条通道。按照 [200H 数据手册](https://cdrdv2-public.intel.com/842704/842704-002.pdf#page=28) 的 H 系列控制器分组，使用一个 Gen5 ×8 根端口上的 ×4 连接到中间下排盘位，另外五个 Gen4 ×4 控制器各接一盘，总共计划布 24 条通道。此处不把 Gen5 根端口未接的 4 条当成独立端口，不假定需要 ×4+×4 拆分。保留铜板、18 mm 盘组与 3×2 后背板；不再布 PEX88096 和集中上行，也不装备选 PCIe 交换芯片。
+265H 为 FCBGA2049、50×25 mm，Intel 标称 28 条通道。按照 [200H 数据手册](https://cdrdv2-public.intel.com/842704/842704-002.pdf#page=28) 的 H 系列控制器分组，使用一个 Gen5 ×8 根端口上的 ×4 连接到左侧高排中位 L2，另外五个 Gen4 ×4 控制器各接一盘，总共计划布 24 条通道。此处不把 Gen5 根端口未接的 4 条当成独立端口，不假定需要 ×4+×4 拆分。保留铜板与 18 mm 盘组；六盘线缆直连，不设独立背板；不再布 PEX88096 和集中上行，也不装备选 PCIe 交换芯片。
 
 | 盘位 | 计划链路 |
 | --- | --- |
@@ -42,7 +44,7 @@
 
 每盘标称 Gen5 ×4 约 15.75 GB/s、Gen4 ×4 约 7.88 GB/s，均为编码后的单向线速上限，不含协议、主机互连或对外 USB4 瓶颈；不是存储测速或六盘可相加的整机承诺。USB-C PD 电源口独立；数据口走平台原生 Thunderbolt 4/USB4 的设计路径，仍需确认与实际平台外设共存、可用布线及主从角色。未接的四条 Gen5 不承诺其它连接。旧版硬件和 Gen6 预研不改；本版不是 Gen6。
 
-[平台分配和占位](direct-platform.json)已经约束检查；110×102 mm 平铺 225H、板载 LPDDR5X 与供电占位、后缘三个背板连接区，右侧集成 EPR 电源，不使用内存或电源小板叠高。新 CPU 封装高度、正式球图、板级供电和内存走线、五个控制器在选定平台 BIOS 下能否同时启用、Gen5 ×8 端口具体可对接的 ×4 引脚及功能、全部六盘枚举、热插拔及 Gen5 眼图，仍属于下一阶段验证；不新增虚构球脚或宣称已布线。
+[平台分配和占位](direct-platform.json)已经约束检查；110×102 mm 平铺 265H、板载 LPDDR5X 与供电占位、后缘三个背板连接区，右侧集成 EPR 电源，不使用内存或电源小板叠高。新 CPU 封装高度、正式球图、板级供电和内存走线、五个控制器在选定平台 BIOS 下能否同时启用、Gen5 ×8 端口具体可对接的 ×4 引脚及功能、全部六盘枚举、热插拔及 Gen5 眼图，仍属于下一阶段验证；不新增虚构球脚或宣称已布线。
 
 ## 复算
 

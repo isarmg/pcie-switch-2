@@ -3,8 +3,8 @@ from pathlib import Path
 import argparse
 import json
 
-CPU = "Intel Core Ultra 5 225H"
-CPU_SOURCE = "https://www.intel.com/content/www/us/en/products/sku/241749/intel-core-ultra-5-processor-225h-18m-cache-up-to-4-90-ghz/specifications.html"
+CPU = "Intel Core Ultra 7 265H"
+CPU_SOURCE = "https://www.intel.com/content/www/us/en/products/sku/241750/intel-core-ultra-7-processor-265h-24m-cache-up-to-5-30-ghz/specifications.html"
 # These are abstract names, never Intel pin-bank / port IDs.
 PORTS = {"G5-0": (5, 8), "G4-A": (4, 4), "G4-B": (4, 4),
          "G4-C": (4, 4), "G4-D": (4, 4), "G4-E": (4, 4)}
@@ -13,7 +13,7 @@ DIRECT_SLOTS = {"E1S 1.1": ("G4-A",4), "E1S 1.2": ("G5-0",4), "E1S 1.3": ("G4-B"
 BOARD_LIMITS = (110, 102, 8.5)
 # XY reservations, not footprints for PCB layout. Package height is unverified.
 PLACEMENT = {
-    "CPU_225H_PACKAGE": (-38, -21, 12, 4),
+    "CPU_265H_PACKAGE": (-38, -21, 12, 4),
     "SOLDERED_LPDDR5X_LEFT": (-53, -22, -40, 5),
     "SOLDERED_LPDDR5X_REAR": (-36, 8, -10, 28),
     "CPU_LOW_PROFILE_VRM": (-52, -47, 15, -26),

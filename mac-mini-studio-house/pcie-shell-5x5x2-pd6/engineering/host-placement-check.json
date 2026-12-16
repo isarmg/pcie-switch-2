@@ -3,11 +3,12 @@
   "base_assembly_solids": 16,
   "mounted_package_envelopes": 6,
   "assembled_STEP_solids_after_readback": 22,
+  "cpu_package_board_power_target_W": 50,
   "pcb_max_height_mm": 8.5,
   "actual_draft_highest_point_mm": 21.6,
   "package_xywhh_and_sources": {
     "U1": [
-      "Core Ultra 5 225H*",
+      "Core Ultra 7 265H*",
       "CPU",
       [
         -13,
@@ -16,7 +17,7 @@
         25,
         3.0
       ],
-      "https://www.intel.com/content/www/us/en/products/sku/241749/intel-core-ultra-5-processor-225h-18m-cache-up-to-4-90-ghz/specifications.html"
+      "https://www.intel.com/content/www/us/en/products/sku/241750/intel-core-ultra-7-processor-265h-24m-cache-up-to-5-30-ghz/specifications.html"
     ],
     "U2": [
       "LPDDR5X candidate",
@@ -46,8 +47,8 @@
       "TPS26750",
       "PD",
       [
+        41,
         43,
-        -39,
         4,
         4,
         1
@@ -58,8 +59,8 @@
       "TPD4S480",
       "PD",
       [
-        48,
-        -47,
+        42.5,
+        50,
         3,
         3,
         1
@@ -70,8 +71,8 @@
       "BQ25756",
       "PD",
       [
-        29,
-        -27,
+        34,
+        34,
         6,
         5,
         1
@@ -98,11 +99,17 @@
       51,
       22
     ],
-    "USB-C EPR AT FRONT EDGE": [
-      29,
-      -57,
-      43,
-      -50
+    "REAR LEFT USB-C DATA": [
+      -44,
+      54,
+      -32,
+      58
+    ],
+    "REAR RIGHT USB-C EPR": [
+      32,
+      54,
+      44,
+      58
     ],
     "DATA I/O AT REAR": [
       -19,
