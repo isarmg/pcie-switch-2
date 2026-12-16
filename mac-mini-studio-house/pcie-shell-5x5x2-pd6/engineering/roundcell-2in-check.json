@@ -1,0 +1,180 @@
+{
+  "status": "G4 geometry feasibility only; no validated battery pack, high-speed connector, machining or power",
+  "battery_model_reference": "Molicel INR-18650-P28A dimensions and typical energy; no approved battery pack",
+  "total_height_mm": 50.8,
+  "diameter_length_max_mm": [
+    18.6,
+    65.2
+  ],
+  "each_keep_out_length_width_height_mm": [
+    69.2,
+    20,
+    20.0
+  ],
+  "stack_from_external_bottom_mm": {
+    "floor": [
+      0.0,
+      3.0
+    ],
+    "floor_gap": [
+      3.0,
+      4.0
+    ],
+    "battery": [
+      4.0,
+      24.0
+    ],
+    "battery_side_PET": [
+      24.0,
+      24.1
+    ],
+    "backside_copper": [
+      24.1,
+      25.1
+    ],
+    "PCB_side_PET": [
+      25.1,
+      25.2
+    ],
+    "PCB": [
+      25.2,
+      26.8
+    ],
+    "components_CPU_TIM": [
+      26.8,
+      30.6
+    ],
+    "SSD_CPU_copper": [
+      30.6,
+      33.6
+    ],
+    "lower_SSD": [
+      33.6,
+      39.6
+    ],
+    "center_copper": [
+      39.6,
+      41.6
+    ],
+    "upper_SSD": [
+      41.6,
+      47.6
+    ],
+    "roof_dielectric_TIM": [
+      47.6,
+      47.8
+    ],
+    "roof": [
+      47.8,
+      50.8
+    ]
+  },
+  "P28A_cell_count_CAD": 7,
+  "energy_Wh_sum_nominal": 70.7,
+  "coordinates_mm": {
+    "B1": {
+      "x_mm": -4.0,
+      "y_mm": -49.0,
+      "axis": "X",
+      "keep_out_xy_mm": [
+        -38.6,
+        -59.0,
+        30.6,
+        -39.0
+      ]
+    },
+    "B2": {
+      "x_mm": -16.0,
+      "y_mm": -29.0,
+      "axis": "X",
+      "keep_out_xy_mm": [
+        -50.6,
+        -39.0,
+        18.6,
+        -19.0
+      ]
+    },
+    "B3": {
+      "x_mm": -16.0,
+      "y_mm": -9.0,
+      "axis": "X",
+      "keep_out_xy_mm": [
+        -50.6,
+        -19.0,
+        18.6,
+        1.0
+      ]
+    },
+    "B4": {
+      "x_mm": -16.0,
+      "y_mm": 11.0,
+      "axis": "X",
+      "keep_out_xy_mm": [
+        -50.6,
+        1.0,
+        18.6,
+        21.0
+      ]
+    },
+    "B5": {
+      "x_mm": -16.0,
+      "y_mm": 31.0,
+      "axis": "X",
+      "keep_out_xy_mm": [
+        -50.6,
+        21.0,
+        18.6,
+        41.0
+      ]
+    },
+    "B6": {
+      "x_mm": 28.9,
+      "y_mm": 0.9,
+      "axis": "Y",
+      "keep_out_xy_mm": [
+        18.9,
+        -33.7,
+        38.9,
+        35.5
+      ]
+    },
+    "B7": {
+      "x_mm": 48.9,
+      "y_mm": 0.9,
+      "axis": "Y",
+      "keep_out_xy_mm": [
+        38.9,
+        -33.7,
+        58.9,
+        35.5
+      ]
+    }
+  },
+  "BMS_reserve_xy_mm": [
+    -40.0,
+    44.0,
+    40.0,
+    57.0
+  ],
+  "BMS_Z_mm": [
+    4.0,
+    12
+  ],
+  "external_height_unchanged": true,
+  "port_centers_X_mm": [
+    -38.1,
+    38.1
+  ],
+  "port_center_Z_mm": 25.4,
+  "port_center_relative_to_new_board_top_mm": -1.4,
+  "new_board_top_mm": 26.8,
+  "old_board_top_mm": 18.6,
+  "port_solid_intersection_without_relief_mm3": [
+    19.946,
+    19.946
+  ],
+  "USB_C_notch_only": true,
+  "EDSFF_socket_envelopes_only": 6,
+  "harness_included": false,
+  "STEP_solids": 25
+}
