@@ -1,0 +1,34 @@
+{
+  "netlist": {
+    "nets": 10,
+    "pins": 34
+  },
+  "corners": {
+    "uvlo_rise_V": [
+      39.397,
+      42.732
+    ],
+    "uvlo_fall_V": [
+      36.512,
+      40.152
+    ],
+    "ovp_rise_V": [
+      52.06,
+      56.485
+    ],
+    "ovp_fall_V": [
+      48.248,
+      53.074
+    ],
+    "efuse_current_A_engineering_spread_not_PD_limit": [
+      4.983,
+      5.861
+    ],
+    "ramp_48V_ms": [
+      6.638,
+      13.809
+    ],
+    "max_inrush_A_for_22uF_and_load_off": 0.159,
+    "hot_fet_conduction_W_at_4p8A_using_53mOhm": 1.221
+  }
+}
