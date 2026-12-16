@@ -43,7 +43,7 @@
   "rear_center_spacing_mm": 76.2,
   "vertical_centerline_mm": 25.4,
   "vertical_offset_from_PCB_top_to_USB_axis_mm": 6.8,
-  "assembled_solid_count": 25,
+  "assembled_solid_count": 27,
   "includes_battery": false,
   "assembled_volume_check": "no intersection with shell after opening, existing package bodies, PCB, storage copper or six cable reserve volumes"
 }

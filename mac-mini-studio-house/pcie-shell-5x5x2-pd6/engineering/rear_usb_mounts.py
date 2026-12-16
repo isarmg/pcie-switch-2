@@ -52,7 +52,7 @@ def mounting(out):
     for (ka,a),(kb,b) in combinations((holders|{k+'-s':v for k,v in bolts.items()}|{k+'-b':v for k,v in seats.items()}).items(),2):
         assert a.intersect(b,tol=1e-7).Volume()<EPS,(ka,kb)
     result=export(cq.Compound.makeCompound([pcb,*base,*holders.values(),*bolts.values(),*seats.values()]),out/'pd6-265H-rear-usbc-bolted.step')
-    assert len(result.Solids())==35
+    assert len(result.Solids())==len(obj)+len(holders)+len(bolts)+len(seats)
     p=out/'PD6-host-mechanical.kicad_pcb'
     raw=p.read_text()
     mod=[]

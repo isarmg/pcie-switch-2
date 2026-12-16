@@ -15,6 +15,8 @@ PLACED={
  'U1':('Core Ultra 7 265H*','CPU',(-13,-8.5,50,25,3.0),'https://www.intel.com/content/www/us/en/products/sku/241750/intel-core-ultra-7-processor-265h-24m-cache-up-to-5-30-ghz/specifications.html'),
  'U2':('LPDDR5X candidate','RAM',(-46.5,-8.5,12.4,15,1.3),'https://www.micron.com/products/memory/lpddr-components/lpddr5x/part-catalog/part-detail/mt62f4g32d8dv-023-ait-c'),
  'U3':('LPDDR5X candidate','RAM',(-29,16,12.4,15,1.3),'https://www.micron.com/products/memory/lpddr-components/lpddr5x/part-catalog/part-detail/mt62f4g32d8dv-023-ait-c'),
+ 'U7':('LPDDR5X candidate','RAM',(-13,16,12.4,15,1.3),'https://www.micron.com/products/memory/lpddr-components/lpddr5x/part-catalog/part-detail/mt62f4g32d8dv-023-ait-c'),
+ 'U8':('LPDDR5X candidate','RAM',(3,16,12.4,15,1.3),'https://www.micron.com/products/memory/lpddr-components/lpddr5x/part-catalog/part-detail/mt62f4g32d8dv-023-ait-c'),
  'U4':('TPS26750','PD',(41,43,4,4,1),'https://www.ti.com/lit/ds/symlink/tps26750.pdf'),
  'U5':('TPD4S480','PD',(42.5,50,3,3,1),'https://www.ti.com/product/TPD4S480/part-details/TPD4S480RUKR'),
  'U6':('BQ25756','PD',(34,34,6,5,1),'https://www.ti.com/lit/ds/symlink/bq25756.pdf'),
@@ -27,7 +29,7 @@ REGIONS={
  'REAR LEFT USB-C DATA':(-44,54,-32,58),
  'REAR RIGHT USB-C EPR':(32,54,44,58),
  'DATA I/O AT REAR':(-19,48,27,57),
- 'REFCLK / RESET':(-4,10,16,27),
+ 'REFCLK / RESET':(-3,29,14,43),
  'EC / FLASH':(-52,9,-39,24),
 }
 for d,name in [(-1,'L'),(1,'R')]:
@@ -69,6 +71,8 @@ def layout(out):
         'status':'mechanical placement candidate; no schematic, nets, qualified pinmap or power validation',
         'base_assembly_solids':len(base),'mounted_package_envelopes':len(bodies),
         'assembled_STEP_solids_after_readback':len(base)+len(bodies),
+        'lpddr5x_package_candidate_qty':4,'candidate_bus_width_bits':128,'candidate_capacity_GiB':64,
+        'CPU_memory_topology_and_training_verified':False,
         'cpu_package_board_power_target_W':50,'pcb_max_height_mm':HOST_TOP-Z,'actual_draft_highest_point_mm':max(s.BoundingBox().zmax for s in bodies.values()),
         'package_xywhh_and_sources':PLACED,'reserved_regions_xyxy_mm':REGIONS,
         'battery_capacity_design_target_Wh_min':100,'battery_pack_fit_verified':False,
@@ -116,7 +120,7 @@ def draw_preview(out,edge):
             ax.text(x,y,ref+'\n'+('265H' if k=='CPU' else 'LPDDR5X'),ha='center',va='center',fontsize=8,color='white')
     ax.set(xlim=(-65,65),ylim=(-65,65),aspect='equal');ax.axis('off')
     fig.text(.11,.935,'PD6  |  265H motherboard placement',fontsize=22,weight='bold',color='#204049')
-    fig.text(.11,.891,'G4 full outline · 121 x 121 mm max. · no PCIe switch or daughterboard',fontsize=10,color='#375a50')
+    fig.text(.11,.891,'Four LPDDR5X x32 candidates · G4 full outline · no switch or daughterboard',fontsize=10,color='#375a50')
     fig.text(.11,.068,'Solid: package bodies   Dashed: allocated but unselected functions',fontsize=10,color='#375a50')
     fig.text(.11,.044,'Mechanical only. CPU height provisional. No netlist, routing or fabrication release.',fontsize=9,color='#4e5d59')
     fig.savefig(out/'PD6-host-placement.png',facecolor='white')

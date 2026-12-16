@@ -9,5 +9,5 @@
   "port_center_Z_mm": 25.4,
   "connector_electrical_connection": "separate plug-in tails, no direct receptacle-to-PCB solder joints; harness not supplied",
   "machining_and_load_validation": "not done",
-  "assembled_solids_after_STEP_readback": 35
+  "assembled_solids_after_STEP_readback": 37
 }

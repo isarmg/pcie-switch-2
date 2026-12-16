@@ -26,7 +26,8 @@ def build(out):
         layout(out)
     host=cq.importers.importStep(str(p)).val().Solids()
     routes=cq.importers.importStep(str(q)).val().Solids()
-    assert len(host)==22 and len(routes)==6
+    expected=json.loads((out/'host-placement-check.json').read_text())['assembled_STEP_solids_after_readback']
+    assert len(host)==expected and len(routes)==6
     # The upright housings enter the rear rim of the lower lid/core.
     # Reserve only the local assembly reliefs, outside all six SSD envelopes.
     reliefs=[rear_slot(x,54.9,PORT_Z,10.2,4.5,12.1) for x,_ in PORTS.values()]
@@ -74,7 +75,7 @@ def build(out):
         'processor':'Intel Core Ultra 7 265H','cpu_power_limit_target_W':50,
         'rear_copper_clearance_reliefs_qty':2,'copper_removed_mm3':sorted(relief_mm3),
         'case_external_mm':[127,127,50.8],'ports':dims,'rear_center_spacing_mm':PORT_PITCH,
-        'vertical_centerline_mm':PORT_Z,'vertical_offset_from_PCB_top_to_USB_axis_mm':round(PORT_Z-BOARD_TOP,2),'assembled_solid_count':25,
+        'vertical_centerline_mm':PORT_Z,'vertical_offset_from_PCB_top_to_USB_axis_mm':round(PORT_Z-BOARD_TOP,2),'assembled_solid_count':len(host)+len(ports)+1,
         'includes_battery':False,'assembled_volume_check':'no intersection with shell after opening, existing package bodies, PCB, storage copper or six cable reserve volumes',
     },indent=2)+'\n')
     plot(out)
