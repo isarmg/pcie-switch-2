@@ -138,6 +138,12 @@
     "copper_xy_envelope_mm": [
       122.5,
       122.5
-    ]
+    ],
+    "architecture": "CPU-direct, six NVMe, no external PCIe switch",
+    "cpu": "Intel Core Ultra 5 225H",
+    "cpu_lanes_advertised": 28,
+    "planned_Nvme_lanes": 24,
+    "cpu_package_power_limit_target_W": 50,
+    "six_SIMULTANEOUS_nvme_enumeration_verified": false
   }
 }

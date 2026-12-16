@@ -11,7 +11,7 @@
 | 6 盘铜夹层 | Z 27.5–45.5 mm，三列两层、每层 3 块，5.9 mm 盘体；三块 2 mm 铜板，上、中、下各一。距外壳顶面内侧约 3.3 mm |
 | 后部 | 独立 3×2 背板，给母座、卡边留空间；三片铜板都留同一背板穿槽，外轮廓不切断；整排盘和背板向前移 1.05 mm。前侧开口、插拔行程与排线尚未验证 |
 
-由原 PEX88096 三维文件实际回读 **455** 个实体。把旧 12 个 E1.S 母座和 2 只 USB-C 的 10 个 STEP 实体分出去后，433 个保留实体 Z 向跨度约 **6.99 mm**。新版在平面上由旧板 100 × 46 mm 展开放大到 **110 × 102 mm**（占位面积约 2.44 倍），不靠竖叠电源器件换位置。因此把新主板目标包络定为 **8.5 mm**，不是把原整板 18.19 mm 在 CAD 里缩小。该 6.99 mm 不含散热器、导热界面或新器件。8.5 mm 是尺寸目标，不是完成改板；铜层、SSD 背板与底层储能仍不能占用支撑、绝缘和接口空间。
+由原 PEX88096 三维文件实际回读 **455** 个实体。把旧 12 个 E1.S 母座和 2 只 USB-C 的 10 个 STEP 实体分出去后，433 个保留实体 Z 向跨度约 **6.99 mm**。新版在平面上由旧板 100 × 46 mm 展开放大到 **110 × 102 mm**（占位面积约 2.44 倍），不靠竖叠电源器件换位置。因此把新主板目标包络定为 **8.5 mm**，不是把原整板 18.19 mm 在 CAD 里缩小。这个 6.99 mm 只代表旧版 258V／PEX88096 STEP 的参考，不是新 CPU 测值，不含散热器、导热界面或新器件。8.5 mm 是尺寸目标，不是完成改板；铜层、SSD 背板与底层储能仍不能占用支撑、绝缘和接口空间。
 
 ### 铜板与总高
 
@@ -21,14 +21,32 @@
 
 目标 **USB‑PD 3.1 EPR Sink 48 V / 5 A，240 W 输入**。适配器、线缆、接收控制与外部开关路径都要支持 EPR。可评估 [TI TPS26750](https://www.ti.com/product/TPS26750)；不能将其内部低压通路视为可直接承载 48 V / 5 A。接口独立于用于数据的接口；未建立适用的 EPR 合约时不能开放全盘负载，断电回切及储能保护待专门验证。参见 [USB‑IF 240 W EPR 线缆标识](https://www.usb.org/sites/default/files/usb_type-c_cable_power_rating_logo_usage_guidelines_020222.pdf#page=14)。
 
-以 90% 作为**预算假设**，240 W 输入约折合 216 W 下游；扣 20 W 设计余量后按 196 W 分配。6 块 [Solidigm D7‑PS1010 E1.S](https://www.solidigm.com/content/dam/solidigm/en/site/products/data-center/product-briefs/e1-s-product-brief/d7-ps1010-e1-s-product-brief.pdf#page=1) 最大平均功耗合计 150 W、[258V](https://www.intel.com/content/www/us/en/products/sku/240957/intel-core-ultra-7-processor-258v-12m-cache-up-to-5-00-ghz/specifications.html) 睿频预算 37 W（CPU）。同时顶满只剩 9 W 给交换芯片及外设，不能承诺全盘持续满载。最多三盘活跃、其余三盘每块按 5 W，则盘组预算 90 W，给其他下游负载留下 69 W。不把软件写入并发等同于硬件功率上限；未知整机实测值时，不允许将满载和电池充电同时列为已支持。电池是断电收尾用途，放电、保护、温度、切换和真实关机持续时间需另测。
+新版以 [Intel Core Ultra 5 225H](https://www.intel.com/content/www/us/en/products/sku/241749/intel-core-ultra-5-processor-225h-18m-cache-up-to-4-90-ghz/specifications.html) 替换 258V，**处理器封装功率只按 50 W 分配**。Intel 规格 28 W 基础、115 W 最大睿频；115 W 不是本机许可值。方案要求板级固件持续与短时功率设置均不超过 50 W，并以压力测试验证实际遥测及输入瞬态。CPU 封装和整机输入的功耗边界不同；PL1/PL2 不能单独保证适配器在毫秒瞬态不掉电。
+
+以 90% 为**预算假设**，240 W 输入约折合 216 W 下游；扣 20 W 设计余量后按 196 W 分配。6 块 [Solidigm D7‑PS1010 E1.S](https://www.solidigm.com/content/dam/solidigm/en/site/products/data-center/product-briefs/e1-s-product-brief/d7-ps1010-e1-s-product-brief.pdf#page=1) 每块 25 W，合计 150 W。加 50 W CPU，单这两项便超过带余量的预算 4 W，不能按此承诺六盘全功率持续。若每盘能够设定并验证 15 W 档，或在 3 块 25 W 活跃、另 3 块每块 5 W 确实空闲时，盘约 90 W，其他负载预算剩 56 W。未实测时，暂停高负载充电和无 EPR 合约的满载策略；软件并发数不等于硬件功率上限。
+
+## CPU 直连六盘，无独立 PCIe 交换芯片
+
+225H 为 FCBGA2049、50×25 mm，Intel 标称 28 条通道。按照 [200H 数据手册](https://cdrdv2-public.intel.com/842704/842704-002.pdf#page=28) 的 H 系列控制器分组，使用一个 Gen5 ×8 根端口上的 ×4 连接到中间下排盘位，另外五个 Gen4 ×4 控制器各接一盘，总共计划布 24 条通道。此处不把 Gen5 根端口未接的 4 条当成独立端口，不假定需要 ×4+×4 拆分。保留铜板、18 mm 盘组与 3×2 后背板；不再布 PEX88096 和集中上行，也不装备选 PCIe 交换芯片。
+
+| 盘位 | 计划链路 |
+| --- | --- |
+| 下排左 | Gen4 ×4（A） |
+| 下排中 | Gen5 ×4（×8 根端口接单盘） |
+| 下排右 | Gen4 ×4（B） |
+| 上排左 / 中 / 右 | Gen4 ×4（C / D / E） |
+
+每盘标称 Gen5 ×4 约 15.75 GB/s、Gen4 ×4 约 7.88 GB/s，均为编码后的单向线速上限，不含协议、主机互连或对外 USB4 瓶颈；不是存储测速或六盘可相加的整机承诺。USB-C PD 电源口独立；数据口走平台原生 Thunderbolt 4/USB4 的设计路径，仍需确认与实际平台外设共存、可用布线及主从角色。未接的四条 Gen5 不承诺其它连接。旧版硬件和 Gen6 预研不改；本版不是 Gen6。
+
+[平台分配和占位](direct-platform.json)已经约束检查；110×102 mm 平铺 225H、板载 LPDDR5X 与供电占位、后缘三个背板连接区，不使用内存小板叠高。新 CPU 封装高度、正式球图、板级供电和内存走线、五个控制器在选定平台 BIOS 下能否同时启用、Gen5 ×8 端口具体可对接的 ×4 引脚及功能、全部六盘枚举、热插拔及 Gen5 眼图，仍属于下一阶段验证；不新增虚构球脚或宣称已布线。
 
 ## 复算
 
 在 `mac-mini-studio-house/` 下执行：
 
 ```sh
-python -B -m unittest -v test_pd6_layout
+python -B -m unittest -v test_pd6_layout test_pd6_platform
+python -B pd6_platform.py --output pcie-shell-5x5x2-pd6/direct-platform.json
 python -B build_pd6_layout.py
 ```
 

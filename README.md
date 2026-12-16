@@ -16,7 +16,7 @@
 
 ## 六盘 PD 小机箱（独立方案）
 
-同一 5×5×2 英寸机箱内改作 6×E1.S（3 列×2 层），USB-PD 3.1 EPR 240 W 输入，PD 板和短时备用电池底层并排。新主板双面包络目标 8.5 mm；三片 2 mm 铜板和两层盘合计 18 mm。已通过静态 STEP 包络与重开；尚未选定电源及电池、完成 PCB 或实测功耗。[装配与功率预算](mac-mini-studio-house/pcie-shell-5x5x2-pd6/README.md)
+同一 5×5×2 英寸机箱内改作 6×E1.S（3 列×2 层），USB-PD 3.1 EPR 240 W 输入，PD 板和短时备用电池底层并排。主方案改用 28 通道 Core Ultra 5 225H，CPU 封装限 50 W，去掉外部 PCIe 交换芯片，六盘规划各走独立 ×4。新主板双面包络目标 8.5 mm；三片 2 mm 铜板和两层盘合计 18 mm。已通过静态 STEP 包络与重开；尚未选定电源及电池、完成 PCB 或实测功耗。[装配与功率预算](mac-mini-studio-house/pcie-shell-5x5x2-pd6/README.md)
 
 ## 检查与导出
 

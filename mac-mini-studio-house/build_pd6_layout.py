@@ -10,6 +10,7 @@ from print_models.build import planar_face, verify_wire, wire
 from print_models.config import json_write, sha
 from print_models.profiles import boundary
 from check_compact_fit import BOARD
+from pd6_platform import CPU_PACKAGE_CAP_W, record as platform_record
 
 EPS = 1e-5
 STUDY = "5x5x2-6e1s-pd"
@@ -25,7 +26,7 @@ INTERFACE_ALLOWANCE_MM = 0.05
 PD_V, PD_A = 48, 5
 EFFICIENCY_BUDGET = 0.90
 TRANSIENT_RESERVE_W = 20
-DISK_ACTIVE_W, DISK_IDLE_W, CPU_TURBO_W = 25, 5, 37
+DISK_ACTIVE_W, DISK_IDLE_W, CPU_TURBO_W = 25, 5, CPU_PACKAGE_CAP_W
 
 
 def host_basis():
@@ -64,6 +65,8 @@ def power_budget():
             "estimated_downstream_W":dc,"downstream_design_reserve_W":TRANSIENT_RESERVE_W,
             "CPU_budget_W":CPU_TURBO_W,"six_disks_max_avg_W":6*DISK_ACTIVE_W,
             "three_active_three_idle_W":3*(DISK_ACTIVE_W+DISK_IDLE_W),
+            "six_disks_at_proposed_15W_each_W":90,
+            "remaining_other_loads_at_15W_disk_cap_W":other(90),
             "remaining_other_loads_all_disks_active_W":other(6*DISK_ACTIVE_W),
             "remaining_other_loads_three_disks_active_W":other(3*(DISK_ACTIVE_W+DISK_IDLE_W)),
             "status":"assumptions only; do not enable unrestricted six-drive load or charge concurrently until measured"}
@@ -182,7 +185,8 @@ def main(out):
                                      "host_ground_area_ratio_vs_old_100_by_46": round(110*102/(100*46), 3),
                                      "central_separation_channel_mm": 13,
                                      "no_thermal_isolation_performance_claim": True},
-        "host_basis": basis, "power_budget": power_budget(),
+        "host_basis": {**basis, "basis_is_legacy_258V_model_not_new_cpu_height":True},
+        "platform": platform_record(), "power_budget": power_budget(),
         "clearances_mm": {"PD_to_battery_gap_x": 13, "floor_to_power": 1,
                           "power_to_mainboard": 2, "mainboard_to_sandwich": 2,
                           "disk_body_to_disk_body_vertical": 2.1, "socket_to_socket_vertical": 2,

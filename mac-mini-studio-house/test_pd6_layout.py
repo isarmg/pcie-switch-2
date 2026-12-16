@@ -34,8 +34,8 @@ class SixBayStudy(unittest.TestCase):
         p = power_budget()
         self.assertEqual(p["input_max_W"],240)
         self.assertEqual(p["estimated_downstream_W"],216)
-        self.assertEqual(p["remaining_other_loads_all_disks_active_W"],9)
-        self.assertEqual(p["remaining_other_loads_three_disks_active_W"],69)
+        self.assertEqual(p["remaining_other_loads_all_disks_active_W"],-4)
+        self.assertEqual(p["remaining_other_loads_three_disks_active_W"],56)
 
 
 if __name__ == "__main__":

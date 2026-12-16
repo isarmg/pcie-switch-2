@@ -233,7 +233,162 @@
       "rear I/O daughterboard",
       "SSD sockets",
       "heatsinks and thermal pads"
-    ]
+    ],
+    "basis_is_legacy_258V_model_not_new_cpu_height": true
+  },
+  "platform": {
+    "processor": "Intel Core Ultra 5 225H",
+    "processor_public_source": "https://www.intel.com/content/www/us/en/products/sku/241749/intel-core-ultra-5-processor-225h-18m-cache-up-to-4-90-ghz/specifications.html",
+    "retired_switch_in_this_revision": "PEX88096",
+    "active_switch": null,
+    "package": "FCBGA2049",
+    "package_planform_mm": [
+      50,
+      25
+    ],
+    "board_target_mm": [
+      110,
+      102,
+      8.5
+    ],
+    "board_reservations_xyxy_mm": {
+      "CPU_225H_PACKAGE": [
+        -25,
+        -27,
+        25,
+        -2
+      ],
+      "SOLDERED_LPDDR5X_LEFT": [
+        -51,
+        -31,
+        -31,
+        6
+      ],
+      "SOLDERED_LPDDR5X_RIGHT": [
+        31,
+        -31,
+        51,
+        6
+      ],
+      "CPU_LOW_PROFILE_VRM": [
+        -27,
+        -48,
+        27,
+        -32
+      ],
+      "EC_AND_FLASH": [
+        -51,
+        -47,
+        -32,
+        -33
+      ],
+      "STORAGE_REFCLK_AND_SIDEBANDS": [
+        -25,
+        13,
+        25,
+        27
+      ],
+      "BACKPLANE_COLUMN_A_LINKS": [
+        -48,
+        38,
+        -19,
+        49
+      ],
+      "BACKPLANE_COLUMN_B_LINKS": [
+        -14,
+        38,
+        14,
+        49
+      ],
+      "BACKPLANE_COLUMN_C_LINKS": [
+        19,
+        38,
+        48,
+        49
+      ],
+      "REAR_DATA_IO_SIDEBAND": [
+        31,
+        16,
+        51,
+        30
+      ]
+    },
+    "logical_root_groups": {
+      "G5-0": [
+        5,
+        8
+      ],
+      "G4-A": [
+        4,
+        4
+      ],
+      "G4-B": [
+        4,
+        4
+      ],
+      "G4-C": [
+        4,
+        4
+      ],
+      "G4-D": [
+        4,
+        4
+      ],
+      "G4-E": [
+        4,
+        4
+      ]
+    },
+    "logical_direct_slot_map": {
+      "E1S 1.1": [
+        "G4-A",
+        4
+      ],
+      "E1S 1.2": [
+        "G5-0",
+        4
+      ],
+      "E1S 1.3": [
+        "G4-B",
+        4
+      ],
+      "E1S 2.1": [
+        "G4-C",
+        4
+      ],
+      "E1S 2.2": [
+        "G4-D",
+        4
+      ],
+      "E1S 2.3": [
+        "G4-E",
+        4
+      ]
+    },
+    "total_advertised_lanes": 28,
+    "routed_lanes_target": 24,
+    "unused_gen5_lanes_not_an_other_root": 4,
+    "by_gen_payload_before_protocol_overhead_one_way_GBs": {
+      "Gen4_x4": 7.877,
+      "Gen5_x4": 15.754
+    },
+    "cpu_w": {
+      "intel_base": 28,
+      "intel_max_turbo": 115,
+      "hard_package_budget_target": 50,
+      "sustained_firmware_target": 50,
+      "short_firmware_target": 50
+    },
+    "not_enabled_until_verified": [
+      "Intel platform lane multiplexing and simultaneous availability",
+      "x8 root operation with a single x4 endpoint, including permitted lane choice",
+      "UEFI all six NVMe and coexistence with data USB-C",
+      "backplane connector, port resets, reference clocks and power sequencing",
+      "full CPU pin map, memory fly-by/PDN and actual stack-up",
+      "Gen5 channel loss including 3×2 backplane and copper isolation",
+      "firmware and hardware power cap, thermal and PD load envelope"
+    ],
+    "development_status": "Architecture with validated arithmetic and planar reservations; not routed or production-ready"
   },
   "power_budget": {
     "standard": "USB PD 3.1 EPR",
@@ -242,11 +397,13 @@
     "planning_dc_efficiency_assumption": 0.9,
     "estimated_downstream_W": 216.0,
     "downstream_design_reserve_W": 20,
-    "CPU_budget_W": 37,
+    "CPU_budget_W": 50,
     "six_disks_max_avg_W": 150,
     "three_active_three_idle_W": 90,
-    "remaining_other_loads_all_disks_active_W": 9.0,
-    "remaining_other_loads_three_disks_active_W": 69.0,
+    "six_disks_at_proposed_15W_each_W": 90,
+    "remaining_other_loads_at_15W_disk_cap_W": 56.0,
+    "remaining_other_loads_all_disks_active_W": -4.0,
+    "remaining_other_loads_three_disks_active_W": 56.0,
     "status": "assumptions only; do not enable unrestricted six-drive load or charge concurrently until measured"
   },
   "clearances_mm": {
@@ -307,8 +464,8 @@
   ],
   "sha256": {
     "pcie-5x5x2-g4-assembly.step": "67333edde4351af389872b0aab13bf0b24ad8f3f1ead33d41cbee9b6936adcc0",
-    "5x5x2-6e1s-pd-copper-plate.step": "831805603b13fbb8cef608c12338b2203cfe9fe6afc9ac92c2790e02c7304ab3",
-    "5x5x2-6e1s-pd-internals.step": "3f026aca6edca97dc8adb16dfcd48e1654cc56807268ffe38a4876f7d9f56a71",
-    "5x5x2-6e1s-pd-assembly.step": "8d90aaf1ea486ac754453299a5cb0e14eb74aec5301b440ab0c1fd0db5541a00"
+    "5x5x2-6e1s-pd-copper-plate.step": "7dd48f38c9893427ca9261447404f5225f79011e332efc1c0639f4f407a37434",
+    "5x5x2-6e1s-pd-internals.step": "901dff6920217eea2d6e057af1b872f76c3d9cf0eeba253718f6961e22f51316",
+    "5x5x2-6e1s-pd-assembly.step": "e78eab2f60e8df3423cfd99ccf90c14b3a090fa99b932a13fb3539ac2c26053f"
   }
 }
