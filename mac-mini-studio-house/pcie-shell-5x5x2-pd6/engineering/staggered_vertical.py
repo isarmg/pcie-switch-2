@@ -25,17 +25,17 @@ Z_BOARD_LOW=26.0
 def bbox(xy,lo,hi):
     return block(xy,lo,hi)
 
-def boxes(engagement=ASSUMED_ENGAGEMENT):
+def boxes(engagement=ASSUMED_ENGAGEMENT, *, device_h=DEVICE_H, row_y_bias=.30):
     all={}
     for side,name,z,edge in ((-1,'LEFT-HIGH',40.5,45.5),(1,'RIGHT-LOW',32.5,36.5)):
         thickness=sorted((side*FACE,side*(FACE+BOARD_T)))
         all['sideboard-'+name]=('sideboard',(thickness[0],-50.9,thickness[1],50.9),36.2 if side<0 else Z_BOARD_LOW,edge)
         for i, nominal_y in enumerate(CHANNELS,1):
-            cy=nominal_y+side*.30
+            cy=nominal_y+side*row_y_bias
             part=name+str(i)
             x_end=side*(FACE-CONNECTOR_AXIAL+engagement)
             a,b=sorted((x_end,x_end-side*LENGTH))
-            all['disk-'+part]=('disk',(a,cy-WIDTH/2,b,cy+WIDTH/2),z-DEVICE_H/2,z+DEVICE_H/2)
+            all['disk-'+part]=('disk',(a,cy-WIDTH/2,b,cy+WIDTH/2),z-device_h/2,z+device_h/2)
             a,b=sorted((side*FACE,side*(FACE-CONNECTOR_AXIAL)))
             yc=cy-side*CARD_DATUM_OFFSET
             all['socket-'+part]=('socket',(a,yc-CONNECTOR_ALONG_EDGE/2,b,yc+CONNECTOR_ALONG_EDGE/2),

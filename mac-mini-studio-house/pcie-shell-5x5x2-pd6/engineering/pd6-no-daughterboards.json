@@ -7,6 +7,16 @@
   "copper_lid_qty": 2,
   "left_high_axis_center_mm": 40.5,
   "right_low_axis_center_mm": 32.5,
+  "mating_axis_delta_z_mm": 8.0,
+  "left_right_device_row_y_mm": [
+    -32.7,
+    0.0,
+    32.7
+  ],
+  "device_nominal_thickness_mm": 6.0,
+  "copper_stack_nominal_height_mm": 18.0,
+  "reserved_thermal_interface_and_stack_tolerance_mm": 0,
+  "mating_alignment_note": "Disk rows share Y datums. Opposite orientations mirror the asymmetric reference housing; its envelope center is not the mating datum.",
   "cable_corridor_count": 6,
   "corridor_nominal_xy_mm": [
     1.35,
@@ -16,8 +26,8 @@
   "connector_limits": "reference geometry from previous sockets only; a real cable receptacle must be dimensioned separately",
   "assumed_not_approved_mating_depth_mm": 4.0,
   "step_sha256": {
-    "pd6-one-pcb-cabled-assembly.step": "15c38714cf95e254c4c99d4f1944a783790a72aceb56ef4a906eb78219413be0",
-    "pd6-integral-copper-core.step": "d44641f4c89c423d2f8c5e4843871e57041aeff7e26e02ec0985e2128d35e611",
-    "pd6-cable-corridors-reference.step": "64f1da1986024f90832f3e5d068f28d79b060a3ce92a1830ebcf05cae3fff1bb"
+    "pd6-one-pcb-cabled-assembly.step": "62d12a4873ff845dd91b70e9a8f9801f34d9f4197f176a8e94e30ce35f197146",
+    "pd6-integral-copper-core.step": "6e57d581b565d40f477362e5a2e42bf89f3442412ef9461eb2ec6fe6a804c6a6",
+    "pd6-cable-corridors-reference.step": "aed02eedacf72394cced9c2f7217669662c95f6d064a22025a70d0d45f6eda1c"
   }
 }
