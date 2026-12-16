@@ -1,0 +1,23 @@
+{
+  "manufacturable": false,
+  "devices": 4,
+  "bits": 128,
+  "capacity_gib": 64,
+  "ranks_per_channel": 2,
+  "open": [
+    "WCK fanout rules",
+    "DMI/MRC mode",
+    "placement/channel swizzle firmware registration",
+    "reset logic levels and sequence",
+    "8400 SI/PI validation using authorized PDG/IBIS"
+  ],
+  "coverage": {
+    "NO_CONNECT": 64,
+    "DRAM_RAIL_CLASS_ONLY": 892,
+    "BLOCKED_NO_PUBLIC_HOST_DMI_MAP": 16,
+    "CANDIDATE_NO_SWIZZLE_ASCENDING_MRC_OPEN": 248,
+    "BLOCKED_WCK_FANOUT_NO_ENDPOINT": 32,
+    "RESET_LEVEL_SEQUENCE_OPEN": 4,
+    "SOURCE_PASSIVE": 4
+  }
+}
