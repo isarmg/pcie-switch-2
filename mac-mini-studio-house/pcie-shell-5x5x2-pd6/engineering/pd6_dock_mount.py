@@ -54,8 +54,7 @@ def cylinder(x,y,o,z):
         return cq.Solid.makeCylinder(r,l,cq.Vector(x-l/2,y,z),cq.Vector(1,0,0))
     return cq.Solid.makeCylinder(r,l,cq.Vector(x,y-l/2,z),cq.Vector(0,1,0))
 
-def run(out, with_bridges=False, vapor_chambers=False):
-    assert not (with_bridges and vapor_chambers), "select only one thermal architecture"
+def run(out):
     out.mkdir(parents=True,exist_ok=True)
     Z=z_stack()
     L,H=Z['battery']
@@ -123,17 +122,16 @@ def run(out, with_bridges=False, vapor_chambers=False):
             cut.append(block(padded(xy,CLEAR),low+shift-CLEAR,high+shift+CLEAR))
     copper=copper.cut(*cut,tol=1e-7)
     center=center.cut(*cut,tol=1e-7)
-    if vapor_chambers:
-        def full_depth_outline(z0,z1):
-            # Factory outline cutouts only: do not machine a finished sealed chamber.
-            clips=[block(padded(tuple(xy),CLEAR),z0-.1,z1+.1)
-                   for _,xy,_,_ in socket_2d.values()]
-            clips.extend(block((x-3.5,48,x+3.5,64),z0-.1,z1+.1) for x in PORT_X)
-            v=prism(3.25,z0,z1).cut(*clips,tol=1e-7).clean()
-            assert v.isValid() and len(v.Solids())==1
-            return v
-        copper=full_depth_outline(*Z['SSD_CPU_copper'])
-        center=full_depth_outline(*Z['center_copper'])
+    def full_depth_outline(z0,z1):
+        # Factory outline cutouts only: do not machine a finished sealed chamber.
+        clips=[block(padded(tuple(xy),CLEAR),z0-.1,z1+.1)
+               for _,xy,_,_ in socket_2d.values()]
+        clips.extend(block((x-3.5,48,x+3.5,64),z0-.1,z1+.1) for x in PORT_X)
+        v=prism(3.25,z0,z1).cut(*clips,tol=1e-7).clean()
+        assert v.isValid() and len(v.Solids())==1
+        return v
+    copper=full_depth_outline(*Z['SSD_CPU_copper'])
+    center=full_depth_outline(*Z['center_copper'])
     assert all(v.cut(inside,tol=1e-7).Volume()<EPS for v in sockets)
     assert all(v.intersect(q,tol=1e-7).Volume()<EPS for v in sockets for q in (copper,center,notched,copper_back))
     assert len(packs)==6 and len(sockets)==6
@@ -144,64 +142,48 @@ def run(out, with_bridges=False, vapor_chambers=False):
     assert all(t.intersect(s,tol=1e-7).Volume()<EPS for t in targets for s in (notched,copper_back,copper))
     assert all(s.isValid() for s in (shell,notched,copper_back,copper,center))
     # No connector body in output: sockets are unselected; this model only shows apertures and reliefs.
-    bridges=[]
-    if with_bridges:
-        # Candidate fore/aft copper webs, out of six E1.S lateral insertion envelopes.
-        z0,z1=Z['SSD_CPU_copper'][0],Z['roof'][0]
-        bridges=[block((-20,bot,20,top),z0,z1) for bot,top in
-                 ((-57.,-51.5),(51.5,57.))]
-        # Side-edge sockets and apertures, SSDs, insulating bay and main PCB cannot be removed.
-        for rail in bridges:
-            assert rail.cut(inside,tol=1e-7).Volume()<EPS
-            assert all(rail.intersect(b,tol=1e-7).Volume()<EPS
-                       for b in (*packs,*sockets,*targets,notched,copper_back,*cells.values(),*bms))
-            assert rail.intersect(copper,tol=1e-7).Volume()>100
-            assert rail.intersect(center,tol=1e-7).Volume()>100
-        copper=copper.fuse(center,*bridges,tol=1e-7).clean()
-        assert copper.isValid() and len(copper.Solids())==1
     collectors=[]; upper_fill=[]
-    if vapor_chambers:
-        # Solid dry-side heat collectors touch chamber faces but do not pierce
-        # the pressure envelope; the rectangular pads are a contact study only.
-        for sy in (-1,1):
-            a,b=sorted((sy*51.5,sy*57))
-            for low,high in [(Z['SSD_CPU_copper'][1],Z['center_copper'][0]),
-                             (Z['center_copper'][1],Z['roof'][0])]:
-                c0=block((-20,a,20,b),low,high)
-                assert c0.cut(inside,tol=1e-7).Volume()<EPS
-                assert all(c0.intersect(other,tol=1e-7).Volume()<EPS
-                           for other in (copper,center,notched,*packs,*sockets,*targets))
-                collectors.append(c0)
-        assert all(abs(v.BoundingBox().zlen-2)<1e-6 for v in (copper,center))
-        # Full-depth lateral pull-out lanes keep the upper E1.S units installable
-        # from the sides. Fusing lanes drops sub-mm residual strips, which would
-        # not be serviceable metal. Upper fill replaces the two upper dry collectors.
-        f0,f1=Z['upper_SSD'][0],Z['roof'][0]
-        lateral_clearance=.4
-        high_y=[(xy[1]-lateral_clearance,xy[3]+lateral_clearance)
-                for n,(_,xy,_,_) in drive_2d.items() if 'HIGH' in n]
-        lane=block((-66,min(y[0] for y in high_y),66,max(y[1] for y in high_y)),f0-.2,f1+.2)
-        infill=prism(3.5,f0,f1).cut(lane,tol=1e-7).clean()
-        upper_fill=list(infill.Solids())
-        assert len(upper_fill)==2
-        collectors=[v for v in collectors if v.BoundingBox().zmax<=Z['center_copper'][0]+1e-6]
-        assert len(collectors)==2
-        assert all(s.isValid() and s.cut(inside,tol=1e-7).Volume()<EPS for s in upper_fill)
-        assert all(a.intersect(v,tol=1e-7).Volume()<EPS for a in upper_fill
-                   for v in (*packs,*sockets,*targets,notched,copper,center,*collectors))
-        for solid in upper_fill:
-            # Confirm nonzero planar face coupling to both chamber and lid
-            assert center.translate((0,0,.01)).intersect(solid,tol=1e-7).Volume()>1
-            assert shell.translate((0,0,-.01)).intersect(solid,tol=1e-7).Volume()>1
+    # Solid dry-side heat collectors touch chamber faces but do not pierce
+    # the pressure envelope; the rectangular pads are a contact study only.
+    for sy in (-1,1):
+        a,b=sorted((sy*51.5,sy*57))
+        for low,high in [(Z['SSD_CPU_copper'][1],Z['center_copper'][0]),
+                         (Z['center_copper'][1],Z['roof'][0])]:
+            c0=block((-20,a,20,b),low,high)
+            assert c0.cut(inside,tol=1e-7).Volume()<EPS
+            assert all(c0.intersect(other,tol=1e-7).Volume()<EPS
+                       for other in (copper,center,notched,*packs,*sockets,*targets))
+            collectors.append(c0)
+    assert all(abs(v.BoundingBox().zlen-2)<1e-6 for v in (copper,center))
+    # Full-depth lateral pull-out lanes keep the upper E1.S units installable
+    # from the sides. Fusing lanes drops sub-mm residual strips, which would
+    # not be serviceable metal. Upper fill replaces the two upper dry collectors.
+    f0,f1=Z['upper_SSD'][0],Z['roof'][0]
+    lateral_clearance=.4
+    high_y=[(xy[1]-lateral_clearance,xy[3]+lateral_clearance)
+            for n,(_,xy,_,_) in drive_2d.items() if 'HIGH' in n]
+    lane=block((-66,min(y[0] for y in high_y),66,max(y[1] for y in high_y)),f0-.2,f1+.2)
+    infill=prism(3.5,f0,f1).cut(lane,tol=1e-7).clean()
+    upper_fill=list(infill.Solids())
+    assert len(upper_fill)==2
+    collectors=[v for v in collectors if v.BoundingBox().zmax<=Z['center_copper'][0]+1e-6]
+    assert len(collectors)==2
+    assert all(s.isValid() and s.cut(inside,tol=1e-7).Volume()<EPS for s in upper_fill)
+    assert all(a.intersect(v,tol=1e-7).Volume()<EPS for a in upper_fill
+               for v in (*packs,*sockets,*targets,notched,copper,center,*collectors))
+    for solid in upper_fill:
+        # Confirm nonzero planar face coupling to both chamber and lid
+        assert center.translate((0,0,.01)).intersect(solid,tol=1e-7).Volume()>1
+        assert shell.translate((0,0,-.01)).intersect(solid,tol=1e-7).Volume()>1
 
-    structural=[shell,notched,copper_back,copper,*([center] if not with_bridges else []),*collectors,*upper_fill,
+    structural=[shell,notched,copper_back,copper,center,*collectors,*upper_fill,
                 *packs,*sockets,*cells.values(),*bms,*ribs,*isolators]
     assert all(v.intersect(shell,tol=1e-7).Volume()<EPS for v in structural[1:])
     shape=cq.Compound.makeCompound(structural)
     # Lid is the dock contact face. A rigid rotation mounts E1.S side downward.
     dock=shape.rotate((0,0,0),(0,1,0),180).translate((0,0,float(TOTAL)))
     assert abs(dock.BoundingBox().zmin)<1e-5 and abs(dock.BoundingBox().zmax-float(TOTAL))<1e-5
-    result=export(dock,out/('PD6-8x18650-dual-vapor-chambers.study.step' if vapor_chambers else ('PD6-8x18650-thermal-webs.study.step' if with_bridges else 'PD6-8x18650-dock-mounted.step')))
+    result=export(dock,out/'Storage-Mini-host.study.step')
     assert len(result.Solids())==len(shape.Solids())
     report={
        'status':'G4 geometry feasibility only; no validated battery pack, high-speed connector, machining or power',
@@ -217,14 +199,7 @@ def run(out, with_bridges=False, vapor_chambers=False):
        'upper_SSD_component_face':'faces cold lid; mount-inverted in exported CAD',
        'lower_SSD_component_face':'faces middle copper; mount-inverted in exported CAD',
        'copper_capacitor_relief':'reserved, actual SSD component mapping unavailable',
-       'CPU_lowerSSD_to_cold_lid': ('two connected fore/aft copper web envelopes; real TIM, clamps, machining and board pickup TBD'
-           if with_bridges else 'thermal bridges need connector/drive insertion route and interface data'),
-       'optional_fore_aft_webs': ({
-           'count':2,'each_plan_mm':[40,5.5],'each_Z_length_mm':17.2,
-           'bulk_Cu_nominal_parallel_W_per_K':round(2*390*(40*5.5e-6)/(.0172),2),
-           'scope':'ideal 1D copper-only estimate, excludes source spreading, contacts and lid. Not an effective system value.'
-       } if with_bridges else None),
-        'dual_vapor_chambers': ({
+       'dual_vapor_chambers': {
            'thickness_each_mm':2.0,
            'sealed_parts':2,
            'outline':'G4 with full-depth edge exclusions; supplier needs seam land and tooling review',
@@ -236,7 +211,7 @@ def run(out, with_bridges=False, vapor_chambers=False):
            'upper_SSD_pullout_lanes':'three side-access lanes merged, no fragile strips; room for sockets and 0.4 mm nominal side clearance',
            'collector_face_area_each_mm2':220.0,
            'scope':'closed external envelopes only, no internal pressure structure, dry-out rating or manufacturing approval; no performance claims'
-       } if vapor_chambers else None),
+       },
        'dock_contact_nominal_mm':COLD_FOOTPRINT,
        'dock_contact_rotation':'Y 180deg then +50.8mm Z',
        'surface_gel':'not present; individual test windows pending isolation and temperature validation',
@@ -247,13 +222,12 @@ def run(out, with_bridges=False, vapor_chambers=False):
        'port_solid_intersection_without_relief_mm3':[round(v,3) for v in ports_conflict],
        'USB_C_notch_only':True,'EDSFF_socket_envelopes_only':len(sockets),'harness_included':False,'STEP_solids':len(result.Solids())
     }
-    (out/('pd6-dual-vapor-chambers.json' if vapor_chambers else ('pd6-host-thermal-webs.json' if with_bridges else 'pd6-dock-mount-layout.json'))).write_text(json.dumps(report,indent=2)+'\n')
+    (out/'pd6-dual-vapor-chambers.json').write_text(json.dumps(report,indent=2)+'\n')
     return report
 
 if __name__=='__main__':
     a=argparse.ArgumentParser(description=__doc__)
     a.add_argument('--out',type=Path,required=True)
-    a.add_argument('--with-bridges',action='store_true')
     a.add_argument('--with-vapor-chambers',action='store_true')
     args=a.parse_args()
-    print(json.dumps(run(args.out,args.with_bridges,args.with_vapor_chambers),indent=2))
+    print(json.dumps(run(args.out),indent=2))

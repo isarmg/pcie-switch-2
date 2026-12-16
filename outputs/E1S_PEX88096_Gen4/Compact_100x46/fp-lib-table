@@ -1,5 +1,0 @@
-(fp_lib_table (version 7)
-  (lib (name "Local")(type "KiCad")(uri "${KIPRJMOD}/Local.pretty")(options "")(descr ""))
-  (lib (name "Host")(type "KiCad")(uri "${KIPRJMOD}/../Integrated_258V_Mainboard/Host.pretty")(options "")(descr ""))
-  (lib (name "USB")(type "KiCad")(uri "${KIPRJMOD}/../Integrated_258V_Mainboard/USB.pretty")(options "")(descr ""))
-)

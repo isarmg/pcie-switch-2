@@ -12,7 +12,7 @@
 
 ```sh
 cd engineering
-python pd6_dock_mount.py --with-vapor-chambers --out /tmp/storage-mini
+python pd6_dock_mount.py --out /tmp/storage-mini
 ```
 
-原脚本、文件名及内部工程代号保留，避免破坏复算和可追溯性。**当前不是制造发布版**：整板布局和布线、精确厂商资料、线束/接口、热测及电气安全台架待完成。
+只保留现行主机与制冷底座；内部工程代号保留以兼容已复算的生成和 KiCad 文件。**当前不是制造发布版**：整板布局和布线、精确厂商资料、线束/接口、热测及电气安全台架待完成。

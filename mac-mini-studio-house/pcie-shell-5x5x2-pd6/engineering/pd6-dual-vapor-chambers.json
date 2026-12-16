@@ -207,8 +207,6 @@
   "upper_SSD_component_face": "faces cold lid; mount-inverted in exported CAD",
   "lower_SSD_component_face": "faces middle copper; mount-inverted in exported CAD",
   "copper_capacitor_relief": "reserved, actual SSD component mapping unavailable",
-  "CPU_lowerSSD_to_cold_lid": "thermal bridges need connector/drive insertion route and interface data",
-  "optional_fore_aft_webs": null,
   "dual_vapor_chambers": {
     "thickness_each_mm": 2.0,
     "sealed_parts": 2,

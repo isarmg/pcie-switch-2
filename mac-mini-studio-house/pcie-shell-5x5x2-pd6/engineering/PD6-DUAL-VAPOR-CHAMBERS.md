@@ -28,7 +28,7 @@ Do not reuse the numerical temperatures from the earlier solid copper
 thermal network as predicted performance of this option.
 
 Reproduce and reopen:
-`python pd6_dock_mount.py --with-vapor-chambers --out /tmp/pd6-vc`.
+`python pd6_dock_mount.py --out /tmp/pd6-vc`.
 Output STEP is an external fit model, not the commercial chamber construction.
 
 The space above the middle vapor chamber around the upper E1.S is occupied
