@@ -27,3 +27,5 @@ python -B make_storage_sheet.py
 kicad-cli sch export netlist --format kicadxml -o storage.xml PD6-386H-Storage-Media.kicad_sch
 python -B check_storage_netlist.py storage.xml
 ```
+
+[L1 盘槽 12 V 保护试制分图](PD6-L1-EFUSE.md)已单独重开并审核网表，`L1_12V` 对应盘端 B1–B6。尚未实现整板控制和实物验证，不是 PCB 投产版。

@@ -1,0 +1,51 @@
+{
+  "part": "TPS259474LRPWR",
+  "connector_power_target_W": 25,
+  "e1s_max_100us_peak_W": 37.5,
+  "proposed_12V_bus_window_V": [
+    11.7,
+    12.3
+  ],
+  "uv_on_V": [
+    10.887196137799044,
+    11.375413764037722
+  ],
+  "ov_rising_off_V": [
+    12.517070251644103,
+    13.079582473343555
+  ],
+  "ov_recover_threshold_only_V": [
+    11.38083291451315,
+    11.939219940598043
+  ],
+  "pg_rise_V": [
+    11.08721703766234,
+    11.522127863763766
+  ],
+  "pg_fall_V": [
+    10.083975600528046,
+    10.515294280180182
+  ],
+  "current_trip_A_scaled_for_1pct_R": [
+    3.9207920792079207,
+    4.888888888888888
+  ],
+  "maximum_25W_drive_pulse_at_10p8V_A": 3.472222222222222,
+  "drive_pulse_margin_to_min_trip_A": 0.44856985698569884,
+  "itimer_interval_ms": [
+    1.0750959999999998,
+    3.351425
+  ],
+  "dvdT_typical_V_per_ms": 0.6060606060606061,
+  "rise_typical_12V_ms": 19.8,
+  "capacitive_current_5uF_plus_local_0p1uF_est_mA": 3.090909090909091,
+  "branch_min_drive_voltage_at_100us_peak_V": 11.370138888888889,
+  "switch_drop_loss_at_25W_and_10p8V_W": 0.24112654320987656,
+  "harness_and_pcb_loop_ohm_target_max": 0.05,
+  "switch_drop_loss_at_100us_peak_W": 0.5425347222222221,
+  "six_drives_sustained_only_W": 150,
+  "six_drive_100us_peaks_if_coincident_W": 225,
+  "spice_or_physical_run": false,
+  "released_for_power_on": false,
+  "hot_plug_qualified": false
+}
