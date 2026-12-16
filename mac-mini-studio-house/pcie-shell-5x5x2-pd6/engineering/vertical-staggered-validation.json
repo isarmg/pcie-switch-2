@@ -1,0 +1,46 @@
+{
+  "status": "static envelope only, not for production",
+  "number_solid_STEP": 17,
+  "layout": {
+    "left": {
+      "z_mating_axis": 40.5,
+      "qty": 3
+    },
+    "right": {
+      "z_mating_axis": 32.5,
+      "qty": 3
+    }
+  },
+  "vertical_stagger_mm": 8,
+  "fixture_assumed_disk_engagement_sensitivity_mm": {
+    "3.75": {
+      "disk_envelopes_outside_shell": [
+        "disk-LEFT-HIGH1",
+        "disk-RIGHT-LOW3"
+      ]
+    },
+    "4.0": {
+      "disk_envelopes_outside_shell": []
+    },
+    "4.25": {
+      "disk_envelopes_outside_shell": []
+    }
+  },
+  "drawing_housing_max_mm": [
+    24.18,
+    6.22,
+    9.35
+  ],
+  "assumed_not_specified_mating_depth_mm": 4.0,
+  "pocket_web_in_straight_run_mm": 0.36,
+  "SSD_worst_planform_mm": [
+    111.64,
+    31.7
+  ],
+  "copper_core_kg": 0.5682,
+  "total_copper_kg": 1.0733,
+  "step_sha256": {
+    "pd6-vertical-staggered.step": "f583b0de9a9ab004efc8e75e2b6dc8c6625e007ccecd51fecb06ad0d0664d4c7",
+    "pd6-vertical-staggered-integral-core.step": "7a751d0c1c1374fdd52b333453b49e1f4b344441dd11b03209139b1d9d66ab81"
+  }
+}
