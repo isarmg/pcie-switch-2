@@ -1,0 +1,253 @@
+{
+  "scope": "Engineering power-budget model and policy invariants only; no protocol waveform, thermal measurement, safety or transient qualification",
+  "C": {
+    "normalEPR_W": 225,
+    "eprRated_W": 240,
+    "eprRated_A": 5,
+    "eprGuard_A": 0.2,
+    "sprGuard_A": 0.2,
+    "nominalSysV": 20,
+    "packMaxChargeW": 80,
+    "packMaxChargeA": 5.6,
+    "packMaxDischargeA": 8,
+    "minGroupForAssistV": 2.9,
+    "minPackForAssistV": 11.6,
+    "reserveSOC": 25,
+    "chargeHeadroomW": 3,
+    "batteryOnlyBusW": 100
+  },
+  "checks": 13,
+  "dockPolicyChecks": 12,
+  "sweeps": 13440,
+  "rows": {
+    "rated_idle_charge": {
+      "input": {
+        "systemW": 120
+      },
+      "result": {
+        "inputPath": "EPR",
+        "extInputCapW": 225,
+        "extInputActualW": 218.198,
+        "PD_bus_limit_W": 211.5,
+        "systemW": 120,
+        "curtailW": 0,
+        "batteryOutW": 0,
+        "batteryOutA": 0,
+        "chargeW": 80,
+        "conversionW": 18.198
+      }
+    },
+    "rated_200W": {
+      "input": {},
+      "result": {
+        "inputPath": "EPR",
+        "extInputCapW": 225,
+        "extInputActualW": 221.809,
+        "PD_bus_limit_W": 211.5,
+        "systemW": 200,
+        "curtailW": 0,
+        "batteryOutW": 0,
+        "batteryOutA": 0,
+        "chargeW": 7.99,
+        "conversionW": 13.819
+      }
+    },
+    "VBUS_low_200W": {
+      "input": {
+        "v": 45.6,
+        "adapterEff": 0.9
+      },
+      "result": {
+        "inputPath": "EPR",
+        "extInputCapW": 218.88,
+        "extInputActualW": 218.88,
+        "PD_bus_limit_W": 196.992,
+        "systemW": 200,
+        "curtailW": 0,
+        "batteryOutW": 3.27,
+        "batteryOutA": 0.227,
+        "chargeW": 0,
+        "conversionW": 22.15
+      }
+    },
+    "weak_cell_vbus_low": {
+      "input": {
+        "v": 45.6,
+        "adapterEff": 0.9,
+        "weak": 2.8
+      },
+      "result": {
+        "inputPath": "EPR",
+        "extInputCapW": 218.88,
+        "extInputActualW": 218.88,
+        "PD_bus_limit_W": 196.992,
+        "systemW": 196.992,
+        "curtailW": 3.008,
+        "batteryOutW": 0,
+        "batteryOutA": 0,
+        "chargeW": 0,
+        "conversionW": 21.888
+      }
+    },
+    "policy_sustained_ceiling": {
+      "input": {
+        "systemW": 225
+      },
+      "result": {
+        "inputPath": "EPR",
+        "extInputCapW": 225,
+        "extInputActualW": 225,
+        "PD_bus_limit_W": 211.5,
+        "systemW": 225,
+        "curtailW": 0,
+        "batteryOutW": 14.674,
+        "batteryOutA": 1.019,
+        "chargeW": 0,
+        "conversionW": 14.674
+      }
+    },
+    "charge_hot": {
+      "input": {
+        "systemW": 125,
+        "bmsCharge": false
+      },
+      "result": {
+        "inputPath": "EPR",
+        "extInputCapW": 225,
+        "extInputActualW": 132.979,
+        "PD_bus_limit_W": 211.5,
+        "systemW": 125,
+        "curtailW": 0,
+        "batteryOutW": 0,
+        "batteryOutA": 0,
+        "chargeW": 0,
+        "conversionW": 7.979
+      }
+    },
+    "EPR_cable_missing": {
+      "input": {
+        "cableEPR": false
+      },
+      "result": {
+        "inputPath": "isolated",
+        "extInputCapW": 0,
+        "extInputActualW": 0,
+        "PD_bus_limit_W": 0,
+        "systemW": 100,
+        "curtailW": 100,
+        "batteryOutW": 108.696,
+        "batteryOutA": 7.548,
+        "chargeW": 0,
+        "conversionW": 8.696
+      }
+    },
+    "no_contract": {
+      "input": {
+        "contract": false
+      },
+      "result": {
+        "inputPath": "isolated",
+        "extInputCapW": 0,
+        "extInputActualW": 0,
+        "PD_bus_limit_W": 0,
+        "systemW": 100,
+        "curtailW": 100,
+        "batteryOutW": 108.696,
+        "batteryOutA": 7.548,
+        "chargeW": 0,
+        "conversionW": 8.696
+      }
+    },
+    "hard_trip": {
+      "input": {
+        "pathOK": false,
+        "bmsAllow": false
+      },
+      "result": {
+        "inputPath": "isolated",
+        "extInputCapW": 0,
+        "extInputActualW": 0,
+        "PD_bus_limit_W": 0,
+        "systemW": 0,
+        "curtailW": 200,
+        "batteryOutW": 0,
+        "batteryOutA": 0,
+        "chargeW": 0,
+        "conversionW": 0
+      }
+    },
+    "drop_with_battery": {
+      "input": {
+        "contract": false
+      },
+      "result": {
+        "inputPath": "isolated",
+        "extInputCapW": 0,
+        "extInputActualW": 0,
+        "PD_bus_limit_W": 0,
+        "systemW": 100,
+        "curtailW": 100,
+        "batteryOutW": 108.696,
+        "batteryOutA": 7.548,
+        "chargeW": 0,
+        "conversionW": 8.696
+      }
+    },
+    "low_pack_drop": {
+      "input": {
+        "contract": false,
+        "packV": 11.6,
+        "boostEff": 0.88
+      },
+      "result": {
+        "inputPath": "isolated",
+        "extInputCapW": 0,
+        "extInputActualW": 0,
+        "PD_bus_limit_W": 0,
+        "systemW": 81.664,
+        "curtailW": 118.336,
+        "batteryOutW": 92.8,
+        "batteryOutA": 8,
+        "chargeW": 0,
+        "conversionW": 11.136
+      }
+    },
+    "SPR_5A": {
+      "input": {
+        "mode": "SPR20",
+        "v": 20
+      },
+      "result": {
+        "inputPath": "SPR20",
+        "extInputCapW": 96,
+        "extInputActualW": 96,
+        "PD_bus_limit_W": 90.24,
+        "systemW": 196.224,
+        "curtailW": 3.776,
+        "batteryOutW": 115.2,
+        "batteryOutA": 8,
+        "chargeW": 0,
+        "conversionW": 14.976
+      }
+    },
+    "SPR_3A": {
+      "input": {
+        "mode": "SPR20",
+        "v": 20,
+        "cable5A": false
+      },
+      "result": {
+        "inputPath": "SPR20",
+        "extInputCapW": 56,
+        "extInputActualW": 56,
+        "PD_bus_limit_W": 52.64,
+        "systemW": 158.624,
+        "curtailW": 41.376,
+        "batteryOutW": 115.2,
+        "batteryOutA": 8,
+        "chargeW": 0,
+        "conversionW": 12.576
+      }
+    }
+  }
+}
