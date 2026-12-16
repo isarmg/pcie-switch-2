@@ -1,0 +1,22 @@
+{
+  "status": "mechanical reference only; NOT FOR FAB",
+  "disk_pitch_mm": 33.5,
+  "original_pitch_mm": 32.5,
+  "per_side_lateral_allowance_mm": 0.4,
+  "inter_pocket_web_mm": 1.2,
+  "minimum_outer_pocket_ligament_mm": 0.148,
+  "rear_slot_ligament_mm": 0.284,
+  "total_stack_nominal_mm": 18,
+  "outer_lids_thickness_each_mm": 2,
+  "core_blank_mm": 14,
+  "pocket_depth_per_side_mm": 6,
+  "integral_midplane_mm": 2,
+  "core_kg": 0.6085,
+  "total_copper_kg": 1.1233,
+  "relative_to_three_original_lids_extra_kg": 0.3511,
+  "assumptions": "6 mm pocket depth is nominal for 5.9 mm drives; tool radii, insulation, tolerances, insertion/assembly and heat-flow not verified",
+  "asset_sha256": {
+    "pd6-G4-one-piece-core.step": "fff1fdcc63643492f48b018424f1ffb884739affd76817359f3f79075ac54d33",
+    "pd6-G4-core-and-removable-lids.step": "f49689e1c36806b67e983303f5475314a62ca1f86a8584459dd612a688f6b7ef"
+  }
+}
