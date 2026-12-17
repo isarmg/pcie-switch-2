@@ -26,11 +26,12 @@ def split_shell(original):
     return body.Solids()[0], lid, support
 
 
-def write_assembly(parts, path):
+def write_assembly(parts, path, labels=None):
+    labels = labels or {}
     assembly = cq.Assembly(name="Storage Mini")
     for i, solid in enumerate(parts):
         name = {0: 'Housing body', 1: 'Removable SSD cover'}.get(i, f'Internal part {i-1:02d}')
-        assembly.add(solid, name=name)
+        assembly.add(solid, name=labels.get(i,name))
     assembly.export(str(path), exportType="STEP")
     check = cq.importers.importStep(str(path)).val()
     assert check.isValid() and len(check.Solids()) == len(parts)
