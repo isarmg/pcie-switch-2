@@ -19,4 +19,4 @@
 - [生成源码](host-assembly/source/) · [校核报告与文件摘要](host-assembly/reports/)
 - [当前壳体零件](mac-mini-studio-house/cad/) · [外轮廓参考](mac-mini-studio-house/reference/)
 
-当前 STEP 是机械校核版，不是生产版。SSD 母座的电源、边带与高速信号接入主板仍待定型；[接口与布线限制](host-assembly/E1S-CONNECTION.md)。
+当前 STEP 是机械校核版，不是生产版。下排母座直焊，上排三口共用转接小板与软排线；实际连接仍待定型。[接口与布线限制](host-assembly/E1S-CONNECTION.md)。

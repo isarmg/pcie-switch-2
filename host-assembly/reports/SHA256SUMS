@@ -5,4 +5,6 @@ efbc57bf3942103e244f1e5d2ff31ab3f9f253d1447ddeea52dcd91ec09ea05d  ../cad/assembl
 71cf50f5547a3cc94b89e6eeb76b6056dc6733f232fbbdd11b95a5182ca0317c  ../cad/parts/micron-7450-e1s-mechanical-reference.stp
 a5255929d201363157e79fff8c0a37848b60174045d490c22a5f6496ccb6ce47  ../cad/parts/storage-mini-battery-holder.stp
 056100d73aef8e7b78cfb474d1b71abcbce23e826f88b0ca387fc9542a0a6917  ../cad/parts/storage-mini-middle-vapor-chamber-copper.stp
-e9ea2e729506ab0c0a3e6e07fc95d2256b2d7f0f8ea71b6f72f48cb45ffdd55b  ../cad/reference/e1s-flat-cable-clearance-study.stp
+dc15cb96d5f888924389cd3272a7cdf6b0708c6199b79202e052ee253dce253c  ../cad/reference/lower-direct-solder-space-study.stp
+fd5d3f01352d31d65756ac91d9722c18d55efec4428c541ff285799ecaaae0d6  ../cad/reference/upper-board-and-flex-space.stp
+8ba1f9c9e05c9b166d68429a272fd0024c8eb260a299653350917fe747fcb5e9  ../cad/reference/upper-three-receptacle-board-space.stp

@@ -4,7 +4,7 @@
 - [硬盘朝下 STEP](cad/assemblies/storage-mini-ssd-down.stp)
 - [SHA-256 校验](reports/SHA256SUMS)
 
-两份均为机械校核装配，各 50 个实体，按壳体、主板、散热、SSD、母座预留、电池和主板器件分七组。[SSD 双面结构与主板细化状态](INTERIOR-DETAIL.md)。装配树里可单独选中壳体和 SSD 盖板。后置 USB-C 母座为待定接口；[E1.S 母座到主板的连接](E1S-CONNECTION.md)未定型。
+两份均为机械校核装配，各 50 个实体，按壳体、主板、散热、SSD、母座预留、电池和主板器件分七组。[SSD 双面结构与主板细化状态](INTERIOR-DETAIL.md)。装配树里可单独选中壳体和 SSD 盖板。后置 USB-C 母座为待定接口；[E1.S 母座到主板的连接](E1S-CONNECTION.md)：下排直焊，上排一块小板和软排线；相关板位和通道见独立的空间 STEP。实际配合仍待核对。
 
 - [壳体 STEP](../mac-mini-studio-house/cad/storage-mini-housing-body.stp) · [SSD 侧盖板 STEP](../mac-mini-studio-house/cad/storage-mini-ssd-cover.stp)
 - 侧壁、底面和独立 SSD 盖板统一为 2 mm。SSD 顶板沿 G4 外轮廓向内缩 2 mm，名义 123 × 123 × 2 mm。壳体四边伸到顶面，与顶板齐平，无台阶。[顶板几何校核](reports/inset-cover-check.json)。SSD 模组上移 1 mm、电池模组下移 1 mm，主板上下各多 1 mm。上层铜件与平盖恢复名义接触；CPU 上方的导热连接、盘线束与盖板锁固待验证。[堆叠与几何校核](reports/motherboard-headroom-check.json)

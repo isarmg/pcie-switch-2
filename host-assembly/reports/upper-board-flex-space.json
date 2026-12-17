@@ -1,0 +1,27 @@
+{
+  "upper_board_mechanical_dimensions_mm": [
+    91.0,
+    6.05,
+    0.8
+  ],
+  "physical_topology": "one upper daughterboard, three receptacle positions and three lanes to mainboard only",
+  "envelope_fits_existing_host_parts": 50,
+  "routes": 3,
+  "nominal_route_width_and_thickness_mm": [
+    7,
+    0.8
+  ],
+  "upper_board_landing_nudge_mm3": [
+    0.056,
+    0.056,
+    0.056
+  ],
+  "mainboard_landing_nudge_mm3": [
+    0.2536,
+    0.2555,
+    0.2536
+  ],
+  "lower_daughterboard": false,
+  "actual_upper_connector_mounting_and_mating_verified": false,
+  "flex_bend_electrical_not_qualified": true
+}
