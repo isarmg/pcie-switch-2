@@ -4,7 +4,10 @@
 - [硬盘朝下 STEP](storage-mini-ssd-down.stp)
 - [SHA-256 校验](SHA256SUMS)
 
-两份均为完整装配，各 51 个实体。后置 USB-C 母座为待定接口。
+两份均为完整装配，各 52 个实体。装配树里可单独选中壳体和 SSD 盖板。后置 USB-C 母座为待定接口。
+
+- [壳体 STEP](../mac-mini-studio-house/storage-mini-housing-body.stp) · [SSD 侧盖板 STEP](../mac-mini-studio-house/storage-mini-ssd-cover.stp)
+- SSD 侧盖板厚 3 mm，承托面从 SSD 侧外表面下沉 3 mm。装好后两者外表面齐平，周边每侧名义间隙 0.20 mm；保留原 G4 外轮廓和电池侧底面。盖板的锁固、热界面接触压力和公差仍待实样验证。
 
 当前基线：**Core Ultra 9 386H、板载 96 GB LPDDR5X 目标、单主板直连六块 E1.S**。[整机基线](../SYSTEM-DESIGN.md)以 30 W 为持续封装功耗目标、以 50 W 作工程验证，外壳 127 × 127 × 50.8 mm，侧壁和顶底厚 3 mm，G4 圆角不变。
 
@@ -18,7 +21,8 @@
 
 ```sh
 cd host-assembly
-python pd6_dock_mount.py --out /tmp/storage-mini
+python pd6_dock_mount.py --out /tmp/storage-mini-baseline
+python ssd_cover.py /tmp/storage-mini-baseline/Storage-Mini-host.upright.study.step --out /tmp/storage-mini
 ```
 
 只保留现行主机与制冷底座；内部工程代号保留以兼容已复算的生成和 KiCad 文件。**当前不是制造发布版**：整板布局和布线、精确厂商资料、线束/接口、热测及电气安全台架待完成。
