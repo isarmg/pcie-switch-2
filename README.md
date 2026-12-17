@@ -4,7 +4,7 @@
 
 | 部分 | 目录 | 直接打开 |
 | --- | --- | --- |
-| 主机装配 | [host-assembly](host-assembly/) | [正放 STEP](host-assembly/storage-mini-upright.stp) · [硬盘朝下 STEP](host-assembly/storage-mini-ssd-down.stp) |
+| 主机装配 | [host-assembly](host-assembly/) | [正放 STEP](host-assembly/storage-mini-upright.stp) · [硬盘朝下 STEP](host-assembly/storage-mini-ssd-down.stp) · [电池支架 STEP](host-assembly/storage-mini-battery-holder.stp) |
 | G4 外壳 | [mac-mini-studio-house](mac-mini-studio-house/) | [3 mm 外壳 STEP](mac-mini-studio-house/storage-mini-shell.stp) |
 | 386H 主板 | [mainboard](mainboard/) | [机械排布 KiCad PCB](mainboard/PD6-386H-host-mechanical.kicad_pcb) · [六盘 E1.S 接口原理图](mainboard/PD6-386H-Storage-Media.kicad_sch) |
 | 制冷供电底座 | [cooling-dock](cooling-dock/) | [底座结构与风道](cooling-dock/README.md) |

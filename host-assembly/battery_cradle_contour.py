@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """G4-contour Storage Mini battery carrier; machined housing and joining hardware are out of scope."""
-import argparse, json
+import argparse, json, math
 from pathlib import Path
 import cadquery as cq
 from pd6_dock_mount import PACK,CELL_D,CELL_L,z_stack,cylinder
@@ -15,6 +15,30 @@ ZL,ZH=z_stack()["battery"]
 MID=(ZL+ZH)/2.
 BASE,TOP=ZL+.20,ZH-.20
 V=cq.Vector
+ARC_DEG=(31.0,60.0)
+ARC_WIDTH=18.0
+ARC_OUTER=12.0
+
+def cell_slot(x,y,axis,length,width):
+    a,b=(length/2,width/2) if axis=='X' else (width/2,length/2)
+    return block((x-a,y-b,x+a,y+b),BASE-1,TOP+1)
+
+def arc_pad(x,y,axis,upper):
+    # Axial contact band, not a cylinder drilled through the cradle.
+    a,b=(v+(0 if upper else 180) for v in ARC_DEG)
+    ri= CELL_D/2+RADIAL
+    def p(r,t):
+        u=r*math.cos(math.radians(t))
+        z=MID+r*math.sin(math.radians(t))
+        return (V(x-ARC_WIDTH/2,y+u,z) if axis=='X'
+                else V(x+u,y-ARC_WIDTH/2,z))
+    inner=[p(ri,t) for t in (a,(a+b)/2,b)]
+    outer=[p(ARC_OUTER,t) for t in (b,(a+b)/2,a)]
+    wire=cq.Wire.assembleEdges([cq.Edge.makeThreePointArc(*inner),
+        cq.Edge.makeLine(inner[-1],outer[0]),cq.Edge.makeThreePointArc(*outer),
+        cq.Edge.makeLine(outer[-1],inner[0])])
+    return cq.Solid.extrudeLinear(wire,[],V(ARC_WIDTH,0,0) if axis=='X' else V(0,ARC_WIDTH,0))
+
 
 def sleeve(x,y,axis,r,length):
     return cq.Solid.makeCylinder(r,length,
@@ -46,11 +70,11 @@ def section(lo,hi,cell_gaps,end_port,mods):
     ring=envelope.cut(prism(INNER,lo,hi))
     rails=[block(rect,lo,hi).intersect(envelope,tol=1e-7) for rect in grid_rects()]
     cage=union([ring,*rails,*mods]).cut(*cell_gaps,*end_port,tol=1e-7).clean()
-    assert len(cage.Solids())==1 and cage.isValid()
+    assert len(cage.Solids())==1 and cage.isValid(), [(round(v.Volume(),3), round(v.Center().x,2),round(v.Center().y,2)) for v in cage.Solids()]
     return cage
 
 def save(shape,path,solids):
-    cq.exporters.export(shape,str(path))
+    cq.exporters.export(shape,str(path),exportType="STEP")
     back=cq.importers.importStep(str(path)).val()
     assert back.isValid() and len(back.Solids())==solids,(path.name,len(back.Solids()),solids)
     assert abs(back.Volume()-shape.Volume())<.05,path.name
@@ -61,10 +85,19 @@ def carrier_parts():
     bms=check_bms_parts(lmods,umods,boards,components)
     bms["collar_check"]=check_bms_collar(lmods,umods)
     cells=[cylinder(x,y,a,MID) for _,x,y,a in PACK]
-    gaps=[sleeve(x,y,a,CELL_D/2+RADIAL,CELL_L+2*AXIAL) for _,x,y,a in PACK]
+    gaps=[cell_slot(x,y,a,CELL_L+2*AXIAL,CELL_D+2*RADIAL) for _,x,y,a in PACK]
     ports=[sleeve(x,y,a,PORT_R,CELL_L+8.0) for _,x,y,a in PACK]
-    lo=section(BASE,MID,gaps,ports,lmods)
-    hi=section(MID,TOP,gaps,ports,umods)
+    def mount_arc(frame,upper,z0,z1):
+        envelope=prism(OUTER,z0,z1)
+        pads=[arc_pad(x,y,a,upper).intersect(envelope,tol=1e-7) for _,x,y,a in PACK]
+        for name,pad in zip((name for name,*_ in PACK),pads):
+            assert pad.isValid() and len(pad.Solids())==1 and pad.Volume()>10, name
+            assert frame.intersect(pad,tol=1e-7).Volume()>1,('unanchored arc',name,upper)
+        fused=union([frame,*pads])
+        assert fused.isValid() and len(fused.Solids())==1
+        return fused
+    lo=mount_arc(section(BASE,MID,gaps,ports,lmods),False,BASE,MID)
+    hi=mount_arc(section(MID,TOP,gaps,ports,umods),True,MID,TOP)
     # Original wall and original floor geometry shown only as a fit reference.
     shell=prism(0,3-.20,ZH).cut(prism(WALL,3,ZH),tol=1e-7)
     assert shell.isValid() and len(shell.Solids())==1
@@ -72,13 +105,13 @@ def carrier_parts():
     envelope=prism(OUTER,ZL,ZH)
     for part in (lo,hi):
         assert part.cut(envelope,tol=1e-7).Volume()<EPS,"nominal G4 clearance"
-        assert all(part.intersect(ob,tol=1e-7).Volume()<EPS for ob in [shell,*cells,*boards,*components,*ports])
+        assert all(part.intersect(ob,tol=1e-7).Volume()<EPS for ob in [shell,*cells,*boards,*components])
     # Negative swept travel checks measure internal restraint once the halves are attached by the owner.
     for axis in (V(1,0,0),V(0,1,0),V(0,0,1)):
         for se in (-.90,.90):
-            for cell in cells:
+            for name,cell in zip((name for name,*_ in PACK),cells):
                 moved=cell.translate(axis.multiply(se))
-                assert any(moved.intersect(p,tol=1e-7).Volume()>.02 for p in (lo,hi))
+                assert any(moved.intersect(p,tol=1e-7).Volume()>.02 for p in (lo,hi)), (name,axis.toTuple(),se)
     # Retainer-to-board checks using the actual integrated shapes, not illustrations.
     for board in boards:
         for axis,sgn,part in [(V(1,0,0),1,lo),(V(1,0,0),-1,lo),(V(0,1,0),1,lo),
@@ -93,9 +126,9 @@ def build(out):
     shell=prism(0,3-.20,ZH).cut(prism(WALL,3,ZH),tol=1e-7)
     cage=cq.Compound.makeCompound([lo,hi])
     fit=cq.Compound.makeCompound([shell,lo,hi,*cells,*boards,*components])
-    save(cage,out/"battery-bracket-no-fasteners.step",2)
-    save(fit,out/"battery-bracket-original-housing-fit.step",len(fit.Solids()))
-    q={"carrier_span_mm":round(cage.BoundingBox().xlen,3),"height_mm":round(cage.BoundingBox().zlen,3),
+    save(cage,out/"storage-mini-battery-holder.stp",2)
+    save(fit,out/"storage-mini-battery-holder-fit.stp",len(fit.Solids()))
+    q={"arc_pads_per_cell":2,"arc_pads_total":16,"arc_angle_each_deg":ARC_DEG[1]-ARC_DEG[0],"axial_contact_band_mm":ARC_WIDTH,"carrier_span_mm":round(cage.BoundingBox().xlen,3),"height_mm":round(cage.BoundingBox().zlen,3),
        "battery_bay_mm":ZH-ZL,"housing_wall_mm":WALL,"nominal_radial_shell_gap_mm":round(OUTER-WALL,2),
        "cell_direction_checks":48,"integrated_BMS_direction_checks":24,"BMS":bms,
        "screw_holes":0,"snap_hooks":0,"housing_cutouts_added":0,

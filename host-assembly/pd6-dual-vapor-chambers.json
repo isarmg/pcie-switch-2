@@ -10,29 +10,29 @@
     "axis_X": [
       69.2,
       19.5,
-      19
+      19.0
     ],
     "axis_Y": [
       69.2,
       20,
-      19
+      19.0
     ]
   },
   "stack_from_external_bottom_mm": {
     "floor": [
-      0,
-      3
+      0.0,
+      3.0
     ],
     "floor_structure_reserve": [
-      3,
-      5
+      3.0,
+      5.0
     ],
     "battery": [
-      5,
-      24
+      5.0,
+      24.0
     ],
     "battery_side_PET": [
-      24,
+      24.0,
       24.1
     ],
     "backside_copper": [
@@ -80,8 +80,8 @@
   "energy_Wh_sum_nominal": 80.8,
   "coordinates_mm": {
     "B1": {
-      "x_mm": 0,
-      "y_mm": -49,
+      "x_mm": 0.0,
+      "y_mm": -49.0,
       "axis": "X",
       "keep_out_xy_mm": [
         -34.6,
@@ -91,7 +91,7 @@
       ]
     },
     "B2": {
-      "x_mm": 0,
+      "x_mm": 0.0,
       "y_mm": -29.4,
       "axis": "X",
       "keep_out_xy_mm": [
@@ -102,7 +102,7 @@
       ]
     },
     "B3": {
-      "x_mm": 0,
+      "x_mm": 0.0,
       "y_mm": -9.8,
       "axis": "X",
       "keep_out_xy_mm": [
@@ -113,7 +113,7 @@
       ]
     },
     "B4": {
-      "x_mm": 0,
+      "x_mm": 0.0,
       "y_mm": 9.8,
       "axis": "X",
       "keep_out_xy_mm": [
@@ -124,7 +124,7 @@
       ]
     },
     "B5": {
-      "x_mm": 0,
+      "x_mm": 0.0,
       "y_mm": 29.4,
       "axis": "X",
       "keep_out_xy_mm": [
@@ -135,8 +135,8 @@
       ]
     },
     "B8": {
-      "x_mm": 0,
-      "y_mm": 49,
+      "x_mm": 0.0,
+      "y_mm": 49.0,
       "axis": "X",
       "keep_out_xy_mm": [
         -34.6,
@@ -146,24 +146,24 @@
       ]
     },
     "B6": {
-      "x_mm": -46,
-      "y_mm": 0,
+      "x_mm": -46.0,
+      "y_mm": 0.0,
       "axis": "Y",
       "keep_out_xy_mm": [
-        -56,
+        -56.0,
         -34.6,
-        -36,
+        -36.0,
         34.6
       ]
     },
     "B7": {
-      "x_mm": 46,
-      "y_mm": 0,
+      "x_mm": 46.0,
+      "y_mm": 0.0,
       "axis": "Y",
       "keep_out_xy_mm": [
-        36,
+        36.0,
         -34.6,
-        56,
+        56.0,
         34.6
       ]
     }
@@ -195,10 +195,10 @@
     ]
   ],
   "BMS_Z_mm": [
-    5,
-    13
+    5.0,
+    13.0
   ],
-  "nominal_side_gap_mid_row_mm": 1,
+  "nominal_side_gap_mid_row_mm": 1.0,
   "battery_height_free_total_mm": 0.4,
   "carrier_solids": 2,
   "carrier_to_original_shell_min_nominal_radial_mm": 0.4,
@@ -258,7 +258,7 @@
   "lower_SSD_component_face": "faces middle copper; mount-inverted in exported CAD",
   "copper_capacitor_relief": "reserved, actual SSD component mapping unavailable",
   "dual_vapor_chambers": {
-    "thickness_each_mm": 2,
+    "thickness_each_mm": 2.0,
     "sealed_parts": 2,
     "outline": "G4 with full-depth edge exclusions; supplier needs seam land and tooling review",
     "cpu_plate_Z_mm": [
@@ -274,12 +274,12 @@
     "upper_solid_copper_infill_volume_mm3": 14695.53,
     "upper_solid_copper_infill_mass_g_est": 131.67,
     "upper_SSD_pullout_lanes": "three side-access lanes merged, no fragile strips; room for sockets and 0.4 mm nominal side clearance",
-    "collector_face_area_each_mm2": 220,
+    "collector_face_area_each_mm2": 220.0,
     "scope": "closed external envelopes only, no internal pressure structure, dry-out rating or manufacturing approval; no performance claims"
   },
   "dock_contact_nominal_mm": [
-    110,
-    110
+    110.0,
+    110.0
   ],
   "dock_contact_rotation": "Y 180deg then +50.8mm Z",
   "surface_gel": "not present; individual test windows pending isolation and temperature validation",
