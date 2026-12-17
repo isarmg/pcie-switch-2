@@ -35,11 +35,14 @@ check(bat(100,12)<10,"100 W battery-only first test");
 check(20*5<load(30,25),"SPR cannot meet full load even lossless");
 let spr;try{buck(20)}catch(e){spr=e instanceof RangeError}
 check(spr,"no zero-headroom 20-to-20 regulation");
+check(close(8*3.3*1.2,31.68),"LFP power cell nominal Wh");
+check(close(4*3.6,14.4),"LFP pack charge voltage");
+check(bat(100,10)/2>5.4,"1.8 Ah cell exceeds continuous rating at low-voltage sweep");
 const result={tests,
   buck:[45.6,48,50.4].map(v=>buck(v)), worst,
   tolerance:[.90,.92,.94,.9515,.96].map(e=>[e,e*dcBudget(45.6)-target]),
   cap:[.1,.5,1,5].map(ms=>[ms,...[19,18].map(lo=>caps(target,ms/1000,20,lo)*1e6)]),
-  battery:[16.8,14.4,12,11.2].map(v=>[v,bat(100,v),bat(target,v),bat(target,v)/2]),
+  battery:[14.4,13.2,12,11.2,10].map(v=>[v,bat(100,v),bat(target,v),bat(target,v)/2]),
   limits:[target/dcBudget(48), target/dcBudget(45.6),dcBudget(45.6)-target],
   spr:[20*5*.9,20*5*.9*.95]
 };

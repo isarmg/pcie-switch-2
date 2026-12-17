@@ -1,5 +1,7 @@
 # Storage Mini 电池固定支架
 
+[磷酸铁锂 18650](../mainboard/LFP-BATTERY.md)沿用该支架轮廓；实际包膜、极耳、绝缘、线束尚未做成组公差验证。
+
 [支架 STEP](cad/parts/storage-mini-battery-holder.stp) · [装壳验配 STEP](cad/assemblies/storage-mini-battery-holder-fit.stp)
 
 - 8 节 18650 排布不变。每节用一块上托片和一块相对的下托片定位；每片圆弧为 29°，沿电芯轴向连续承托 60.2 mm；65.2 mm 电芯的两端各留 2.5 mm，不形成完整套筒。直筋限横向，两端挡肩限轴向。

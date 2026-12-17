@@ -12,7 +12,7 @@
 当前基线：**Core Ultra 9 386H、板载 96 GB LPDDR5X 目标、单主板直连六块 E1.S**。[整机基线](../SYSTEM-DESIGN.md)以 30 W 为持续封装功耗目标、以 50 W 作工程验证，外壳 127 × 127 × 50.8 mm，侧壁和顶底厚 2 mm，G4 圆角不变。
 
 - [双均热板、实心铜填充与底座接触](PD6-DUAL-VAPOR-CHAMBERS.md)：CPU 上方和两层 SSD 之间各一块 2 mm 密封均热板，上排盘保留侧向插拔空间。
-- [八节电池结构](PD6-DOCK-MOUNT.md)：19 mm 电池舱，8×18650 和四角保护板占位；电池侧 1 mm 铜背板和绝缘不接冷板。
+- [八节电池结构](PD6-DOCK-MOUNT.md)：19 mm 电池舱，8×磷酸铁锂 18650 和四角保护板占位；电池侧 1 mm 铜背板和绝缘不接冷板。
 - [48 V EPR 供电和电池路径](../mainboard/PD6-EPR-240W-QUALIFICATION.md)：48 V / 5 A 额定输入，240 W 是供电能力，不是常态发热；[入口保护子图](../mainboard/epr_front/PD6-EPR-48V-EFUSE.md)。
 - [独立制冷供电底座](../cooling-dock/DOCK-RIGHT-SERVICE.md)：200 × 200 × 100 mm、底进右出、右面双按钮和 AC/PD 接口、其余三个立面封闭；[200 W 冷量敏感性](../cooling-dock/PD6-VC-200W.md)。
 - [主板平台与直连盘位的校核边界](../mainboard/PTL386H.md)：目标配置，不代表已验证全部根端口或已完成板载内存训练。

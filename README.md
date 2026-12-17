@@ -11,7 +11,7 @@
 
 [总体设计：架构、接口与功率预算](SYSTEM-DESIGN.md)
 
-主机采用 Core Ultra 9 386H、96 GB 板载目标、两层六盘 E1.S、两块 2 mm 均热板和 19 mm 电池舱。USB-C PD EPR 额定 48 V / 5 A。底座为底部进风、单侧排风，200 W 制冷是设计目标。
+主机采用 Core Ultra 9 386H、96 GB 板载目标、两层六盘 E1.S、两块 2 mm 均热板和 装 8 节磷酸铁锂 18650 的 19 mm 电池舱。USB-C PD EPR 额定 48 V / 5 A。底座为底部进风、单侧排风，200 W 制冷是设计目标。
 
 ## 主机目录
 - [整机装配与安装验配](host-assembly/cad/assemblies/)
