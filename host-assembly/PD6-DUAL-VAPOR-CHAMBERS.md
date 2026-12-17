@@ -45,7 +45,7 @@ Actual interface material, loading, flatness and retention remain open.
 
 以同一套 G4 坐标将[电池和保护板支架](BATTERY-CONTOUR-CRADLE.md)放入整机，取代旧版零散支撑和矩形保护板占位。保留原外壳，两片支架、八节 18650 和四块保护板尺寸样件均进入整机；不改用户自定的固定方式。386H、四个内存和三个电源/接口器件的封装包络按当前主板装配高度放入。在未选定真实保护板和 USB-C 插座前，尺寸样件不能当作最终零件。
 
-同一命令输出两个 STEP：`Storage-Mini-host.upright.study.step` 为维修正放视角，`Storage-Mini-host.study.step` 为 SSD 一侧向下、与制冷底座接触的视角。两者都从 STEP 重读验证，记录在 [装配检查](pd6-dual-vapor-chambers.json)。
+同一命令输出两个 STEP：`Storage-Mini-host.upright.study.step` 为维修正放视角，`Storage-Mini-host.study.step` 为 SSD 一侧向下、与制冷底座接触的视角。两者都从 STEP 重读验证，记录在 [装配检查](reports/pd6-dual-vapor-chambers.json)。
 
 此项只检查几何。CPU 量规顶面到第一块均热板的距离是结构预算，尚无实物接触或热阻数据，不能当作导热垫厚度；压紧结构、CPU 热接触和温升还需验证。
 

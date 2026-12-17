@@ -4,8 +4,8 @@
 
 | 部分 | 目录 | 直接打开 |
 | --- | --- | --- |
-| 主机装配 | [host-assembly](host-assembly/) | [正放 STEP](host-assembly/storage-mini-upright.stp) · [硬盘朝下 STEP](host-assembly/storage-mini-ssd-down.stp) · [电池支架 STEP](host-assembly/storage-mini-battery-holder.stp) |
-| G4 外壳 | [mac-mini-studio-house](mac-mini-studio-house/) | [壳体 STEP](mac-mini-studio-house/storage-mini-housing-body.stp) · [SSD 盖板 STEP](mac-mini-studio-house/storage-mini-ssd-cover.stp) |
+| 主机装配 | [host-assembly](host-assembly/) | [正放 STEP](host-assembly/cad/assemblies/storage-mini-upright.stp) · [硬盘朝下 STEP](host-assembly/cad/assemblies/storage-mini-ssd-down.stp) · [电池支架 STEP](host-assembly/cad/parts/storage-mini-battery-holder.stp) |
+| G4 外壳 | [mac-mini-studio-house](mac-mini-studio-house/) | [壳体 STEP](mac-mini-studio-house/cad/storage-mini-housing-body.stp) · [SSD 盖板 STEP](mac-mini-studio-house/cad/storage-mini-ssd-cover.stp) |
 | 386H 主板 | [mainboard](mainboard/) | [机械排布 KiCad PCB](mainboard/PD6-386H-host-mechanical.kicad_pcb) · [六盘 E1.S 接口原理图](mainboard/PD6-386H-Storage-Media.kicad_sch) |
 | 制冷供电底座 | [cooling-dock](cooling-dock/) | [底座结构与风道](cooling-dock/README.md) |
 
@@ -13,4 +13,10 @@
 
 主机采用 Core Ultra 9 386H、96 GB 板载目标、两层六盘 E1.S、两块 2 mm 均热板和 19 mm 电池舱。USB-C PD EPR 额定 48 V / 5 A。底座为底部进风、单侧排风，200 W 制冷是设计目标。
 
-整机 STEP 是当前结构校核装配，包含器件包络。KiCad 机械排布尚未布线。整板、真实接口与台架验证完成后再进入生产。
+## 主机目录
+- [整机装配与安装验配](host-assembly/cad/assemblies/)
+- [可单独打开的零件](host-assembly/cad/parts/)
+- [生成源码](host-assembly/source/) · [校核报告与文件摘要](host-assembly/reports/)
+- [当前壳体零件](mac-mini-studio-house/cad/) · [外轮廓参考](mac-mini-studio-house/reference/)
+
+当前 STEP 是机械校核版，不是生产版。SSD 母座的电源、边带与高速信号接入主板仍待定型；[接口与布线限制](host-assembly/E1S-CONNECTION.md)。

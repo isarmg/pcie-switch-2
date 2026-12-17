@@ -1,0 +1,27 @@
+{
+  "classification": "spatial reserves only; not connected or approved for manufacture",
+  "nominal_vertical_corridor_cross_section_mm": [
+    0.8,
+    7
+  ],
+  "existing_assembly_solids_checked_per_route": 50,
+  "route_count": 6,
+  "landing_nudge_overlap_mm3": [
+    0.25359,
+    0.2555,
+    0.25359,
+    0.25359,
+    0.2555,
+    0.25359
+  ],
+  "connector_nudge_overlap_mm3": [
+    0.056,
+    0.056,
+    0.056,
+    0.056,
+    0.056,
+    0.056
+  ],
+  "rounded_bend_and_strain_relief_validated": false,
+  "high_speed_and_electrical_validated": false
+}

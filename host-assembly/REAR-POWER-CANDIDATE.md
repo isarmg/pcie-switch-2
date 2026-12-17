@@ -6,7 +6,7 @@
 
 ## 不能直接装入当前壳口
 
-[Molex 图号 2286580001 Rev B1 第 1 页](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/228/228658/2286580001_sd.pdf#page=1)给出中心高 5.04 ±0.25 mm，配合口长边 8.34 mm（+0.06/−0.02）。将图纸的 PCB 顶面作为基准，与当前 [J2 固定开口](rear-usbc-check.json)正视截面叠算：
+[Molex 图号 2286580001 Rev B1 第 1 页](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/228/228658/2286580001_sd.pdf#page=1)给出中心高 5.04 ±0.25 mm，配合口长边 8.34 mm（+0.06/−0.02）。将图纸的 PCB 顶面作为基准，与当前 [J2 固定开口](reports/rear-usbc-check.json)正视截面叠算：
 
 | 比较项 | 结果 |
 |---|---:|
@@ -18,4 +18,4 @@
 
 这是沿插接轴投影的**必要条件**，未计机壳公差、长边的圆角、插头外壳、焊接后倾斜或实际插入行程；连最有利的标注公差也过不了这一条件。若只算对中，PCB 上表面需抬到 Z 20.36 mm，但这不是推荐修改：不应为单一候选打破另一端口共基准或原层间间距。仍按现行 **6.8 mm 中心高、76.2 mm 双口间距、竖装且直接焊在系统 PCB** 继续筛件。本轮未改 CAD、焊盘、外壳或电路。
 
-复算：`python -B qualify_rear_power_port.py`；`python -B -m unittest -v test_qualify_rear_power_port`。结果见 [审计 JSON](rear-power-molex-228658-audit.json)。
+复算：`python -B qualify_rear_power_port.py`；`python -B -m unittest -v test_qualify_rear_power_port`。结果见 [审计 JSON](reports/rear-power-molex-228658-audit.json)。

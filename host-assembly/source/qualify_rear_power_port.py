@@ -37,4 +37,4 @@ def check(current):
     return {k:round(v,3) if isinstance(v,float) else [round(n,3) for n in v] if isinstance(v,list) else v for k,v in result.items()}
 
 if __name__=='__main__':
-    print(json.dumps(check(json.loads(Path(__file__).with_name('rear-usbc-check.json').read_text())),indent=2))
+    print(json.dumps(check(json.loads((Path(__file__).resolve().parents[1] / "reports" / 'rear-usbc-check.json').read_text())),indent=2))

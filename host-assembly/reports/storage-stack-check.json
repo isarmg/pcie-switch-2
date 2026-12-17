@@ -1,0 +1,25 @@
+{
+  "drive_reference": "Micron 7450 PRO E1.S 5.9 mm; Gen4 reference geometry, not a selected Gen5 drive",
+  "pcb_mm": 1.57,
+  "full_ssd_reference_mm": 5.77,
+  "bay_mm": 6,
+  "component_footprints_per_drive": [
+    8,
+    10
+  ],
+  "component_height_basis": "conservative 2.10 mm per side; no manufacturer package heights",
+  "both_step_reopened_solid_counts": [
+    50,
+    50
+  ],
+  "disk_and_middle_chamber_collision_tests": [
+    25,
+    25
+  ],
+  "inter_vapor_chamber_copper_blocks_integrated_into_middle": 2,
+  "middle_copper_subassembly_solid_count": 1,
+  "separate_lower_vapor_chamber": true,
+  "storage_socket_and_mainboard_links_designed": false,
+  "step_top_level_subassemblies": 7,
+  "grouped_upright_and_ssd_down_reopened_geometry_equal": true
+}

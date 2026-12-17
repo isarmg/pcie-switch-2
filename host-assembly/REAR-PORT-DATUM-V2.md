@@ -19,4 +19,4 @@
 
 **未批准母座。** 保留两孔和支架。后续须有姿态正确的竖向、板边下沉结构，使端口中心位于板顶下约 1.4 mm，而且不得占用上述支架区；J1、J2 分别核对 USB4/TB4 与 EPR 电气。无合格资料不能定 PCB 焊盘。未做整机插拔、温升或高速电气试验。
 
-复算：`python -B rear_port_datum_v2.py --cad`（CadQuery；使用当前总成 JSON 及支架定义）。四项断言与两侧实体截面已通过，见 [审计值](rear-port-datum-v2.json)。
+复算：`python -B rear_port_datum_v2.py --cad`（CadQuery；使用当前总成 JSON 及支架定义）。四项断言与两侧实体截面已通过，见 [审计值](reports/rear-port-datum-v2.json)。

@@ -80,7 +80,7 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--cad",action="store_true")
     a=p.parse_args()
-    report=json.loads(Path(__file__).with_name("pd6-dual-vapor-chambers.json").read_text())
+    report=json.loads((Path(__file__).resolve().parents[1] / "reports" / "pd6-dual-vapor-chambers.json").read_text())
     out=screen(report)
     selftest(out)
     if a.cad: out["carrier_axial_probe"]=cad()
