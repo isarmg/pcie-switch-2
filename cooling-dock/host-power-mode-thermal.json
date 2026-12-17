@@ -1,0 +1,486 @@
+{
+  "loads": {
+    "external_30W_cpu_noloadcharge": {
+      "cpu": 30,
+      "ssd": 25,
+      "board": 15,
+      "eff": 0.95,
+      "store": 0,
+      "batt": 0.25
+    },
+    "external_208W_SYS_guard": {
+      "cpu": 30,
+      "ssd": 25,
+      "board": 17.85,
+      "eff": 0.95,
+      "store": 0,
+      "batt": 0.25
+    },
+    "battery_100W_SYS_no_dock": {
+      "cpu": 30,
+      "ssd": 8.333333333333334,
+      "board": 15,
+      "eff": 0.95,
+      "store": 0,
+      "batt": 2,
+      "dockCapW": 0,
+      "additionalPcbW": 11.111111111111116
+    },
+    "battery_70W_SYS_no_dock": {
+      "cpu": 14.5,
+      "ssd": 0,
+      "lowerSSD_W": 22,
+      "upperSSD_W": 15,
+      "board": 15,
+      "eff": 0.95,
+      "store": 0,
+      "batt": 1,
+      "dockCapW": 0,
+      "additionalPcbW": 7.777777777777781
+    },
+    "battery_70W_SYS_powered_dock": {
+      "cpu": 14.5,
+      "ssd": 0,
+      "lowerSSD_W": 22,
+      "upperSSD_W": 15,
+      "board": 15,
+      "eff": 0.95,
+      "store": 0,
+      "batt": 1,
+      "additionalPcbW": 7.777777777777781
+    }
+  },
+  "results": {
+    "external_30W_cpu_noloadcharge": {
+      "weak": [
+        {
+          "rh": 55,
+          "sysW": 205.26315789473682,
+          "heatW": 205.51315789473682,
+          "dockW": 181.6942449110129,
+          "coldC": 28,
+          "residualW": 8.526512829121202e-14,
+          "batteryAverageC": 53.141204747654115,
+          "lowerSSDAverageC": 117.1900671087637,
+          "upperSSDAverageC": 54.50275782443462,
+          "cpuHeatSourcePlaceholderC": 111.57186543067102,
+          "pcbAndRamEquivalentBlockC": 82.45469860077546
+        },
+        {
+          "rh": 75,
+          "sysW": 205.26315789473682,
+          "heatW": 205.51315789473682,
+          "dockW": 179.45208602726916,
+          "coldC": 32.90066033642727,
+          "residualW": 1.1368683772161603e-13,
+          "batteryAverageC": 54.30883051480646,
+          "lowerSSDAverageC": 121.43527971299257,
+          "upperSSDAverageC": 59.17920227248752,
+          "cpuHeatSourcePlaceholderC": 115.74668926243535,
+          "pcbAndRamEquivalentBlockC": 85.62396854018894
+        }
+      ],
+      "nominal": [
+        {
+          "rh": 55,
+          "sysW": 205.26315789473682,
+          "heatW": 205.51315789473682,
+          "dockW": 194.7370305523097,
+          "coldC": 28,
+          "residualW": 3.694822225952521e-13,
+          "batteryAverageC": 38.901919794300426,
+          "lowerSSDAverageC": 70.37041740120388,
+          "upperSSDAverageC": 46.07018486094882,
+          "cpuHeatSourcePlaceholderC": 71.25936748274059,
+          "pcbAndRamEquivalentBlockC": 62.086512669503314
+        },
+        {
+          "rh": 75,
+          "sysW": 205.26315789473682,
+          "heatW": 205.51315789473682,
+          "dockW": 192.35587508400414,
+          "coldC": 32.90066033642727,
+          "residualW": 3.694822225952521e-13,
+          "batteryAverageC": 39.387285693975095,
+          "lowerSSDAverageC": 74.97411908365031,
+          "upperSSDAverageC": 50.851787423960815,
+          "cpuHeatSourcePlaceholderC": 75.83635038598402,
+          "pcbAndRamEquivalentBlockC": 65.9001018812329
+        }
+      ],
+      "strong": [
+        {
+          "rh": 55,
+          "sysW": 205.26315789473682,
+          "heatW": 205.51315789473682,
+          "dockW": 200,
+          "coldC": 28,
+          "residualW": 0,
+          "batteryAverageC": 36.14394454030135,
+          "lowerSSDAverageC": 54.94669603591876,
+          "upperSSDAverageC": 42.94092422960202,
+          "cpuHeatSourcePlaceholderC": 57.70795024210545,
+          "pcbAndRamEquivalentBlockC": 50.484946265725604
+        },
+        {
+          "rh": 75,
+          "sysW": 205.26315789473682,
+          "heatW": 205.51315789473682,
+          "dockW": 198.02866022356847,
+          "coldC": 32.90066033642727,
+          "residualW": 1.9895196601282805e-13,
+          "batteryAverageC": 36.3267538131736,
+          "lowerSSDAverageC": 58.808981179807766,
+          "upperSSDAverageC": 46.89195539043399,
+          "cpuHeatSourcePlaceholderC": 61.56260972012551,
+          "pcbAndRamEquivalentBlockC": 53.95832245029843
+        }
+      ]
+    },
+    "external_208W_SYS_guard": {
+      "weak": [
+        {
+          "rh": 55,
+          "sysW": 208.26315789473682,
+          "heatW": 208.51315789473682,
+          "dockW": 183.6343528078136,
+          "coldC": 28,
+          "residualW": 5.684341886080802e-14,
+          "batteryAverageC": 54.518371903095385,
+          "lowerSSDAverageC": 117.57127942810365,
+          "upperSSDAverageC": 54.69676861411469,
+          "cpuHeatSourcePlaceholderC": 112.17268232681474,
+          "pcbAndRamEquivalentBlockC": 86.19272373697318
+        },
+        {
+          "rh": 75,
+          "sysW": 208.26315789473682,
+          "heatW": 208.51315789473682,
+          "dockW": 181.39219392406994,
+          "coldC": 32.90066033642727,
+          "residualW": 2.842170943040401e-14,
+          "batteryAverageC": 55.68599767024772,
+          "lowerSSDAverageC": 121.81649203233253,
+          "upperSSDAverageC": 59.3732130621676,
+          "cpuHeatSourcePlaceholderC": 116.34750615857908,
+          "pcbAndRamEquivalentBlockC": 89.36199367638665
+        }
+      ],
+      "nominal": [
+        {
+          "rh": 55,
+          "sysW": 208.26315789473682,
+          "heatW": 208.51315789473682,
+          "dockW": 197.07156648212063,
+          "coldC": 28,
+          "residualW": 3.694822225952521e-13,
+          "batteryAverageC": 39.24209894422045,
+          "lowerSSDAverageC": 70.54857568651893,
+          "upperSSDAverageC": 46.18691165743937,
+          "cpuHeatSourcePlaceholderC": 71.52188685621212,
+          "pcbAndRamEquivalentBlockC": 64.75934884744642
+        },
+        {
+          "rh": 75,
+          "sysW": 208.26315789473682,
+          "heatW": 208.51315789473682,
+          "dockW": 194.69041101381507,
+          "coldC": 32.90066033642727,
+          "residualW": 3.694822225952521e-13,
+          "batteryAverageC": 39.72746484389513,
+          "lowerSSDAverageC": 75.15227736896536,
+          "upperSSDAverageC": 50.96851422045136,
+          "cpuHeatSourcePlaceholderC": 76.09886975945554,
+          "pcbAndRamEquivalentBlockC": 68.572938059176
+        }
+      ],
+      "strong": [
+        {
+          "rh": 55,
+          "sysW": 208.26315789473682,
+          "heatW": 208.51315789473682,
+          "dockW": 200,
+          "coldC": 28,
+          "residualW": 0,
+          "batteryAverageC": 36.47910644151361,
+          "lowerSSDAverageC": 60.14221903775459,
+          "upperSSDAverageC": 48.22673476226515,
+          "cpuHeatSourcePlaceholderC": 62.92646448161181,
+          "pcbAndRamEquivalentBlockC": 56.85302238875861
+        },
+        {
+          "rh": 75,
+          "sysW": 208.26315789473682,
+          "heatW": 208.51315789473682,
+          "dockW": 200,
+          "coldC": 32.90066033642727,
+          "residualW": 0,
+          "batteryAverageC": 36.47910644151361,
+          "lowerSSDAverageC": 60.14221903775459,
+          "upperSSDAverageC": 48.22673476226515,
+          "cpuHeatSourcePlaceholderC": 62.92646448161181,
+          "pcbAndRamEquivalentBlockC": 56.85302238875861
+        }
+      ]
+    },
+    "battery_100W_SYS_no_dock": {
+      "weak": [
+        {
+          "rh": 55,
+          "sysW": 100,
+          "heatW": 113.11111111111111,
+          "dockW": 0,
+          "coldC": 28,
+          "residualW": -8.526512829121202e-14,
+          "batteryAverageC": 106.59834257534756,
+          "lowerSSDAverageC": 250.7790219264126,
+          "upperSSDAverageC": 238.12972664164215,
+          "cpuHeatSourcePlaceholderC": 260.67231185270595,
+          "pcbAndRamEquivalentBlockC": 215.05264413308618
+        },
+        {
+          "rh": 75,
+          "sysW": 100,
+          "heatW": 113.11111111111111,
+          "dockW": 0,
+          "coldC": 32.90066033642727,
+          "residualW": -8.526512829121202e-14,
+          "batteryAverageC": 106.59834257534756,
+          "lowerSSDAverageC": 250.7790219264126,
+          "upperSSDAverageC": 238.12972664164215,
+          "cpuHeatSourcePlaceholderC": 260.67231185270595,
+          "pcbAndRamEquivalentBlockC": 215.05264413308618
+        }
+      ],
+      "nominal": [
+        {
+          "rh": 55,
+          "sysW": 100,
+          "heatW": 113.11111111111111,
+          "dockW": 0,
+          "coldC": 28,
+          "residualW": 3.410605131648481e-13,
+          "batteryAverageC": 63.28556163533153,
+          "lowerSSDAverageC": 248.83874931485173,
+          "upperSSDAverageC": 244.21445496003622,
+          "cpuHeatSourcePlaceholderC": 257.3774029931413,
+          "pcbAndRamEquivalentBlockC": 228.67226999189057
+        },
+        {
+          "rh": 75,
+          "sysW": 100,
+          "heatW": 113.11111111111111,
+          "dockW": 0,
+          "coldC": 32.90066033642727,
+          "residualW": 3.410605131648481e-13,
+          "batteryAverageC": 63.28556163533153,
+          "lowerSSDAverageC": 248.83874931485173,
+          "upperSSDAverageC": 244.21445496003622,
+          "cpuHeatSourcePlaceholderC": 257.3774029931413,
+          "pcbAndRamEquivalentBlockC": 228.67226999189057
+        }
+      ],
+      "strong": [
+        {
+          "rh": 55,
+          "sysW": 100,
+          "heatW": 113.11111111111111,
+          "dockW": 0,
+          "coldC": 28,
+          "residualW": -1.7053025658242404e-13,
+          "batteryAverageC": 48.4627546171541,
+          "lowerSSDAverageC": 252.32945250330167,
+          "upperSSDAverageC": 250.52593409638652,
+          "cpuHeatSourcePlaceholderC": 259.8539348466025,
+          "pcbAndRamEquivalentBlockC": 240.7923377259279
+        },
+        {
+          "rh": 75,
+          "sysW": 100,
+          "heatW": 113.11111111111111,
+          "dockW": 0,
+          "coldC": 32.90066033642727,
+          "residualW": -1.7053025658242404e-13,
+          "batteryAverageC": 48.4627546171541,
+          "lowerSSDAverageC": 252.32945250330167,
+          "upperSSDAverageC": 250.52593409638652,
+          "cpuHeatSourcePlaceholderC": 259.8539348466025,
+          "pcbAndRamEquivalentBlockC": 240.7923377259279
+        }
+      ]
+    },
+    "battery_70W_SYS_no_dock": {
+      "weak": [
+        {
+          "rh": 55,
+          "sysW": 70,
+          "heatW": 78.77777777777777,
+          "dockW": 0,
+          "coldC": 28,
+          "residualW": -7.105427357601002e-14,
+          "batteryAverageC": 85.10574357640235,
+          "lowerSSDAverageC": 184.72263193219135,
+          "upperSSDAverageC": 174.26855062063657,
+          "cpuHeatSourcePlaceholderC": 186.17980362464905,
+          "pcbAndRamEquivalentBlockC": 163.8584468502349
+        },
+        {
+          "rh": 75,
+          "sysW": 70,
+          "heatW": 78.77777777777777,
+          "dockW": 0,
+          "coldC": 32.90066033642727,
+          "residualW": -7.105427357601002e-14,
+          "batteryAverageC": 85.10574357640235,
+          "lowerSSDAverageC": 184.72263193219135,
+          "upperSSDAverageC": 174.26855062063657,
+          "cpuHeatSourcePlaceholderC": 186.17980362464905,
+          "pcbAndRamEquivalentBlockC": 163.8584468502349
+        }
+      ],
+      "nominal": [
+        {
+          "rh": 55,
+          "sysW": 70,
+          "heatW": 78.77777777777777,
+          "dockW": 0,
+          "coldC": 28,
+          "residualW": 2.7000623958883807e-13,
+          "batteryAverageC": 54.359119724437214,
+          "lowerSSDAverageC": 183.56756319660826,
+          "upperSSDAverageC": 179.48377702496666,
+          "cpuHeatSourcePlaceholderC": 186.06391734701623,
+          "pcbAndRamEquivalentBlockC": 172.82165497772093
+        },
+        {
+          "rh": 75,
+          "sysW": 70,
+          "heatW": 78.77777777777777,
+          "dockW": 0,
+          "coldC": 32.90066033642727,
+          "residualW": 2.7000623958883807e-13,
+          "batteryAverageC": 54.359119724437214,
+          "lowerSSDAverageC": 183.56756319660826,
+          "upperSSDAverageC": 179.48377702496666,
+          "cpuHeatSourcePlaceholderC": 186.06391734701623,
+          "pcbAndRamEquivalentBlockC": 172.82165497772093
+        }
+      ],
+      "strong": [
+        {
+          "rh": 55,
+          "sysW": 70,
+          "heatW": 78.77777777777777,
+          "dockW": 0,
+          "coldC": 28,
+          "residualW": -1.2789769243681803e-13,
+          "batteryAverageC": 43.981248625217965,
+          "lowerSSDAverageC": 186.40663874566118,
+          "upperSSDAverageC": 184.5781141426968,
+          "cpuHeatSourcePlaceholderC": 189.06758999477705,
+          "pcbAndRamEquivalentBlockC": 180.64372387914142
+        },
+        {
+          "rh": 75,
+          "sysW": 70,
+          "heatW": 78.77777777777777,
+          "dockW": 0,
+          "coldC": 32.90066033642727,
+          "residualW": -1.2789769243681803e-13,
+          "batteryAverageC": 43.981248625217965,
+          "lowerSSDAverageC": 186.40663874566118,
+          "upperSSDAverageC": 184.5781141426968,
+          "cpuHeatSourcePlaceholderC": 189.06758999477705,
+          "pcbAndRamEquivalentBlockC": 180.64372387914142
+        }
+      ]
+    },
+    "battery_70W_SYS_powered_dock": {
+      "weak": [
+        {
+          "rh": 55,
+          "sysW": 70,
+          "heatW": 78.77777777777777,
+          "dockW": 66.15851261992077,
+          "coldC": 28,
+          "residualW": 1.4210854715202004e-14,
+          "batteryAverageC": 50.65306289816593,
+          "lowerSSDAverageC": 59.460790013932105,
+          "upperSSDAverageC": 36.28251792865874,
+          "cpuHeatSourcePlaceholderC": 62.99489591705636,
+          "pcbAndRamEquivalentBlockC": 70.34402786645036
+        },
+        {
+          "rh": 75,
+          "sysW": 70,
+          "heatW": 78.77777777777777,
+          "dockW": 63.91635373617703,
+          "coldC": 32.90066033642727,
+          "residualW": 5.684341886080802e-14,
+          "batteryAverageC": 51.820688665318265,
+          "lowerSSDAverageC": 63.70600261816099,
+          "upperSSDAverageC": 40.95896237671164,
+          "cpuHeatSourcePlaceholderC": 67.16971974882067,
+          "pcbAndRamEquivalentBlockC": 73.51329780586384
+        }
+      ],
+      "nominal": [
+        {
+          "rh": 55,
+          "sysW": 70,
+          "heatW": 78.77777777777777,
+          "dockW": 72.79382921597808,
+          "coldC": 28,
+          "residualW": 1.9895196601282805e-13,
+          "batteryAverageC": 39.52109554732633,
+          "lowerSSDAverageC": 42.828716660145595,
+          "upperSSDAverageC": 33.30635812746557,
+          "cpuHeatSourcePlaceholderC": 46.141885284051845,
+          "pcbAndRamEquivalentBlockC": 56.237179300421175
+        },
+        {
+          "rh": 75,
+          "sysW": 70,
+          "heatW": 78.77777777777777,
+          "dockW": 70.41267374767244,
+          "coldC": 32.90066033642727,
+          "residualW": 2.7000623958883807e-13,
+          "batteryAverageC": 40.00646144700101,
+          "lowerSSDAverageC": 47.43241834259203,
+          "upperSSDAverageC": 38.08796069047756,
+          "cpuHeatSourcePlaceholderC": 50.7188681872953,
+          "pcbAndRamEquivalentBlockC": 60.05076851215075
+        }
+      ],
+      "strong": [
+        {
+          "rh": 55,
+          "sysW": 70,
+          "heatW": 78.77777777777777,
+          "dockW": 76.20564847998807,
+          "coldC": 28,
+          "residualW": 9.947598300641403e-14,
+          "batteryAverageC": 36.914430741289095,
+          "lowerSSDAverageC": 37.10313078444043,
+          "upperSSDAverageC": 31.843970908952038,
+          "cpuHeatSourcePlaceholderC": 40.058865723096915,
+          "pcbAndRamEquivalentBlockC": 46.37418408449282
+        },
+        {
+          "rh": 75,
+          "sysW": 70,
+          "heatW": 78.77777777777777,
+          "dockW": 73.7948647386807,
+          "coldC": 32.90066033642727,
+          "residualW": 1.2789769243681803e-13,
+          "batteryAverageC": 37.13799119903954,
+          "lowerSSDAverageC": 41.8263826259044,
+          "upperSSDAverageC": 36.675751709913385,
+          "cpuHeatSourcePlaceholderC": 44.772792012713715,
+          "pcbAndRamEquivalentBlockC": 50.62183278175125
+        }
+      ]
+    }
+  },
+  "assertions": 37
+}

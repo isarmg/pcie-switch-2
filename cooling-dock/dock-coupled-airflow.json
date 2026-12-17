@@ -1,0 +1,441 @@
+{
+  "assertions": 14,
+  "airCases": {
+    "baseline": {
+      "air": {
+        "profiles": {
+          "psu": "24v100",
+          "left": "24v100",
+          "right": "24v100"
+        },
+        "freeArea": 0.65,
+        "otherPa": {
+          "psu": 156,
+          "left": 151,
+          "right": 151
+        },
+        "commonPaAt83": 25
+      },
+      "heat": {
+        "uaAt60": 32,
+        "recirc": 0.05,
+        "ambient": 35,
+        "psuHeat": 55,
+        "coldW": 200
+      }
+    },
+    "shared_inlet_restriction": {
+      "air": {
+        "profiles": {
+          "psu": "24v100",
+          "left": "24v100",
+          "right": "24v100"
+        },
+        "freeArea": 0.65,
+        "otherPa": {
+          "psu": 156,
+          "left": 151,
+          "right": 151
+        },
+        "commonPaAt83": 70
+      },
+      "heat": {
+        "uaAt60": 32,
+        "recirc": 0.05,
+        "ambient": 35,
+        "psuHeat": 55,
+        "coldW": 200
+      }
+    },
+    "fine_grille_and_return": {
+      "air": {
+        "profiles": {
+          "psu": "24v100",
+          "left": "24v100",
+          "right": "24v100"
+        },
+        "freeArea": 0.45,
+        "otherPa": {
+          "psu": 156,
+          "left": 151,
+          "right": 151
+        },
+        "commonPaAt83": 25
+      },
+      "heat": {
+        "uaAt60": 32,
+        "recirc": 0.12,
+        "ambient": 35,
+        "psuHeat": 55,
+        "coldW": 200
+      }
+    },
+    "fan_supply_low": {
+      "air": {
+        "profiles": {
+          "psu": "21v6_100",
+          "left": "21v6_100",
+          "right": "21v6_100"
+        },
+        "freeArea": 0.65,
+        "otherPa": {
+          "psu": 156,
+          "left": 151,
+          "right": 151
+        },
+        "commonPaAt83": 25
+      },
+      "heat": {
+        "uaAt60": 32,
+        "recirc": 0.05,
+        "ambient": 35,
+        "psuHeat": 55,
+        "coldW": 200
+      }
+    },
+    "low_pwm": {
+      "air": {
+        "profiles": {
+          "psu": "24v60",
+          "left": "24v60",
+          "right": "24v60"
+        },
+        "freeArea": 0.65,
+        "otherPa": {
+          "psu": 156,
+          "left": 151,
+          "right": 151
+        },
+        "commonPaAt83": 25
+      },
+      "heat": {
+        "uaAt60": 32,
+        "recirc": 0.05,
+        "ambient": 35,
+        "psuHeat": 55,
+        "coldW": 200
+      }
+    },
+    "one_condenser_fan_isolated": {
+      "air": {
+        "profiles": {
+          "psu": "24v100",
+          "left": "24v100",
+          "right": "off_isolated"
+        },
+        "freeArea": 0.65,
+        "otherPa": {
+          "psu": 156,
+          "left": 151,
+          "right": 151
+        },
+        "commonPaAt83": 25
+      },
+      "heat": {
+        "uaAt60": 32,
+        "recirc": 0.05,
+        "ambient": 35,
+        "psuHeat": 55,
+        "coldW": 200
+      }
+    },
+    "higher_ambient": {
+      "air": {
+        "profiles": {
+          "psu": "24v100",
+          "left": "24v100",
+          "right": "24v100"
+        },
+        "freeArea": 0.65,
+        "otherPa": {
+          "psu": 156,
+          "left": 151,
+          "right": 151
+        },
+        "commonPaAt83": 25
+      },
+      "heat": {
+        "uaAt60": 32,
+        "recirc": 0.05,
+        "ambient": 40,
+        "psuHeat": 55,
+        "coldW": 200
+      }
+    }
+  },
+  "results": {
+    "baseline": {
+      "air": {
+        "flow": {
+          "psu": 26.43256849570416,
+          "left": 34.17979918741238,
+          "right": 34.17979918741238
+        },
+        "commonPa": 32.60834264773624,
+        "totalCFM": 94.79216687052892,
+        "condenserCFM": 68.35959837482476
+      },
+      "mid": {
+        "evapC": 1.4811565081491413,
+        "compressorW": 161.3865224903403,
+        "rejectW": 361.3865224903403,
+        "inlet": 35.42527857171125,
+        "eff": 0.6083127571855557,
+        "ua": 34.83143300465147,
+        "capability": 442.5059639435429,
+        "margin": 81.11944145320257
+      },
+      "eq": {
+        "state": "within_sampled_range",
+        "tc": 50.774102263041286,
+        "evapC": -0.0533376929430025,
+        "compressorW": 147.30058703912113,
+        "rejectW": 347.3005870391211,
+        "inlet": 35.41089182721702,
+        "eff": 0.6083127571855557,
+        "ua": 34.83143300465147,
+        "capability": 347.30058703911953,
+        "margin": -1.5916157281026244e-12
+      },
+      "thresholds": {
+        "psu": true,
+        "condenserAir": true,
+        "condenserHeatAt55": true
+      }
+    },
+    "shared_inlet_restriction": {
+      "air": {
+        "flow": {
+          "psu": 24.18517113801606,
+          "left": 31.87079036889891,
+          "right": 31.87079036889891
+        },
+        "commonPa": 78.55682373060841,
+        "totalCFM": 87.92675187581388,
+        "condenserCFM": 63.74158073779782
+      },
+      "mid": {
+        "evapC": 1.4811565081491413,
+        "compressorW": 161.3865224903403,
+        "rejectW": 361.3865224903403,
+        "inlet": 35.458484778251005,
+        "eff": 0.6173062950581187,
+        "ua": 33.2833095910058,
+        "capability": 418.0025024037164,
+        "margin": 56.615979913376066
+      },
+      "eq": {
+        "state": "within_sampled_range",
+        "tc": 51.83965692749713,
+        "evapC": 0.3255625797407542,
+        "compressorW": 150.65401336662785,
+        "rejectW": 350.65401336662785,
+        "inlet": 35.446667171772695,
+        "eff": 0.6173062950581187,
+        "ua": 33.2833095910058,
+        "capability": 350.6540133666262,
+        "margin": -1.6484591469634324e-12
+      },
+      "thresholds": {
+        "psu": true,
+        "condenserAir": true,
+        "condenserHeatAt55": true
+      }
+    },
+    "fine_grille_and_return": {
+      "air": {
+        "flow": {
+          "psu": 24.12707735347469,
+          "left": 32.32226904267751,
+          "right": 32.32226904267751
+        },
+        "commonPa": 28.597763491143354,
+        "totalCFM": 88.77161543882971,
+        "condenserCFM": 64.64453808535502
+      },
+      "mid": {
+        "evapC": 1.4811565081491413,
+        "compressorW": 161.3865224903403,
+        "rejectW": 361.3865224903403,
+        "inlet": 36.1765868857555,
+        "eff": 0.6154967543381338,
+        "ua": 33.58902204008237,
+        "capability": 407.1487339838637,
+        "margin": 45.76221149352335
+      },
+      "eq": {
+        "state": "within_sampled_range",
+        "tc": 52.455876402515045,
+        "evapC": 0.5471107967495012,
+        "compressorW": 152.65333975494724,
+        "rejectW": 352.65333975494724,
+        "inlet": 36.151909458119476,
+        "eff": 0.6154967543381338,
+        "ua": 33.58902204008237,
+        "capability": 352.65333975494843,
+        "margin": 1.1937117960769683e-12
+      },
+      "thresholds": {
+        "psu": true,
+        "condenserAir": true,
+        "condenserHeatAt55": true
+      }
+    },
+    "fan_supply_low": {
+      "air": {
+        "flow": {
+          "psu": 24.111063306456657,
+          "left": 31.485693885547438,
+          "right": 31.485693885547438
+        },
+        "commonPa": 27.519789830432757,
+        "totalCFM": 87.08245107755153,
+        "condenserCFM": 62.971387771094875
+      },
+      "mid": {
+        "evapC": 1.4811565081491413,
+        "compressorW": 161.3865224903403,
+        "rejectW": 361.3865224903403,
+        "inlet": 35.46292998000496,
+        "eff": 0.618870432710735,
+        "ua": 33.021347191495664,
+        "capability": 413.9039232569811,
+        "margin": 52.517400766640776
+      },
+      "eq": {
+        "state": "within_sampled_range",
+        "tc": 52.03255653410484,
+        "evapC": 0.39472260046329666,
+        "compressorW": 151.2751092367664,
+        "rejectW": 351.2751092367664,
+        "inlet": 35.45168831851384,
+        "eff": 0.618870432710735,
+        "ua": 33.021347191495664,
+        "capability": 351.27510923676556,
+        "margin": -8.526512829121202e-13
+      },
+      "thresholds": {
+        "psu": true,
+        "condenserAir": true,
+        "condenserHeatAt55": true
+      }
+    },
+    "low_pwm": {
+      "air": {
+        "flow": {
+          "psu": 18.56509088178113,
+          "left": 24.204540220239593,
+          "right": 24.204540220239593
+        },
+        "commonPa": 16.277905444561945,
+        "totalCFM": 66.97417132226032,
+        "condenserCFM": 48.40908044047919
+      },
+      "mid": {
+        "evapC": 1.4811565081491413,
+        "compressorW": 161.3865224903403,
+        "rejectW": 361.3865224903403,
+        "inlet": 35.60191976309999,
+        "eff": 0.6527190723221462,
+        "ua": 27.832621079446746,
+        "capability": 333.2030733785717,
+        "margin": -28.183449111768653
+      },
+      "eq": {
+        "state": "within_sampled_range",
+        "tc": 57.1087361466259,
+        "evapC": 2.279827888140477,
+        "compressorW": 169.23031047883927,
+        "rejectW": 369.2303104788393,
+        "inlet": 35.61325858112803,
+        "eff": 0.6527190723221462,
+        "ua": 27.832621079446746,
+        "capability": 369.23031047883944,
+        "margin": 1.7053025658242404e-13
+      },
+      "thresholds": {
+        "psu": false,
+        "condenserAir": false,
+        "condenserHeatAt55": false
+      }
+    },
+    "one_condenser_fan_isolated": {
+      "air": {
+        "flow": {
+          "psu": 27.288695674171706,
+          "left": 35.05847988729854,
+          "right": 0
+        },
+        "commonPa": 14.106438889870809,
+        "totalCFM": 62.347175561470245,
+        "condenserCFM": 35.05847988729854
+      },
+      "mid": {
+        "evapC": 1.4811565081491413,
+        "compressorW": 161.3865224903403,
+        "rejectW": 361.3865224903403,
+        "inlet": 35.6465902741074,
+        "eff": 0.6939690088534282,
+        "ua": 22.566653912281858,
+        "capability": 255.96922881286667,
+        "margin": -105.41729367747365
+      },
+      "eq": {
+        "state": "no_balance_to_60C"
+      },
+      "thresholds": {
+        "psu": true,
+        "condenserAir": false,
+        "condenserHeatAt55": false
+      }
+    },
+    "higher_ambient": {
+      "air": {
+        "flow": {
+          "psu": 26.43256849570416,
+          "left": 34.17979918741238,
+          "right": 34.17979918741238
+        },
+        "commonPa": 32.60834264773624,
+        "totalCFM": 94.79216687052892,
+        "condenserCFM": 68.35959837482476
+      },
+      "mid": {
+        "evapC": 1.4811565081491413,
+        "compressorW": 161.3865224903403,
+        "rejectW": 361.3865224903403,
+        "inlet": 40.42527857171125,
+        "eff": 0.6083127571855557,
+        "ua": 34.83143300465147,
+        "capability": 329.47601213435706,
+        "margin": -31.910510355983263
+      },
+      "eq": {
+        "state": "within_sampled_range",
+        "tc": 56.69490562717675,
+        "evapC": 2.1212922677130517,
+        "compressorW": 167.64649742570626,
+        "rejectW": 367.64649742570623,
+        "inlet": 40.43167223014078,
+        "eff": 0.6083127571855557,
+        "ua": 34.83143300465147,
+        "capability": 367.6464974257036,
+        "margin": -2.6147972675971687e-12
+      },
+      "thresholds": {
+        "psu": true,
+        "condenserAir": true,
+        "condenserHeatAt55": false
+      }
+    }
+  },
+  "hostPowerBoundary": {
+    "externalSysStressW": 208.27,
+    "coldPlateDesignW": 200,
+    "minimumOtherPathIfAllSysBecomesHeatW": 8.27,
+    "batterySysW": 100,
+    "dockAssumedPowered": false,
+    "nominalCpuHeatPlaceholderW": 30,
+    "ramAndOtherElectronicsIncludedInOtherDCW": 15
+  }
+}

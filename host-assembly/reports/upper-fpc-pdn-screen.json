@@ -1,0 +1,85 @@
+{
+  "25": {
+    "loadV": 11.130493,
+    "currentA": 2.246082,
+    "worstPinA": 1.123041,
+    "fpcOhmPerRail": 0.019995,
+    "loopOhm": 0.11999,
+    "totalPathHeatW": 0.605335,
+    "meetsVoltage": true,
+    "meetsNameplateContact": true
+  },
+  "model": "constant-power DC bound; 100us demand used as a static stress case, not a dynamic transient",
+  "tested": 11,
+  "assumption": {
+    "sourceV": 11.4,
+    "minV": 10.8,
+    "temp": 85,
+    "sourceBoardAndReturnOhm": 0.02,
+    "powerPinOhmMax": 0.03,
+    "pathCenterlineMm": 23.537174,
+    "pathModelMm": 35,
+    "throatTotalLengthMm": 1,
+    "throatWidthMm": 0.25
+  },
+  "37.5": {
+    "loadV": 10.990594,
+    "currentA": 3.412009,
+    "worstPinA": 1.706004,
+    "fpcOhmPerRail": 0.019995,
+    "loopOhm": 0.11999,
+    "totalPathHeatW": 1.396897,
+    "meetsVoltage": true,
+    "meetsNameplateContact": true
+  },
+  "thin18um07mm": {
+    "loadV": 10.674831,
+    "currentA": 3.512936,
+    "worstPinA": 1.756468,
+    "fpcOhmPerRail": 0.063214,
+    "loopOhm": 0.206428,
+    "totalPathHeatW": 2.547473,
+    "meetsVoltage": false,
+    "meetsNameplateContact": true
+  },
+  "oneContactEachPolarity": {
+    "loadV": 10.773498,
+    "currentA": 3.480764,
+    "worstPinA": 3.480764,
+    "fpcOhmPerRail": 0.019995,
+    "loopOhm": 0.17999,
+    "totalPathHeatW": 2.180705,
+    "meetsVoltage": false,
+    "meetsNameplateContact": false
+  },
+  "imbalanced": {
+    "loadV": 11.061006,
+    "currentA": 3.390288,
+    "worstPinA": 2.260192,
+    "fpcOhmPerRail": 0.019995,
+    "loopOhm": 0.09999,
+    "totalPathHeatW": 1.149288,
+    "meetsVoltage": true,
+    "meetsNameplateContact": true
+  },
+  "severeMismatch": {
+    "loadV": 11.140361,
+    "currentA": 3.366139,
+    "worstPinA": 2.885262,
+    "fpcOhmPerRail": 0.019995,
+    "loopOhm": 0.077133,
+    "totalPathHeatW": 0.873982,
+    "meetsVoltage": true,
+    "meetsNameplateContact": false
+  },
+  "worstSourceAtTerminalFloor": {
+    "loadV": 10.365922,
+    "currentA": 3.617623,
+    "worstPinA": 1.808812,
+    "fpcOhmPerRail": 0.019995,
+    "loopOhm": 0.11999,
+    "totalPathHeatW": 1.57033,
+    "meetsVoltage": false,
+    "meetsNameplateContact": true
+  }
+}

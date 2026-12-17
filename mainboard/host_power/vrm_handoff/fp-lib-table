@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "EvalHandoff") (type "KiCad") (uri "${KIPRJMOD}/EvalHandoff.pretty") (options "") (descr "Assembly handoff test pads")))

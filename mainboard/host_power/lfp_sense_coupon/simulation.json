@@ -1,0 +1,147 @@
+{
+  "model": "differential RC; no parasitics or monitor protection timing",
+  "cases": 17,
+  "nominal_t99_us": 92.1086,
+  "range_t99_us": [
+    82.0693,
+    102.332
+  ],
+  "results": [
+    {
+      "r_plus_ohm": 100,
+      "r_minus_ohm": 100,
+      "c_nF": 100.0,
+      "step_mV": 11.111111,
+      "t99_us": 92.1086,
+      "end_mV": 11.11058
+    },
+    {
+      "r_plus_ohm": 99,
+      "r_minus_ohm": 99,
+      "c_nF": 90.0,
+      "step_mV": 11.111111,
+      "t99_us": 82.0693,
+      "end_mV": 11.11095
+    },
+    {
+      "r_plus_ohm": 99,
+      "r_minus_ohm": 99,
+      "c_nF": 90.0,
+      "step_mV": -3.0,
+      "t99_us": 82.0693,
+      "end_mV": -2.999957
+    },
+    {
+      "r_plus_ohm": 99,
+      "r_minus_ohm": 99,
+      "c_nF": 110.0,
+      "step_mV": 11.111111,
+      "t99_us": 100.306,
+      "end_mV": 11.10991
+    },
+    {
+      "r_plus_ohm": 99,
+      "r_minus_ohm": 99,
+      "c_nF": 110.0,
+      "step_mV": -3.0,
+      "t99_us": 100.306,
+      "end_mV": -2.999676
+    },
+    {
+      "r_plus_ohm": 99,
+      "r_minus_ohm": 101,
+      "c_nF": 90.0,
+      "step_mV": 11.111111,
+      "t99_us": 82.8982,
+      "end_mV": 11.11093
+    },
+    {
+      "r_plus_ohm": 99,
+      "r_minus_ohm": 101,
+      "c_nF": 90.0,
+      "step_mV": -3.0,
+      "t99_us": 82.8982,
+      "end_mV": -2.999952
+    },
+    {
+      "r_plus_ohm": 99,
+      "r_minus_ohm": 101,
+      "c_nF": 110.0,
+      "step_mV": 11.111111,
+      "t99_us": 101.319,
+      "end_mV": 11.1098
+    },
+    {
+      "r_plus_ohm": 99,
+      "r_minus_ohm": 101,
+      "c_nF": 110.0,
+      "step_mV": -3.0,
+      "t99_us": 101.319,
+      "end_mV": -2.999646
+    },
+    {
+      "r_plus_ohm": 101,
+      "r_minus_ohm": 99,
+      "c_nF": 90.0,
+      "step_mV": 11.111111,
+      "t99_us": 82.8982,
+      "end_mV": 11.11093
+    },
+    {
+      "r_plus_ohm": 101,
+      "r_minus_ohm": 99,
+      "c_nF": 90.0,
+      "step_mV": -3.0,
+      "t99_us": 82.8982,
+      "end_mV": -2.999952
+    },
+    {
+      "r_plus_ohm": 101,
+      "r_minus_ohm": 99,
+      "c_nF": 110.0,
+      "step_mV": 11.111111,
+      "t99_us": 101.319,
+      "end_mV": 11.1098
+    },
+    {
+      "r_plus_ohm": 101,
+      "r_minus_ohm": 99,
+      "c_nF": 110.0,
+      "step_mV": -3.0,
+      "t99_us": 101.319,
+      "end_mV": -2.999646
+    },
+    {
+      "r_plus_ohm": 101,
+      "r_minus_ohm": 101,
+      "c_nF": 90.0,
+      "step_mV": 11.111111,
+      "t99_us": 83.7271,
+      "end_mV": 11.11091
+    },
+    {
+      "r_plus_ohm": 101,
+      "r_minus_ohm": 101,
+      "c_nF": 90.0,
+      "step_mV": -3.0,
+      "t99_us": 83.7271,
+      "end_mV": -2.999947
+    },
+    {
+      "r_plus_ohm": 101,
+      "r_minus_ohm": 101,
+      "c_nF": 110.0,
+      "step_mV": 11.111111,
+      "t99_us": 102.332,
+      "end_mV": 11.10968
+    },
+    {
+      "r_plus_ohm": 101,
+      "r_minus_ohm": 101,
+      "c_nF": 110.0,
+      "step_mV": -3.0,
+      "t99_us": 102.332,
+      "end_mV": -2.999612
+    }
+  ]
+}

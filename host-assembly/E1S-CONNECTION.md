@@ -17,10 +17,10 @@
 
 ## 下排直焊
 
-标准低座参考 [SNIA SFF-TA-1002](https://members.snia.org/document/dl/27231#page=35) 和 [Amphenol 4.05 mm 座高](https://www.amphenol-cs.com/product/me1005610201041.html)。较高的 Gen4 1C 直焊候选为 [Amphenol ME1005610211081](https://www.amphenol-cs.com/product/me1005610211081.html)，标称 7.05 mm；实际卡边中心、焊脚平面、压合深度与避让则以厂图为准。保留主板后置 USB-C 对位，不用转接板迁就下排。
+标准低座参考 [SNIA SFF-TA-1002](https://members.snia.org/document/dl/27231#page=35) 和 [Amphenol 4.05 mm 座高](https://www.amphenol-cs.com/product/me1005610201041.html)。较高的 Gen4 1C 直焊候选为 [Amphenol ME1005610211081](https://www.amphenol-cs.com/product/me1005610211081.html)。其 **7.05 mm 是壳体顶高，实际卡边中心是 5.045 mm**（[厂图尺寸和上排电源压降校核](E1S-IO-QUALIFICATION.md)）。保留主板后置 USB-C 对位，不用转接板迁就下排。
 
 先前六条全用扁平线束的研究不再作为现行接口结构。整机 STEP 现为上一次机械校核基线，未将本页空间研究冒称完整装配；待实际母座与软排线验证通过再替换。
 
 [下排直焊空间研究 STEP](cad/reference/lower-direct-solder-space-study.stp) · [校核](reports/lower-direct-fit-space.json) · [生成源码](source/lower_direct_fit_space.py)
 
-以 7.05 mm 暂代卡边中心做尺寸试算，下排盘下移 3.75 mm、向内移 1.60 mm，CPU 共用均热板下移 3.75 mm，并在厂商设计的外形中给三个母座留避让。三块 SSD 与现有外壳无干涉。两端母座的外形投影仍各有约 2.17 mm² 超出现有 PCB 圆角边界，不能凭总体尺寸断定焊脚是否落板；实际含针焊接位、插卡接触及 CPU 热接触尚未确认。此处是独立的空间研究，不在主装配中。均热板避空是厂商定制外形要求，不是对已封装均热板铣槽的做法。
+**下面是按 7.05 mm 暂代卡边中心的旧空间试算，已被厂图卡高推翻，不能用于布线出图。**旧试算中，下排盘下移 3.75 mm、向内移 1.60 mm，CPU 共用均热板下移 3.75 mm，并在厂商设计的外形中给三个母座留避让。三块 SSD 与现有外壳无干涉。两端母座的外形投影仍各有约 2.17 mm² 超出现有 PCB 圆角边界，不能凭总体尺寸断定焊脚是否落板；实际含针焊接位、插卡接触及 CPU 热接触尚未确认。此处是独立的空间研究，不在主装配中。均热板避空是厂商定制外形要求，不是对已封装均热板铣槽的做法。

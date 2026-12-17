@@ -1,0 +1,1 @@
+(footprint "Pad2.90" (version 20240108) (generator pcbnew) (layer "F.Cu") (attr smd exclude_from_bom exclude_from_pos_files) (pad "1" smd circle (at 0 0) (size 2.9 2.9) (layers "F.Cu" "F.Mask")))

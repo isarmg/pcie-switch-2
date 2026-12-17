@@ -2,6 +2,7 @@
 
 200 × 200 × 100 mm，底进右出，两个按钮、AC 输入、USB-C EPR 输出都在右侧。其他三个立面不开孔。
 
+- [风道联合模拟与主机电源档热工况](DOCK-HOST-COUPLED-SIM.md)
 - [右侧风扇厂家曲线和压力预算](RIGHT-DUCT-FAN-CURVE.md)
 - [右侧风道和占位](DOCK-RIGHT-SERVICE.md) · [可复算 STEP 源码](dock_right_service.py)
 - [200 W 冷凝器筛选与装壳验证](H28-CONDENSER-BUDGET.md)

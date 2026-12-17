@@ -25,6 +25,8 @@ const loads={
   fast_charge_hot_pack:{cpu:40,ssd:14,board:12,eff:.95,store:80,batt:6}
 };
 function solve(p,g,rh){
+  const cap=p.dockCapW??CAP;
+  if(!(cap>=0&&cap<=CAP))throw RangeError('dock heat limit');
   const n=names.length,K=Array.from({length:n},()=>Array(n).fill(0)),E=Array(n).fill(0),H=Array(n).fill(0);
   const idx=k=>names.indexOf(k), lid=idx('lid');
   function link(x,y,c){const i=idx(x),j=idx(y);K[i][i]+=c;K[j][j]+=c;K[i][j]-=c;K[j][i]-=c}
@@ -41,22 +43,23 @@ function solve(p,g,rh){
   E[idx('lid')]=.15;E[idx('pcb')]=.17;E[idx('battery')]=g.bat;
   E[idx('mid_vc')]=.17;
   for(let i=0;i<n;i++)K[i][i]+=E[i];
-  const rail=p.cpu+6*p.ssd+p.board, primaryLoss=rail*(1/p.eff-1);
+  const lower=p.lowerSSD_W??3*p.ssd, upper=p.upperSSD_W??3*p.ssd;
+  const rail=p.cpu+lower+upper+p.board, primaryLoss=rail*(1/p.eff-1);
   const chargerOutput=p.store>0?p.store+p.batt:0;
   const chargerLoss=chargerOutput*(1/.94-1);
-  H[idx('cpu')]=p.cpu;H[idx('lower_ssd')]=3*p.ssd;H[idx('upper_ssd')]=3*p.ssd;
-  H[idx('pcb')]=p.board+primaryLoss+chargerLoss;H[idx('battery')]=p.batt;
+  H[idx('cpu')]=p.cpu;H[idx('lower_ssd')]=lower;H[idx('upper_ssd')]=upper;
+  H[idx('pcb')]=p.board+primaryLoss+chargerLoss+(p.additionalPcbW??0);H[idx('battery')]=p.batt;
   const cold=Math.max(28,dew(AMB,rh)+3);
   const v=H.map((w,i)=>w+E[i]*AMB), tOff=gauss(K,v);
   let T=tOff,q=0,mode='off';
-  if(tOff[lid]>cold){
+  if(cap>0&&tOff[lid]>cold){
     const Kx=K.map(x=>[...x]),vx=[...v];Kx[lid][lid]+=g.dock;vx[lid]+=g.dock*cold;
     T=gauss(Kx,vx);q=g.dock*(T[lid]-cold);mode='linear';
-    if(q>CAP){q=CAP;mode='cap';v[lid]-=q;T=gauss(K,v)}
+    if(q>cap){q=cap;mode='cap';v[lid]-=q;T=gauss(K,v)}
   }
   const heat=H.reduce((a,b)=>a+b,0), ambient=E.reduce((a,g,i)=>a+g*(T[i]-AMB),0);
   const pd=rail+primaryLoss+chargerOutput+chargerLoss;
-  const balance=heat-ambient-q;if(!Number.isFinite(balance)||Math.abs(balance)>1e-7||q<0||q>CAP+1e-8)throw Error('thermal balance');
+  const balance=heat-ambient-q;if(!Number.isFinite(balance)||Math.abs(balance)>1e-7||q<0||q>cap+1e-8)throw Error('thermal balance');
   const allowableCharge=Math.max(0, Math.min(80,(PD-(rail+primaryLoss))*.94));
   const ts=Object.fromEntries(names.map((k,i)=>[k,T[i]]));
   return {ts,heat,pd,ambient,q,mode,cold,dew:dew(AMB,rh),balance,
@@ -97,4 +100,5 @@ function run(){
  return {ambient_C:AMB,cooling_cap_W:CAP,pd_rating_W:PD, screens_C:goals, loads, sets, rows};
 }
 
-console.log(JSON.stringify(run(), null, 2));
+if(require.main===module) console.log(JSON.stringify(run(), null, 2));
+module.exports={solve,sets};
