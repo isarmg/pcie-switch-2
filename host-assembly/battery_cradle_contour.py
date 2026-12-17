@@ -55,8 +55,8 @@ def save(shape,path,solids):
     assert back.isValid() and len(back.Solids())==solids,(path.name,len(back.Solids()),solids)
     assert abs(back.Volume()-shape.Volume())<.05,path.name
 
-def build(out):
-    out.mkdir(parents=True,exist_ok=True)
+def carrier_parts():
+    """Parts in host coordinates, with no joining features."""
     lmods,umods,boards,components=bms_parts()
     bms=check_bms_parts(lmods,umods,boards,components)
     bms["collar_check"]=check_bms_collar(lmods,umods)
@@ -84,6 +84,13 @@ def build(out):
         for axis,sgn,part in [(V(1,0,0),1,lo),(V(1,0,0),-1,lo),(V(0,1,0),1,lo),
                               (V(0,1,0),-1,lo),(V(0,0,1),1,hi),(V(0,0,1),-1,lo)]:
             assert board.translate(axis.multiply(sgn*.35)).intersect(part,tol=1e-7).Volume()>.03
+    return lo,hi,cells,boards,components,bms
+
+def build(out):
+    out.mkdir(parents=True,exist_ok=True)
+    lo,hi,cells,boards,components,bms=carrier_parts()
+    # Original wall and bottom are a fit reference only.
+    shell=prism(0,3-.20,ZH).cut(prism(WALL,3,ZH),tol=1e-7)
     cage=cq.Compound.makeCompound([lo,hi])
     fit=cq.Compound.makeCompound([shell,lo,hi,*cells,*boards,*components])
     save(cage,out/"battery-bracket-no-fasteners.step",2)

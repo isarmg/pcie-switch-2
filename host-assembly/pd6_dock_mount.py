@@ -2,6 +2,7 @@
 import argparse
 from decimal import Decimal as D
 from itertools import combinations
+import sys
 import json
 from pathlib import Path
 import cadquery as cq
@@ -31,7 +32,6 @@ PACK=[
 CORNER_RECTS=[(min(a*37.5,a*51.5),min(b*37.5,b*48.5),
                max(a*37.5,a*51.5),max(b*37.5,b*48.5))
               for a,b in [(-1,-1),(1,-1),(-1,1),(1,1)]]
-RIB_RELIEF_RAD=9.55
 COLD_FOOTPRINT=(110.,110.)
 PORT_X=(-38.1,38.1)
 PORT_Z=25.4
@@ -61,36 +61,16 @@ def run(out):
     bay=prism(4,L,H)
     bms=[block(b,L,L+8) for b in CORNER_RECTS]
     inside=prism(3,3,47.8)
-    keeps={}; cells={}; coords={}; bores=[]
+    keeps={}; cells={}; coords={}
     for name,x,y,o in PACK:
         xy=box_rect(x,y,o); k=block(xy,L,H); cell=cylinder(x,y,o,(L+H)/2)
         assert k.cut(bay,tol=1e-7).Volume()<EPS,(name,'outside G4 bay')
         assert cell.cut(k,tol=1e-7).Volume()<EPS
         coords[name]={'x_mm':x,'y_mm':y,'axis':o,'keep_out_xy_mm':xy}
         keeps[name]=k; cells[name]=cell
-        rad=RIB_RELIEF_RAD; z=(L+H)/2
-        v,axis=(cq.Vector(x-33,y,z),cq.Vector(1,0,0)) if o=='X' else (cq.Vector(x,y-33,z),cq.Vector(0,1,0))
-        bores.append(cq.Solid.makeCylinder(rad,66,v,axis))
     for aa,bb in combinations([*keeps.values(),*bms],2):
         assert aa.intersect(bb,tol=1e-7).Volume()<EPS
     assert all(card.cut(bay,tol=1e-7).Volume()<EPS for card in bms)
-    # Local print stock occupies valley space only. Retention beyond these relief
-    # pads, fasteners, surface finish and mounting tabs are not production geometry.
-    ribs=[]
-    for x in (-22,22):
-        for y in (-39.2,-19.6,0.,19.6,39.2):
-            blank=block((x-3,y-5,x+3,y+5),3.2,9.4)
-            ribs.append(blank.cut(*bores,tol=1e-7))
-    for x in (-38.5,38.5):
-        for y in (-21,21):
-            blank=block((x-3,y-3,x+3,y+3),3.2,9.4)
-            ribs.append(blank.cut(*bores,tol=1e-7))
-    assert len(ribs)==14 and all(r.isValid() and r.Volume()>1 for r in ribs)
-    isolators=[block((-29,y-.125,29,y+.125),10.0,19.5)
-               for y in (-39.2,-19.6,0.,19.6,39.2)]
-    assert all(s.cut(inside,tol=1e-7).Volume()<EPS for s in [*ribs,*isolators])
-    assert all(a.intersect(b,tol=1e-7).Volume()<EPS
-               for a,b in combinations([*ribs,*isolators,*cells.values(),*bms],2))
     shelf=prism(4,*Z['backside_copper'])
     assert all(shelf.intersect(s,tol=1e-7).Volume()<EPS for s in cells.values())
 
@@ -100,7 +80,7 @@ def run(out):
     shell=shell.cut(*openings,tol=1e-7)
     targets=[rear_slot(x,55.5,PORT_Z,9.,3.3,8.7) for x in PORT_X]
     def relief(s):return s.cut(*(rear_slot(x,54.9,PORT_Z,10.2,4.5,12.1) for x in PORT_X),tol=1e-7)
-    assert all(a.intersect(t,tol=1e-7).Volume()<EPS for a in [*keeps.values(),*bms,*ribs] for t in targets)
+    assert all(a.intersect(t,tol=1e-7).Volume()<EPS for a in [*keeps.values(),*bms] for t in targets)
     pcb=prism(4,*Z['PCB']); notched=relief(pcb)
     ports_conflict=[s.intersect(pcb,tol=1e-7).Volume() for s in targets]
     assert all(v>EPS for v in ports_conflict)
@@ -176,9 +156,54 @@ def run(out):
         assert center.translate((0,0,.01)).intersect(solid,tol=1e-7).Volume()>1
         assert shell.translate((0,0,-.01)).intersect(solid,tol=1e-7).Volume()>1
 
-    structural=[shell,notched,copper_back,copper,center,*collectors,*upper_fill,
-                *packs,*sockets,*cells.values(),*bms,*ribs,*isolators]
+    # Import here: the carrier uses the host's shared stack and cell coordinates.
+    # Avoid loading a second copy of the shared stack when launched as a script.
+    if __name__ == '__main__':
+        sys.modules.setdefault('pd6_dock_mount',sys.modules[__name__])
+    from battery_cradle_contour import carrier_parts
+    from host_placement import PLACED
+    lo,hi,carrier_cells,boards,component_gauges,bms_audit=carrier_parts()
+    assert len(carrier_cells)==8 and len(boards)==4
+    assert all(abs(c.Volume()-g.Volume())<EPS and c.intersect(g,tol=1e-7).Volume()>c.Volume()-EPS
+               for c,g in zip(cells.values(),carrier_cells)), 'battery coordinate drift'
+    core=[shell,notched,copper_back,copper,center,*collectors,*upper_fill,*packs,*sockets]
+    battery=[lo,hi,*carrier_cells,*boards,*component_gauges]
+    for i,v in enumerate(battery):
+        assert v.cut(inside,tol=1e-7).Volume()<EPS
+        for j,other in enumerate(core):
+            overlap=v.intersect(other,tol=1e-7).Volume()
+            assert overlap<EPS,('battery/core',i,j,round(overlap,5))
+    # Rear sockets are not selected or part of the STEP. Record collisions
+    # with the existing mated-envelope proxy instead of altering the carrier.
+    rear_clearance=[]
+    for name,x,target in zip(('left','right'),PORT_X,targets):
+        collisions=[]
+        for part_name,v in zip(('carrier_lower','carrier_upper',
+                                  *[name for name,*_ in PACK],
+                                  *[f'BMS{n}' for n in range(1,5)],
+                                  *[f'BMS{n}_components' for n in range(1,5)]),battery):
+            inter=target.intersect(v,tol=1e-7)
+            if inter.Volume()>EPS:
+                b=inter.BoundingBox()
+                collisions.append({'part':part_name,'overlap_mm3':round(inter.Volume(),3),
+                                   'overlap_Z_mm':[round(b.zmin,3),round(b.zmax,3)]})
+        rear_clearance.append({'port':name,'X_mm':x,'target_only_not_a_selected_connector':True,
+                               'pass':not collisions,'interference':collisions})
+    pcb_top=Z['PCB'][1]
+    packages={}
+    for ref,(_,_,(x,y,w,l,h),_) in PLACED.items():
+        p=block((x-w/2,y-l/2,x+w/2,y+l/2),pcb_top,pcb_top+h)
+        assert all(p.intersect(o,tol=1e-7).Volume()<EPS
+                   for o in [*core,*targets,*battery,*packages.values()]),(ref,'package collision')
+        footprint=block((x-w/2,y-l/2,x+w/2,y+l/2),pcb_top-.02,pcb_top-.01)
+        assert footprint.cut(notched,tol=1e-7).Volume()<EPS,(ref,'outside PCB/rear relief')
+        packages[ref]=p
+    structural=[s for part in [*core,*battery,*packages.values()] for s in part.Solids()]
     assert all(v.intersect(shell,tol=1e-7).Volume()<EPS for v in structural[1:])
+    up=export(cq.Compound.makeCompound(structural),out/'Storage-Mini-host.upright.study.step')
+    assert len(up.Solids())==len(structural)
+    assert abs(up.Volume()-sum(s.Volume() for s in structural))<.1
+    assert abs(up.BoundingBox().zlen-float(TOTAL))<1e-5
     shape=cq.Compound.makeCompound(structural)
     # Lid is the dock contact face. A rigid rotation mounts E1.S side downward.
     dock=shape.rotate((0,0,0),(0,1,0),180).translate((0,0,float(TOTAL)))
@@ -194,8 +219,17 @@ def run(out):
        'energy_Wh_sum_nominal':round(len(cells)*CELL_WH,1),'coordinates_mm':coords,
         'BMS_reserve_xy_mm':CORNER_RECTS,'BMS_Z_mm':[L,L+8],
        'nominal_side_gap_mid_row_mm':1.0, 'battery_height_free_total_mm':round(H-L-CELL_D,2),
-       'valley_rib_count':len(ribs),'cell_relief_radial_mm':round(RIB_RELIEF_RAD-CELL_D/2,2),
-       'intercell_insulation_count':len(isolators),'insulation_nominal_width_mm':.25,
+       'carrier_solids':2,'carrier_to_original_shell_min_nominal_radial_mm':0.4,
+       'carrier_to_backside_PET_nominal_mm':round(Z['battery_side_PET'][0]-hi.BoundingBox().zmax,3),
+       'BMS_board_gauges':len(boards),'BMS_board_six_direction_probes':bms_audit['six_direction_probes'],
+       'motherboard_package_envelope_count':len(packages),
+       'motherboard_package_top_clearance_to_CPU_chamber_mm':{
+           name:round(Z['SSD_CPU_copper'][0]-p.BoundingBox().zmax,3) for name,p in packages.items()},
+       'rear_USB_C_battery_interference':rear_clearance,
+       'physical_fit_of_real_protection_board_verified':False,
+       'cpu_contact_stack_verified':False,
+       'CPU_gap_note':'Geometric gap from pre-SMT package-height gauge to chamber; not compressed TIM thickness.',
+       'upright_STEP_solids':len(up.Solids()),
        'upper_SSD_component_face':'faces cold lid; mount-inverted in exported CAD',
        'lower_SSD_component_face':'faces middle copper; mount-inverted in exported CAD',
        'copper_capacitor_relief':'reserved, actual SSD component mapping unavailable',
@@ -215,7 +249,7 @@ def run(out):
        'dock_contact_nominal_mm':COLD_FOOTPRINT,
        'dock_contact_rotation':'Y 180deg then +50.8mm Z',
        'surface_gel':'not present; individual test windows pending isolation and temperature validation',
-       'retention_and_venting':'not validated; ribs only, no end locks or routing','external_height_unchanged':True,
+       'retention_and_venting':'geometric internal stops only; attachment and venting not validated','external_height_unchanged':True,
        'port_centers_X_mm':PORT_X,'port_center_Z_mm':PORT_Z,
        'port_center_relative_to_new_board_top_mm':round(PORT_Z-Z['PCB'][1],3),
        'new_board_top_mm':Z['PCB'][1],'old_board_top_mm':18.6,

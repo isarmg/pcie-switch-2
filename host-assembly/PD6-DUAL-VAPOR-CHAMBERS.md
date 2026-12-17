@@ -38,3 +38,15 @@ SSD bodies, side sockets and nominal side clearance open rather than trapping
 the cards or creating fragile sub-mm copper webs. Geometry asserts that
 both infills reach the cold lid and middle chamber at nonzero face area.
 Actual interface material, loading, flatness and retention remain open.
+
+## 整机装配核对
+
+以同一套 G4 坐标将[电池和保护板支架](BATTERY-CONTOUR-CRADLE.md)放入整机，取代旧版零散支撑和矩形保护板占位。保留原外壳，两片支架、八节 18650 和四块保护板尺寸样件均进入整机；不改用户自定的固定方式。386H、四个内存和三个电源/接口器件的封装包络按当前主板装配高度放入。在未选定真实保护板和 USB-C 插座前，尺寸样件不能当作最终零件。
+
+同一命令输出两个 STEP：`Storage-Mini-host.upright.study.step` 为维修正放视角，`Storage-Mini-host.study.step` 为 SSD 一侧向下、与制冷底座接触的视角。两者都从 STEP 重读验证，记录在 [装配检查](pd6-dual-vapor-chambers.json)。
+
+此项只检查几何。CPU 量规顶面到第一块均热板的距离是结构预算，尚无实物接触或热阻数据，不能当作导热垫厚度；压紧结构、CPU 热接触和温升还需验证。
+
+后置 USB‑C 的壳体开口保留原位；插座为未定型预留包络，不进入实体 STEP。若报告中的 `rear_USB_C_battery_interference` 显示相交，不能据此批准插座：下一步以真实料号和装配图重验下缘，不能把相交视为已由外壳开孔解决。
+
+本次两个端口各与上半支架相交 **18.534 mm³**，相交段为壳底基准 **Z20.9–23.8 mm**；未与八个电芯或保护板尺寸样件相交。CPU 封装顶面量规至均热板的名义距离为 **3.534 mm**。两份 STEP 各 51 个实体，原外壳和支架不改。
