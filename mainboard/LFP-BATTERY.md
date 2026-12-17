@@ -4,8 +4,10 @@
 
 | 参考电芯 | 4S2P 标称 | 单芯持续放电规格 | 用途 |
 |---|---:|---:|---|
-| [Lithium Werks APR18650m1B](https://lithiumwerks.com/products/lithium-ion-18650-cells/) | 13.2 V / 2.4 Ah / 31.68 Wh | 30 A | 首轮功率型样机参考 |
+| [Lithium Werks APR18650m1B](https://lithiumwerks.com/products/lithium-ion-18650-cells/) | 13.2 V / 2.4 Ah / 31.68 Wh | 30 A | 选定型号，原厂料号 300949-001 |
 | [Lithium Werks AER18650m2A2](https://lithiumwerks.com/products/lithium-ion-lfp-18650-energy-cell/) | 12.8 V / 3.6 Ah / 46.08 Wh | 5.4 A | 降载长续航备选，不混用 |
+
+选型优先放电余量和可追溯的安全资料，不按最高容量选。APR 的 [原厂安全资料](https://lithiumwerks.com/environmental-responsibility/certifications/)列有 UL 1642 和 IEC 62133 系列文件；公开的 [CB 证书](https://lithiumwerks.com/wp-content/uploads/2021/02/LW-18650-26650-IEC62133-Certification.pdf)载明 1.10 Ah，与现行目录典型 1.20 Ah 不是同一标示值。采购放行以原厂或授权渠道提供的料号/版本、批号及适用证书和报告为准。八节选同一批次的新电芯，由有资质的电池包厂配组。单芯安全资料不等于组包或整机通过；另检单芯短路隔离（含逐芯熔断方案）、相邻电芯热蔓延、机械挤压/绝缘失效和最差温升。
 
 八节达到 80 Wh 需要单芯约 3.0–3.125 Ah（3.3–3.2 V），上述已核对电芯不能达到。APR 外径最大 18.6 mm，长度最大 65.15 mm；19 mm 只剩直径方向 0.4 mm 名义空间，仍需实物验证包膜、绝缘、端接和装配公差，当前 STEP 未改动。
 
