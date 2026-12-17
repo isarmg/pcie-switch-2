@@ -1,0 +1,31 @@
+{
+  "outer_dimensions_mm": [
+    127,
+    127,
+    50.8
+  ],
+  "wall_floor_cover_thickness_mm": 2.0,
+  "joint_z_mm": 48.8,
+  "step": false,
+  "internal_positions_changed": false,
+  "shell_collision_boolean_checks": [
+    50,
+    50
+  ],
+  "battery_clearance": {
+    "upright": {
+      "carrier_pairs": 101,
+      "exact_boolean_checks": 35,
+      "maximum_overlap_mm3": 0.0,
+      "positive_overlap_mm3": {}
+    },
+    "ssd_down": {
+      "carrier_pairs": 101,
+      "exact_boolean_checks": 35,
+      "maximum_overlap_mm3": 0.0,
+      "positive_overlap_mm3": {}
+    }
+  },
+  "gap_copper_to_cover_mm": 1.0,
+  "pack_frame_radial_shell_clearance_mm": 1.4
+}
