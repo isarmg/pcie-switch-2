@@ -1,0 +1,20 @@
+{
+  "previous_upright": {
+    "carrier_pairs": 101,
+    "exact_boolean_checks": 35,
+    "maximum_overlap_mm3": 0.0,
+    "positive_overlap_mm3": {}
+  },
+  "new_upright_reopened": {
+    "carrier_pairs": 101,
+    "exact_boolean_checks": 35,
+    "maximum_overlap_mm3": 0.0,
+    "positive_overlap_mm3": {}
+  },
+  "new_ssd_down_reopened": {
+    "carrier_pairs": 101,
+    "exact_boolean_checks": 35,
+    "maximum_overlap_mm3": 0.0,
+    "positive_overlap_mm3": {}
+  }
+}

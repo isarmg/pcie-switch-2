@@ -28,4 +28,4 @@ python interior_detail.py /tmp/storage-mini-body/storage-mini-upright.stp --out 
 
 只保留现行主机与制冷底座；内部工程代号保留以兼容已复算的生成和 KiCad 文件。**当前不是制造发布版**：整板布局和布线、精确厂商资料、线束/接口、热测及电气安全台架待完成。
 
-- [两片短弧电池托架及验配 STEP](BATTERY-CONTOUR-CRADLE.md)：8 节 18650，每节两块 29° 圆弧，四角保护板共架。
+- [两片短弧电池托架及验配 STEP](BATTERY-CONTOUR-CRADLE.md)：8 节 18650，每节两片 29° 圆弧，沿轴向连续 60.2 mm，两端各留 2.5 mm，四角保护板共架。

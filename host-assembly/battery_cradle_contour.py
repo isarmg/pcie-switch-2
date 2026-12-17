@@ -16,7 +16,8 @@ MID=(ZL+ZH)/2.
 BASE,TOP=ZL+.20,ZH-.20
 V=cq.Vector
 ARC_DEG=(31.0,60.0)
-ARC_WIDTH=18.0
+END_OPEN=2.5
+ARC_WIDTH=CELL_L-2*END_OPEN
 ARC_OUTER=12.0
 
 def cell_slot(x,y,axis,length,width):
@@ -93,6 +94,17 @@ def carrier_parts():
         for name,pad in zip((name for name,*_ in PACK),pads):
             assert pad.isValid() and len(pad.Solids())==1 and pad.Volume()>10, name
             assert frame.intersect(pad,tol=1e-7).Volume()>1,('unanchored arc',name,upper)
+        for (name,x,y,axis),pad in zip(PACK,pads):
+            # A strip near the inner curve must survive across the entire axial span.
+            theta=math.radians(42 if upper else 222)
+            r=CELL_D/2+RADIAL+.2
+            transverse=r*math.cos(theta)
+            z=MID+r*math.sin(theta)
+            witness=cell_slot(x,y+transverse,axis,ARC_WIDTH-.02,.06) if axis=='X' else cell_slot(x+transverse,y,axis,ARC_WIDTH-.02,.06)
+            slice_box=block((-65,-65,65,65),z-.03,z+.03)
+            witness=witness.intersect(slice_box,tol=1e-7)
+            assert witness.Volume()>.1
+            assert witness.cut(pad,tol=1e-7).Volume()<EPS,('discontinuous bearing',name,upper)
         fused=union([frame,*pads])
         assert fused.isValid() and len(fused.Solids())==1
         return fused
@@ -128,7 +140,7 @@ def build(out):
     fit=cq.Compound.makeCompound([shell,lo,hi,*cells,*boards,*components])
     save(cage,out/"storage-mini-battery-holder.stp",2)
     save(fit,out/"storage-mini-battery-holder-fit.stp",len(fit.Solids()))
-    q={"arc_pads_per_cell":2,"arc_pads_total":16,"arc_angle_each_deg":ARC_DEG[1]-ARC_DEG[0],"axial_contact_band_mm":ARC_WIDTH,"carrier_span_mm":round(cage.BoundingBox().xlen,3),"height_mm":round(cage.BoundingBox().zlen,3),
+    q={"arc_pads_per_cell":2,"arc_pads_total":16,"arc_angle_each_deg":ARC_DEG[1]-ARC_DEG[0],"axial_contact_band_mm":ARC_WIDTH,"open_at_each_cell_end_mm":END_OPEN,"continuous_arc_witnesses":16,"carrier_span_mm":round(cage.BoundingBox().xlen,3),"height_mm":round(cage.BoundingBox().zlen,3),
        "battery_bay_mm":ZH-ZL,"housing_wall_mm":WALL,"nominal_radial_shell_gap_mm":round(OUTER-WALL,2),
        "cell_direction_checks":48,"integrated_BMS_direction_checks":24,"BMS":bms,
        "screw_holes":0,"snap_hooks":0,"housing_cutouts_added":0,
