@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="576" viewBox="0 0 970 576">
+  <rect width="970" height="576" fill="#f5f7fa"/>
+  <g font-family="system-ui, 'Microsoft Yahei', sans-serif">
+    <text x="42" y="51" fill="#102335" font-size="26" font-weight="700">上排 SSD · C 形软排线与按压子母座</text>
+    <text x="42" y="78" fill="#4a5d70" font-size="15">沿单个盘位剖开示意 · 横向局部放大 · 下排 SSD 仍直焊主板</text>
+    <rect x="714" y="108" width="37" height="364" fill="#c4cdd8"/>
+    <text x="762" y="139" fill="#41586f" font-size="16">壳体内壁</text>
+    <rect x="375" y="111" width="219" height="93" rx="4" fill="#cfe0f3" stroke="#6688b1" stroke-width="2"/>
+    <text x="394" y="147" fill="#102335" font-size="19">上排转接小板</text>
+    <rect x="594" y="147" width="43" height="34" fill="#efac62" stroke="#a46021" stroke-width="2"/>
+    <text x="383" y="254" fill="#6c421c" font-size="16">上端 BTB · 0.60 mm 对插高度</text>
+    <path d="M579 248 L614 183" stroke="#a46021" fill="none" stroke-width="1.6"/>
+    <path d="M640 148 L640 181 C640 228 682 234 682 277 L682 385 Q682 441 622 441 L519 441" fill="none" stroke="#218377" stroke-width="9" stroke-linecap="round"/>
+    <text x="757" y="286" fill="#236b64" font-size="18">C 形 FPC</text>
+    <path d="M746 292 L686 292" stroke="#218377" fill="none" stroke-width="1.6"/>
+    <text x="756" y="381" fill="#236b64" font-size="16">下弯 R1.65</text>
+    <path d="M741 386 L670 425" stroke="#218377" fill="none" stroke-width="1.6"/>
+    <rect x="492" y="445" width="97" height="24" fill="#efac62" stroke="#a46021" stroke-width="2"/>
+    <rect x="158" y="469" width="514" height="34" rx="3" fill="#b4d9b7" stroke="#519064" stroke-width="2"/>
+    <text x="191" y="492" fill="#1d4c2e" font-size="19">主板</text>
+    <text x="263" y="436" fill="#6c421c" font-size="16">下端 BTB · 0.60 mm 对插高度</text>
+    <path d="M466 432 L488 453" stroke="#a46021" fill="none" stroke-width="1.6"/>
+    <text x="42" y="548" fill="#4a5d70" font-size="15">子座在软板端，母座焊在两块刚板上。图示与 STEP 为机械包络，不是可投产的走线。</text>
+  </g>
+</svg>

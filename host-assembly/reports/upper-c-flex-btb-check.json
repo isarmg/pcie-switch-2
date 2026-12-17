@@ -1,0 +1,38 @@
+{
+  "btb_form": "press-mated board-to-FPC, plug on FPC, receptacle on PCB",
+  "dimensional_reference": "Hirose BK35 30 signal + 4 power, not qualified for PCIe",
+  "btb_nominal_lwd_mm": [
+    8.65,
+    2.2,
+    0.6
+  ],
+  "flex_study_thickness_width_mm": [
+    0.15,
+    7.0
+  ],
+  "flex_lower_arc_centerline_radius_mm": 1.65,
+  "fit_checked_against_solids": 50,
+  "positive_interferences": 0,
+  "contact_nudge_upper_pcb_lower_pcb_upper_fpc_lower_fpc_mm3": [
+    [
+      0.1903,
+      0.1903,
+      0.1903,
+      0.1903
+    ],
+    [
+      0.1903,
+      0.1903,
+      0.1903,
+      0.1903
+    ],
+    [
+      0.1903,
+      0.1903,
+      0.1903,
+      0.1903
+    ]
+  ],
+  "production_stackup_pinout_retention_signal_integrity_validated": false,
+  "lower_direct_solder_unchanged": true
+}

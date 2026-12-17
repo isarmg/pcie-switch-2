@@ -5,13 +5,15 @@
 | 位置 | 要求 | 当前结果 |
 |---|---|---|
 | 下排 3 盘 | 1C 母座直接焊在主板，不用转接板或排线 | 原卡边中心高出板顶 10.8 mm，普通 4.05 mm 直焊母座无法对位；高款母座与下盘独立做适配 |
-| 上排 3 盘 | 三个 1C 母座装在一块小板，软排线回主板 | 已校核一块 91 × 6.05 × 0.8 mm 的小板包络及三条 0.8 × 7 mm 走线空间；母座实际配合、软线弯折和端接未定版 |
+| 上排 3 盘 | 三个 1C 母座装在一块小板，软排线回主板 | 已校核一块 91 × 6.05 × 0.8 mm 的小板、三条 C 形软板路径及两端按压式 BTB 子母座包络；实际料号和电气未定版 |
 
-## 上排空间模型
+## 上排：C 形软排线与按压子母座
 
-[小板与三条软排线空间 STEP](cad/reference/upper-board-and-flex-space.stp) · [单独小板](cad/reference/upper-three-receptacle-board-space.stp) · [校核](reports/upper-board-flex-space.json) · [源文件](source/upper_daughterboard_space.py)
+[上排小板、子母座包络及 C 形软板 STEP](cad/reference/upper-c-flex-btb-space.stp) · [侧向示意](cad/reference/upper-c-flex-btb-section.svg) · [校核](reports/upper-c-flex-btb-check.json) · [生成源码](source/upper_btb_c_loop.py)
 
-逐件对照当期整机的 50 个实体；小板及三条预留通道无实体干涉，通道两端到达小板外表面和主板上表面。这是空间设计，不是已布线小板。实际小板轮廓还需复核三个母座挂脚、紧固与拔插力。垂直 SMT 1C 可核对 [Amphenol ME6G05610101011](https://www.amphenol-cs.com/product/me6g05610101011.html)，不以非官方外形冒充选定料号。软排线的 PCIe、盘供电、参考时钟、复位和边带必须回到同一主板；阻抗、屏蔽、弯折寿命与端接另验。
+软排线两端为子座，小板和主板各为母座，垂直于各自的板面按压扣合，不是翻盖 ZIF。机械尺寸参考 [Hirose BK35](https://www.hirose.com/en/product/series/BK35)：30 个信号触点、4 个电源触点、0.60 mm 对插高度；其产品页给出的传输能力不等于 Storage Mini 的整条 PCIe Gen5 通道已验证。主板端、上小板端各三个配对包络；两端软板展宽至 9 mm，中段 7 mm，厚 0.15 mm 仅作空间检查。下弯中心线半径 1.65 mm，出线先顺小板外侧下行，再转回主板。
+
+三条连续曲线、两端共六处配对和上层小板，对当期整机 50 个实体查相交均无实体重叠；通过微量方向探针复查两端对接面。软板针脚、电源电流、弯折半径与许用叠层、扣合后固定与维修空间仍需核定；不把厂商系列速率当作已通过 PCIe 测试。
 
 ## 下排直焊
 
