@@ -7,7 +7,7 @@
 两份均为机械校核装配，各 52 个实体。[SSD 裸板形与主板细化状态](INTERIOR-DETAIL.md)。装配树里可单独选中壳体和 SSD 盖板。后置 USB-C 母座为待定接口。
 
 - [壳体 STEP](../mac-mini-studio-house/storage-mini-housing-body.stp) · [SSD 侧盖板 STEP](../mac-mini-studio-house/storage-mini-ssd-cover.stp)
-- 侧壁、底面和独立 SSD 盖板统一为 2 mm。盖板与壳体端面对接，不留台阶，外表面齐平。SSD 模组上移 1 mm、电池模组下移 1 mm，主板上下各多 1 mm。上层铜件与平盖恢复名义接触；CPU 上方的导热连接、盘线束与盖板锁固待验证。[堆叠与几何校核](motherboard-headroom-check.json)
+- 侧壁、底面和独立 SSD 盖板统一为 2 mm。SSD 顶板沿 G4 外轮廓向内缩 2 mm，名义 123 × 123 × 2 mm。壳体四边伸到顶面，与顶板齐平，无台阶。[顶板几何校核](inset-cover-check.json)。SSD 模组上移 1 mm、电池模组下移 1 mm，主板上下各多 1 mm。上层铜件与平盖恢复名义接触；CPU 上方的导热连接、盘线束与盖板锁固待验证。[堆叠与几何校核](motherboard-headroom-check.json)
 
 当前基线：**Core Ultra 9 386H、板载 96 GB LPDDR5X 目标、单主板直连六块 E1.S**。[整机基线](../SYSTEM-DESIGN.md)以 30 W 为持续封装功耗目标、以 50 W 作工程验证，外壳 127 × 127 × 50.8 mm，侧壁和顶底厚 2 mm，G4 圆角不变。
 
@@ -26,7 +26,8 @@ python ssd_cover.py /tmp/storage-mini-baseline/Storage-Mini-host.upright.study.s
 python interior_detail.py /tmp/storage-mini-body/storage-mini-upright.stp --out /tmp/storage-mini-interior
 python battery_cradle_contour.py --out /tmp/storage-mini-holder
 python flat_housing.py /tmp/storage-mini-interior/storage-mini-upright.stp /tmp/storage-mini-holder/storage-mini-battery-holder-fit.stp --out /tmp/storage-mini-flat
-python motherboard_headroom.py /tmp/storage-mini-flat/storage-mini-upright.stp --out /tmp/storage-mini
+python motherboard_headroom.py /tmp/storage-mini-flat/storage-mini-upright.stp --out /tmp/storage-mini-restacked
+python inset_cover.py /tmp/storage-mini-restacked/storage-mini-upright.stp /tmp/storage-mini-restacked/storage-mini-battery-holder-fit.stp --out /tmp/storage-mini
 ```
 
 只保留现行主机与制冷底座；内部工程代号保留以兼容已复算的生成和 KiCad 文件。**当前不是制造发布版**：整板布局和布线、精确厂商资料、线束/接口、热测及电气安全台架待完成。

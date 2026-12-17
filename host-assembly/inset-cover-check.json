@@ -1,0 +1,20 @@
+{
+  "outer_mm": [
+    127,
+    127,
+    50.8
+  ],
+  "top_panel_mm": [
+    123,
+    123,
+    2
+  ],
+  "inset_per_side_mm": 2,
+  "step": false,
+  "top_surfaces_flush": true,
+  "nominal_lateral_fit_clearance_mm": 0,
+  "internal_parts_unchanged": 50,
+  "enclosure_pair_checks_upright": 52,
+  "enclosure_pair_checks_ssd_down": 52,
+  "copper_cover_contact_restored": true
+}
