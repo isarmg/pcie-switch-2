@@ -1,0 +1,160 @@
+{
+  "pcb_pad_overlay": {
+    "matched_original_pins": 34,
+    "nets": 10,
+    "bench_lands": 7
+  },
+  "copper_tracks": 82,
+  "vias": 15,
+  "outline_mm": [
+    28,
+    20
+  ],
+  "estimation_only": "Centre-line sheet resistance; equal electrical potentials at two same-package terminals, no pad/current crowding, copper temperature presumed, no package/contact/ground terms.",
+  "dc_path": [
+    {
+      "temperature_C": 20,
+      "assumed_finished_copper_um": 35,
+      "nets": {
+        "EPR_VBUS_AUTH": {
+          "copper_mOhm": 5.09629,
+          "branch_currents_A_at_4p8A": [
+            2.21948,
+            2.58052
+          ],
+          "copper_W_at_4p8A": 0.11742
+        },
+        "EPR_BUS_OUT": {
+          "copper_mOhm": 5.09629,
+          "branch_currents_A_at_4p8A": [
+            2.21948,
+            2.58052
+          ],
+          "copper_W_at_4p8A": 0.11742
+        }
+      },
+      "trace_only_total_drop_V_at_4p8_A": 0.04892,
+      "trace_only_total_W_at_4p8_A": 0.23484
+    },
+    {
+      "temperature_C": 20,
+      "assumed_finished_copper_um": 28,
+      "nets": {
+        "EPR_VBUS_AUTH": {
+          "copper_mOhm": 6.37036,
+          "branch_currents_A_at_4p8A": [
+            2.21948,
+            2.58052
+          ],
+          "copper_W_at_4p8A": 0.14677
+        },
+        "EPR_BUS_OUT": {
+          "copper_mOhm": 6.37036,
+          "branch_currents_A_at_4p8A": [
+            2.21948,
+            2.58052
+          ],
+          "copper_W_at_4p8A": 0.14677
+        }
+      },
+      "trace_only_total_drop_V_at_4p8_A": 0.06116,
+      "trace_only_total_W_at_4p8_A": 0.29355
+    },
+    {
+      "temperature_C": 70,
+      "assumed_finished_copper_um": 35,
+      "nets": {
+        "EPR_VBUS_AUTH": {
+          "copper_mOhm": 6.09771,
+          "branch_currents_A_at_4p8A": [
+            2.21948,
+            2.58052
+          ],
+          "copper_W_at_4p8A": 0.14049
+        },
+        "EPR_BUS_OUT": {
+          "copper_mOhm": 6.09771,
+          "branch_currents_A_at_4p8A": [
+            2.21948,
+            2.58052
+          ],
+          "copper_W_at_4p8A": 0.14049
+        }
+      },
+      "trace_only_total_drop_V_at_4p8_A": 0.05854,
+      "trace_only_total_W_at_4p8_A": 0.28098
+    },
+    {
+      "temperature_C": 70,
+      "assumed_finished_copper_um": 28,
+      "nets": {
+        "EPR_VBUS_AUTH": {
+          "copper_mOhm": 7.62214,
+          "branch_currents_A_at_4p8A": [
+            2.21948,
+            2.58052
+          ],
+          "copper_W_at_4p8A": 0.17561
+        },
+        "EPR_BUS_OUT": {
+          "copper_mOhm": 7.62214,
+          "branch_currents_A_at_4p8A": [
+            2.21948,
+            2.58052
+          ],
+          "copper_W_at_4p8A": 0.17561
+        }
+      },
+      "trace_only_total_drop_V_at_4p8_A": 0.07317,
+      "trace_only_total_W_at_4p8_A": 0.35123
+    },
+    {
+      "temperature_C": 100,
+      "assumed_finished_copper_um": 35,
+      "nets": {
+        "EPR_VBUS_AUTH": {
+          "copper_mOhm": 6.69857,
+          "branch_currents_A_at_4p8A": [
+            2.21948,
+            2.58052
+          ],
+          "copper_W_at_4p8A": 0.15433
+        },
+        "EPR_BUS_OUT": {
+          "copper_mOhm": 6.69857,
+          "branch_currents_A_at_4p8A": [
+            2.21948,
+            2.58052
+          ],
+          "copper_W_at_4p8A": 0.15433
+        }
+      },
+      "trace_only_total_drop_V_at_4p8_A": 0.06431,
+      "trace_only_total_W_at_4p8_A": 0.30867
+    },
+    {
+      "temperature_C": 100,
+      "assumed_finished_copper_um": 28,
+      "nets": {
+        "EPR_VBUS_AUTH": {
+          "copper_mOhm": 8.37321,
+          "branch_currents_A_at_4p8A": [
+            2.21948,
+            2.58052
+          ],
+          "copper_W_at_4p8A": 0.19292
+        },
+        "EPR_BUS_OUT": {
+          "copper_mOhm": 8.37321,
+          "branch_currents_A_at_4p8A": [
+            2.21948,
+            2.58052
+          ],
+          "copper_W_at_4p8A": 0.19292
+        }
+      },
+      "trace_only_total_drop_V_at_4p8_A": 0.08038,
+      "trace_only_total_W_at_4p8_A": 0.38584
+    }
+  ]
+}
