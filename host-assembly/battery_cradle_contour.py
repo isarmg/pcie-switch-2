@@ -66,8 +66,8 @@ def grid_rects():
     rect.extend(((-2.,57.8,2.,59.65),(-2.,-59.65,2.,-57.8)))
     return rect
 
-def section(lo,hi,cell_gaps,end_port,mods):
-    envelope=prism(OUTER,lo,hi)
+def section(lo,hi,cell_gaps,end_port,mods,outside_inset=OUTER):
+    envelope=prism(outside_inset,lo,hi)
     ring=envelope.cut(prism(INNER,lo,hi))
     rails=[block(rect,lo,hi).intersect(envelope,tol=1e-7) for rect in grid_rects()]
     cage=union([ring,*rails,*mods]).cut(*cell_gaps,*end_port,tol=1e-7).clean()
@@ -80,7 +80,7 @@ def save(shape,path,solids):
     assert back.isValid() and len(back.Solids())==solids,(path.name,len(back.Solids()),solids)
     assert abs(back.Volume()-shape.Volume())<.05,path.name
 
-def carrier_parts():
+def carrier_parts(outside_inset=OUTER, housing_wall=WALL):
     """Parts in host coordinates, with no joining features."""
     lmods,umods,boards,components=bms_parts()
     bms=check_bms_parts(lmods,umods,boards,components)
@@ -89,7 +89,7 @@ def carrier_parts():
     gaps=[cell_slot(x,y,a,CELL_L+2*AXIAL,CELL_D+2*RADIAL) for _,x,y,a in PACK]
     ports=[sleeve(x,y,a,PORT_R,CELL_L+8.0) for _,x,y,a in PACK]
     def mount_arc(frame,upper,z0,z1):
-        envelope=prism(OUTER,z0,z1)
+        envelope=prism(outside_inset,z0,z1)
         pads=[arc_pad(x,y,a,upper).intersect(envelope,tol=1e-7) for _,x,y,a in PACK]
         for name,pad in zip((name for name,*_ in PACK),pads):
             assert pad.isValid() and len(pad.Solids())==1 and pad.Volume()>10, name
@@ -108,13 +108,13 @@ def carrier_parts():
         fused=union([frame,*pads])
         assert fused.isValid() and len(fused.Solids())==1
         return fused
-    lo=mount_arc(section(BASE,MID,gaps,ports,lmods),False,BASE,MID)
-    hi=mount_arc(section(MID,TOP,gaps,ports,umods),True,MID,TOP)
+    lo=mount_arc(section(BASE,MID,gaps,ports,lmods,outside_inset),False,BASE,MID)
+    hi=mount_arc(section(MID,TOP,gaps,ports,umods,outside_inset),True,MID,TOP)
     # Original wall and original floor geometry shown only as a fit reference.
-    shell=prism(0,3-.20,ZH).cut(prism(WALL,3,ZH),tol=1e-7)
+    shell=prism(0,housing_wall-.20,ZH).cut(prism(housing_wall,housing_wall,ZH),tol=1e-7)
     assert shell.isValid() and len(shell.Solids())==1
     assert lo.intersect(hi,tol=1e-7).Volume()<EPS
-    envelope=prism(OUTER,ZL,ZH)
+    envelope=prism(outside_inset,ZL,ZH)
     for part in (lo,hi):
         assert part.cut(envelope,tol=1e-7).Volume()<EPS,"nominal G4 clearance"
         assert all(part.intersect(ob,tol=1e-7).Volume()<EPS for ob in [shell,*cells,*boards,*components])

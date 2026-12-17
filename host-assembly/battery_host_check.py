@@ -27,10 +27,10 @@ def read(path):
     return shape.Solids()
 
 
-def audit(parts):
+def audit(parts, carrier_span=120.2):
     assert len(parts)==52
     bounds=[s.BoundingBox() for s in parts]
-    assert all(abs(bounds[i].xlen-120.2)<TOL and abs(bounds[i].ylen-120.2)<TOL for i in CARRIERS)
+    assert all(abs(bounds[i].xlen-carrier_span)<TOL and abs(bounds[i].ylen-carrier_span)<TOL for i in CARRIERS)
     pairs={(min(i,j),max(i,j)) for i in CARRIERS for j in range(len(parts)) if j!=i}
     result={}
     for i,j in sorted(pairs):

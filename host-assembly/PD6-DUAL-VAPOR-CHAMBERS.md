@@ -1,6 +1,6 @@
 # Two separate 2 mm sealed vapor chambers, PD6 host candidate
 
-现行 2 mm 平盖未下沉，盖板至原上层铜件有 1.00 mm 间隙；下文的直接接触描述是原堆叠目标，不是当前模型的热接触实测。
+现行无台阶 2 mm 平盖与上移 1 mm 后的上层铜件名义接触；下文的温度数据不等同于实测接触热阻。CPU 上方净高增加 1 mm，导热连接不在本次几何验收范围内。
 
 The latest configuration substitutes two full layer parts, not heat pipes
 stacked on solid copper: one at service Z 31.6–33.6 mm (CPU/lower drive

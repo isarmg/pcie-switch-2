@@ -1,0 +1,49 @@
+{
+  "storage_z_change_mm": 1,
+  "battery_z_change_mm": -1,
+  "rear_usb_c_changed": false,
+  "pcb_datum_z_mm": [
+    25.2,
+    26.8
+  ],
+  "carrier_radial_shell_clearance_mm": 0.4,
+  "bottom_cell_keepout_z_mm": [
+    4,
+    23
+  ],
+  "arc_length_mm": 60.2,
+  "upright": {
+    "above_board_mm": 5.8,
+    "below_board_to_copper_mm": 1.1,
+    "copper_cover_nominal_contact_mm2": [
+      1185.12,
+      1185.12
+    ],
+    "exact_geometry_pair_checks": 98,
+    "battery": {
+      "carrier_pairs": 101,
+      "exact_boolean_checks": 35,
+      "maximum_overlap_mm3": 0.0,
+      "positive_overlap_mm3": {}
+    }
+  },
+  "ssd_down": {
+    "above_board_mm": 5.8,
+    "below_board_to_copper_mm": 1.1,
+    "copper_cover_nominal_contact_mm2": [
+      1185.12,
+      1185.12
+    ],
+    "exact_geometry_pair_checks": 98,
+    "battery": {
+      "carrier_pairs": 101,
+      "exact_boolean_checks": 35,
+      "maximum_overlap_mm3": 0.0,
+      "positive_overlap_mm3": {}
+    }
+  },
+  "pcb_top_clearance_gains_mm": 1,
+  "pcb_bottom_clearance_gains_mm": 1,
+  "below_board_clearance_includes_original_0.1_mm_insulation_reserve": true,
+  "cpu_to_vapor_chamber_thermal_bridge_not_updated": true
+}
