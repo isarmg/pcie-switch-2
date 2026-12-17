@@ -1,0 +1,116 @@
+{
+  "current_PCB_Z_mm": [
+    25.2,
+    26.8
+  ],
+  "fixed_port_Z_mm": 25.4,
+  "aperture_Z_mm": [
+    20.5,
+    30.3
+  ],
+  "nominal_required_center_relative_top_mm": -1.4,
+  "nominal_required_center_relative_bottom_mm": 0.2,
+  "fixed_X_mm": [
+    -38.1,
+    38.1
+  ],
+  "tested": {
+    "GCT USB4200-03-A": {
+      "drawing": {
+        "center_mm": 5.05,
+        "center_tol_mm": 0.25,
+        "mouth_min_mm": 8.32,
+        "mouth_max_mm": 8.4,
+        "source": "GCT USB4200 Rev A p1",
+        "body_depth_mm": 14.3,
+        "body_depth_tol_mm": 0.3,
+        "projecting_nose_depth_mm": 4.65,
+        "projecting_nose_depth_tol_mm": 0.25,
+        "vendor_240W_rating": true,
+        "vendor_data_rate_Gbps": 10
+      },
+      "mounts": {
+        "top": {
+          "center_Z_mm": 31.85,
+          "center_delta_mm": 6.45,
+          "best_low_obstruction_mm": 0,
+          "best_high_obstruction_mm": 5.46,
+          "worst_low_obstruction_mm": 0,
+          "worst_high_obstruction_mm": 6,
+          "full_opening_individual_tolerances_accept": false
+        },
+        "mirrored_bottom_check_only": {
+          "center_Z_mm": 20.15,
+          "center_delta_mm": -5.25,
+          "best_low_obstruction_mm": 4.26,
+          "best_high_obstruction_mm": 0,
+          "worst_low_obstruction_mm": 4.8,
+          "worst_high_obstruction_mm": 0,
+          "full_opening_individual_tolerances_accept": false
+        }
+      },
+      "top_mount_seating_Z_if_centered_mm": 20.35,
+      "usb4_40Gbps_supported": false,
+      "approved": false
+    },
+    "Molex 228658-0003": {
+      "drawing": {
+        "center_mm": 5.04,
+        "center_tol_mm": 0.25,
+        "mouth_min_mm": 8.32,
+        "mouth_max_mm": 8.4,
+        "source": "Molex 2286580001 Rev B1 p1",
+        "vendor_240W_rating": "series only",
+        "vendor_data_rate_Gbps": 10
+      },
+      "mounts": {
+        "top": {
+          "center_Z_mm": 31.84,
+          "center_delta_mm": 6.44,
+          "best_low_obstruction_mm": 0,
+          "best_high_obstruction_mm": 5.45,
+          "worst_low_obstruction_mm": 0,
+          "worst_high_obstruction_mm": 5.99,
+          "full_opening_individual_tolerances_accept": false
+        },
+        "mirrored_bottom_check_only": {
+          "center_Z_mm": 20.16,
+          "center_delta_mm": -5.24,
+          "best_low_obstruction_mm": 4.25,
+          "best_high_obstruction_mm": 0,
+          "worst_low_obstruction_mm": 4.79,
+          "worst_high_obstruction_mm": 0,
+          "full_opening_individual_tolerances_accept": false
+        }
+      },
+      "top_mount_seating_Z_if_centered_mm": 20.36,
+      "usb4_40Gbps_supported": false,
+      "approved": false
+    }
+  },
+  "production_or_EPR_system_qualification": false,
+  "carrier_axial_probe": [
+    {
+      "X_mm": -38.1,
+      "probe_Z_mm": [
+        22,
+        23
+      ],
+      "bracket_rear_Y_mm": 59.8879,
+      "outer_shell_Y_mm": 63.2956,
+      "flush_axial_budget_mm": 3.4077,
+      "budget_at_0p7mm_protrusion_mm": 4.1077
+    },
+    {
+      "X_mm": 38.1,
+      "probe_Z_mm": [
+        22,
+        23
+      ],
+      "bracket_rear_Y_mm": 59.8879,
+      "outer_shell_Y_mm": 63.2956,
+      "flush_axial_budget_mm": 3.4077,
+      "budget_at_0p7mm_protrusion_mm": 4.1077
+    }
+  ]
+}

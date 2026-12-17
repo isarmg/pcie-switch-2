@@ -1,5 +1,7 @@
 # 后置双竖向 USB-C：单主板直接焊接
 
+> **旧层叠参考。** 下文使用 PCB 顶面 Z18.60 mm，不能用于当前带电池整机。现行端口基准及原厂图纸复算见 [整机版校核](REAR-PORT-DATUM-V2.md)。
+
 采用 [Mac mini 2024 后置端口](https://www.ifixit.com/News/104302/all-hail-the-return-of-upgradeable-storage-mac-mini-2024-teardown)的固定方式，而不是它可单独拆换的前置端口。两个母座由同一块主板焊接，不使用 USB 线束、独立托架、四颗旧 M2 固定孔或转接板；不复刻苹果连接器料号。
 
 - 两口同在后壁，X = ±38.1 mm，中心距 **76.2 mm**；中心 Z = **25.4 mm**，开口长边沿 Z。名义开口宽 4.1 × 高 9.8 mm；插口端面比后壁名义外缘突出 0.7 mm。

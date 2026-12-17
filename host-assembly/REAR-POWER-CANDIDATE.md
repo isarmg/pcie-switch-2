@@ -1,5 +1,7 @@
 # J2 右侧直焊电源口：Molex 228658-0003 尺寸核验
 
+> **旧层叠参考。** 下文使用 PCB 顶面 Z18.60 mm，不能用于当前带电池整机。现行端口基准及原厂图纸复算见 [整机版校核](REAR-PORT-DATUM-V2.md)。
+
 [单品规格](https://www.molex.com/en-us/products/part-detail/2286580003)给出 1.60 mm 推荐板厚及 48 V；[系列资料](https://www.molex.com/content/dam/molex/molex-dot-com/ja_jp/pdf/datasheets/987651-6203.pdf#page=4)列出 48 V/5 A 和 USB 3.2 Gen 2（10 Gb/s）。因此仅作为 **J2 电源口候选**，不用于 J1 Thunderbolt 4。具体 EPR 工况的器件规格、温升、接触件并联分配及实机认证仍需验证；与规格表不能互相覆盖的 216989-0001 也不能替代，该[单品页](https://www.molex.com/en-us/products/part-detail/2169890001)标出 30 V 上限。
 
 ## 不能直接装入当前壳口
