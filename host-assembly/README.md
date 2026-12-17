@@ -1,4 +1,10 @@
-# Storage Mini · 六盘存储主机
+# Storage Mini · 整机装配
+
+- [主机正放 STEP](storage-mini-upright.stp)
+- [硬盘朝下 STEP](storage-mini-ssd-down.stp)
+- [SHA-256 校验](SHA256SUMS)
+
+两份均为完整装配，各 51 个实体。此版仍使用原电池托架，后置 USB-C 母座为待定接口。
 
 当前基线：**Core Ultra 9 386H、板载 96 GB LPDDR5X 目标、单主板直连六块 E1.S**。[整机基线](../SYSTEM-DESIGN.md)以 30 W 为持续封装功耗目标、以 50 W 作工程验证，外壳 127 × 127 × 50.8 mm，侧壁和顶底厚 3 mm，G4 圆角不变。
 
