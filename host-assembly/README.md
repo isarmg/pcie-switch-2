@@ -19,7 +19,14 @@
 
 [中间均热板与层间铜块一体 STEP](cad/parts/storage-mini-middle-vapor-chamber-copper.stp) · [含双面器件的 SSD 参考 STEP](cad/parts/micron-7450-e1s-mechanical-reference.stp)。
 
-复算现行机械包络（CadQuery 2.7）：
+复算本次电池支架更新（CadQuery 2.7）。先从 [原基线 4f7921b](https://github.com/isarmg/storage-mini/tree/4f7921b6273e2e08e4188eb3248a494cccb264a5/host-assembly/cad/assemblies) 取得原正放及硬盘朝下两个同名 STEP，放在同一目录；脚本比对原字节后输出新版支架、装壳验配和两份整机：
+
+```sh
+cd host-assembly/source
+python update_battery_holder_assembly.py --baseline-dir /path/to/4f7921b-hosts --out /tmp/storage-mini-new
+```
+
+原基线生成顺序（中间预设仅用于旧装配流程，不等同于现行托架）：
 
 ```sh
 cd host-assembly/source
@@ -36,4 +43,4 @@ python group_host_assembly.py /tmp/storage-mini-detail --out /tmp/storage-mini
 
 只保留现行主机与制冷底座；内部工程代号保留以兼容已复算的生成和 KiCad 文件。**当前不是制造发布版**：整板布局和布线、精确厂商资料、线束/接口、热测及电气安全台架待完成。
 
-- [两片短弧电池托架及验配 STEP](BATTERY-CONTOUR-CRADLE.md)：8 节 18650，每节两片 29° 圆弧，沿轴向连续 60.2 mm，两端各留 2.5 mm，四角保护板共架。
+- [双侧连续弧托与验配 STEP](BATTERY-CONTOUR-CRADLE.md)：8 节 18650，每节下架左、右各一条弧托，60.2 mm 连续承托；背托接到侧壁与前后端壁，四角保护板共架。

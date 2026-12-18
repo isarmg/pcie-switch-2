@@ -1,13 +1,9 @@
 # Storage Mini 电池固定支架
 
-[磷酸铁锂 18650](../mainboard/LFP-BATTERY.md)沿用该支架轮廓；实际包膜、极耳、绝缘、线束尚未做成组公差验证。
+[支架 STEP](cad/parts/storage-mini-battery-holder.stp) · [装壳验配 STEP](cad/assemblies/storage-mini-battery-holder-fit.stp) · [整机正放 STEP](cad/assemblies/storage-mini-upright.stp) · [硬盘朝下 STEP](cad/assemblies/storage-mini-ssd-down.stp)
 
-[支架 STEP](cad/parts/storage-mini-battery-holder.stp) · [装壳验配 STEP](cad/assemblies/storage-mini-battery-holder-fit.stp)
+8 节 18650 保持原排布。每节在同一块下支架内由左下、右下两条圆弧承托；每条约 17.6°，沿电芯轴向连续 60.2 mm，末端各留 2.5 mm。弧托背面与邻近侧壁连成实体，背托延伸接到前、后端壁。上架只用短平面限位，不增加弧托。原端子和走线开口保留，四角保护板继续由同一托架定位（13 × 10 × 1.6 mm 工程占位）。不增设卡扣、螺孔或机壳开孔。
 
-- 8 节 18650 排布不变。每节用一块上托片和一块相对的下托片定位；每片圆弧为 29°，沿电芯轴向连续承托 60.2 mm；65.2 mm 电芯的两端各留 2.5 mm，不形成完整套筒。直筋限横向，两端挡肩限轴向。
-- 支架沿原 G4 壳内轮廓，高 18.6 mm，对应原 19 mm 电池舱。无卡扣或螺丝孔。现行 2 mm 外壳下，电池模组整体下移 1 mm，电池舱仍为 19 mm；托架按新内轮廓扩大，至侧壁的名义单边间隙为 0.4 mm；未新增壳体锁固件。两半装配后的连接方式留给用户。
-- 四角保护板继续由同一支架定位；当前使用 13 × 10 × 1.6 mm 的板框占位。端部留空用于端子和走线；此处不承担径向定位。
+沿用 2 mm G4 外壳、19 mm 电池舱和 18.6 mm 支架高度。两份整机均重开验证七组、50 个实体；只有支架两件改变，其他 48 件各自的位置、六面包络和体积与原基线一致。16 条弧托的前后端分别验证搭接，最小几何搭接体积约 0.232 mm³；它不是受力强度值。仍需样件检验绝缘皮、实际线束净空、泄压、装配公差及机械强度。
 
-验证：16 段轴向连续校核、[整机 STEP 重新打开后的实体相交检查](reports/motherboard-headroom-check.json)、8 节电芯×6 个平移限位探针、四片保护板×6 个限位探针；STEP 重开。均为 CAD 几何校核，实物强度、装配公差和电芯绝缘尚待样件验证。
-
-复算见[整机生成步骤](README.md)：最后一步输出与新壳和高度一致的托架及验配 STEP。
+[支架几何验收](reports/battery-contour-check.json) · [整机逐件差分](reports/battery-host-replacement-check.json) · [现行复算入口](README.md)

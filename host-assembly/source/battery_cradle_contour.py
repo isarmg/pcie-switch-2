@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """G4-contour Storage Mini battery carrier; machined housing and joining hardware are out of scope."""
-import argparse, json, math
+import argparse, json
 from pathlib import Path
 import cadquery as cq
 from pd6_dock_mount import PACK,CELL_D,CELL_L,z_stack,cylinder
 from copper_core import block
 from full_contour import prism
 from battery_bms_corners import bms_parts,check_bms_parts,check_bms_collar
+from battery_saddles import build_saddles, upper_stops, angle_deg
 
 EPS=1e-4
 WALL,OUTER,INNER=3.0,3.40,5.60
@@ -15,31 +16,12 @@ ZL,ZH=z_stack()["battery"]
 MID=(ZL+ZH)/2.
 BASE,TOP=ZL+.20,ZH-.20
 V=cq.Vector
-ARC_DEG=(31.0,60.0)
 END_OPEN=2.5
 ARC_WIDTH=CELL_L-2*END_OPEN
-ARC_OUTER=12.0
 
 def cell_slot(x,y,axis,length,width):
     a,b=(length/2,width/2) if axis=='X' else (width/2,length/2)
     return block((x-a,y-b,x+a,y+b),BASE-1,TOP+1)
-
-def arc_pad(x,y,axis,upper):
-    # Axial contact band, not a cylinder drilled through the cradle.
-    a,b=(v+(0 if upper else 180) for v in ARC_DEG)
-    ri= CELL_D/2+RADIAL
-    def p(r,t):
-        u=r*math.cos(math.radians(t))
-        z=MID+r*math.sin(math.radians(t))
-        return (V(x-ARC_WIDTH/2,y+u,z) if axis=='X'
-                else V(x+u,y-ARC_WIDTH/2,z))
-    inner=[p(ri,t) for t in (a,(a+b)/2,b)]
-    outer=[p(ARC_OUTER,t) for t in (b,(a+b)/2,a)]
-    wire=cq.Wire.assembleEdges([cq.Edge.makeThreePointArc(*inner),
-        cq.Edge.makeLine(inner[-1],outer[0]),cq.Edge.makeThreePointArc(*outer),
-        cq.Edge.makeLine(outer[-1],inner[0])])
-    return cq.Solid.extrudeLinear(wire,[],V(ARC_WIDTH,0,0) if axis=='X' else V(0,ARC_WIDTH,0))
-
 
 def sleeve(x,y,axis,r,length):
     return cq.Solid.makeCylinder(r,length,
@@ -88,28 +70,18 @@ def carrier_parts(outside_inset=OUTER, housing_wall=WALL):
     cells=[cylinder(x,y,a,MID) for _,x,y,a in PACK]
     gaps=[cell_slot(x,y,a,CELL_L+2*AXIAL,CELL_D+2*RADIAL) for _,x,y,a in PACK]
     ports=[sleeve(x,y,a,PORT_R,CELL_L+8.0) for _,x,y,a in PACK]
-    def mount_arc(frame,upper,z0,z1):
-        envelope=prism(outside_inset,z0,z1)
-        pads=[arc_pad(x,y,a,upper).intersect(envelope,tol=1e-7) for _,x,y,a in PACK]
-        for name,pad in zip((name for name,*_ in PACK),pads):
-            assert pad.isValid() and len(pad.Solids())==1 and pad.Volume()>10, name
-            assert frame.intersect(pad,tol=1e-7).Volume()>1,('unanchored arc',name,upper)
-        for (name,x,y,axis),pad in zip(PACK,pads):
-            # A strip near the inner curve must survive across the entire axial span.
-            theta=math.radians(42 if upper else 222)
-            r=CELL_D/2+RADIAL+.2
-            transverse=r*math.cos(theta)
-            z=MID+r*math.sin(theta)
-            witness=cell_slot(x,y+transverse,axis,ARC_WIDTH-.02,.06) if axis=='X' else cell_slot(x+transverse,y,axis,ARC_WIDTH-.02,.06)
-            slice_box=block((-65,-65,65,65),z-.03,z+.03)
-            witness=witness.intersect(slice_box,tol=1e-7)
-            assert witness.Volume()>.1
-            assert witness.cut(pad,tol=1e-7).Volume()<EPS,('discontinuous bearing',name,upper)
-        fused=union([frame,*pads])
-        assert fused.isValid() and len(fused.Solids())==1
-        return fused
-    lo=mount_arc(section(BASE,MID,gaps,ports,lmods,outside_inset),False,BASE,MID)
-    hi=mount_arc(section(MID,TOP,gaps,ports,umods,outside_inset),True,MID,TOP)
+    ll=section(BASE,MID,gaps,ports,lmods,outside_inset)
+    uu=section(MID,TOP,gaps,ports,umods,outside_inset)
+    pads,anchors=build_saddles(PACK,ll,prism(outside_inset,BASE,MID),MID,CELL_L,ports)
+    stops=[s.cut(*ports,tol=1e-7).clean() for s in upper_stops(PACK,prism(outside_inset,MID,TOP),MID,TOP)]
+    for stop in stops:
+        assert uu.intersect(stop,tol=1e-7).Volume()>.05
+    lo=union([ll,*pads])
+    hi=union([uu,*stops])
+    assert all(h.isValid() and len(h.Solids())==1 for h in (lo,hi))
+    for pi,sc in enumerate(ports):
+        assert all(p.intersect(sc,tol=1e-7).Volume()<EPS for p in (lo,hi)), (pi,[p.intersect(sc,tol=1e-7).Volume() for p in (lo,hi)],[p.intersect(sc,tol=1e-7).Volume() for p in (ll,uu)])
+    bms["lower_saddle_sections"]=anchors
     # Original wall and original floor geometry shown only as a fit reference.
     shell=prism(0,housing_wall-.20,ZH).cut(prism(housing_wall,housing_wall,ZH),tol=1e-7)
     assert shell.isValid() and len(shell.Solids())==1
@@ -140,7 +112,7 @@ def build(out):
     fit=cq.Compound.makeCompound([shell,lo,hi,*cells,*boards,*components])
     save(cage,out/"storage-mini-battery-holder.stp",2)
     save(fit,out/"storage-mini-battery-holder-fit.stp",len(fit.Solids()))
-    q={"arc_pads_per_cell":2,"arc_pads_total":16,"arc_angle_each_deg":ARC_DEG[1]-ARC_DEG[0],"axial_contact_band_mm":ARC_WIDTH,"open_at_each_cell_end_mm":END_OPEN,"continuous_arc_witnesses":16,"carrier_span_mm":round(cage.BoundingBox().xlen,3),"height_mm":round(cage.BoundingBox().zlen,3),
+    q={"arc_pads_per_cell":2,"arc_pads_total":16,"arc_angle_each_deg":round(angle_deg(),4),"axial_contact_band_mm":ARC_WIDTH,"open_at_each_cell_end_mm":END_OPEN,"continuous_arc_witnesses":16,"separate_endpoint_union_checks":32,"upper_continuous_arcs_per_cell":0,"carrier_span_mm":round(cage.BoundingBox().xlen,3),"height_mm":round(cage.BoundingBox().zlen,3),
        "battery_bay_mm":ZH-ZL,"housing_wall_mm":WALL,"nominal_radial_shell_gap_mm":round(OUTER-WALL,2),
        "cell_direction_checks":48,"integrated_BMS_direction_checks":24,"BMS":bms,
        "screw_holes":0,"snap_hooks":0,"housing_cutouts_added":0,

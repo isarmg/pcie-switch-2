@@ -1,22 +1,22 @@
 {
   "arc_pads_per_cell": 2,
   "arc_pads_total": 16,
-  "arc_angle_each_deg": 29.0,
+  "arc_angle_each_deg": 17.57,
   "axial_contact_band_mm": 60.2,
   "open_at_each_cell_end_mm": 2.5,
   "continuous_arc_witnesses": 16,
   "carrier_span_mm": 122.2,
   "height_mm": 18.6,
-  "battery_bay_mm": 19.0,
-  "housing_wall_mm": 2.0,
+  "battery_bay_mm": 19,
+  "housing_wall_mm": 2,
   "nominal_radial_shell_gap_mm": 0.4,
   "cell_direction_checks": 48,
   "integrated_BMS_direction_checks": 24,
   "BMS": {
     "board_gauge_count": 4,
     "pcb_gauge_mm": [
-      13.0,
-      10.0,
+      13,
+      10,
       1.6
     ],
     "slot_lateral_each_side_mm": 0.2,
@@ -45,11 +45,242 @@
         4.4921,
         4.4921
       ]
-    }
+    },
+    "lower_saddle_sections": [
+      {
+        "cell": "B1",
+        "axis": "X",
+        "saddles": [
+          {
+            "sign": -1,
+            "bearing_starts_at_mm": -30.1,
+            "bearing_ends_at_mm": 30.1,
+            "end_wall_overlap_mm3": [
+              4.61834,
+              4.61834
+            ],
+            "back_gap_witness_missing_mm3": 0,
+            "intentional_port_in_back_witness_mm3": 0
+          },
+          {
+            "sign": 1,
+            "bearing_starts_at_mm": -30.1,
+            "bearing_ends_at_mm": 30.1,
+            "end_wall_overlap_mm3": [
+              3.9053,
+              3.9053
+            ],
+            "back_gap_witness_missing_mm3": 0,
+            "intentional_port_in_back_witness_mm3": 0
+          }
+        ]
+      },
+      {
+        "cell": "B2",
+        "axis": "X",
+        "saddles": [
+          {
+            "sign": -1,
+            "bearing_starts_at_mm": -30.1,
+            "bearing_ends_at_mm": 30.1,
+            "end_wall_overlap_mm3": [
+              3.9053,
+              3.9053
+            ],
+            "back_gap_witness_missing_mm3": 0,
+            "intentional_port_in_back_witness_mm3": 0
+          },
+          {
+            "sign": 1,
+            "bearing_starts_at_mm": -30.1,
+            "bearing_ends_at_mm": 30.1,
+            "end_wall_overlap_mm3": [
+              3.9053,
+              3.9053
+            ],
+            "back_gap_witness_missing_mm3": 0,
+            "intentional_port_in_back_witness_mm3": 0
+          }
+        ]
+      },
+      {
+        "cell": "B3",
+        "axis": "X",
+        "saddles": [
+          {
+            "sign": -1,
+            "bearing_starts_at_mm": -30.1,
+            "bearing_ends_at_mm": 30.1,
+            "end_wall_overlap_mm3": [
+              3.9053,
+              3.9053
+            ],
+            "back_gap_witness_missing_mm3": 0,
+            "intentional_port_in_back_witness_mm3": 0
+          },
+          {
+            "sign": 1,
+            "bearing_starts_at_mm": -30.1,
+            "bearing_ends_at_mm": 30.1,
+            "end_wall_overlap_mm3": [
+              3.9053,
+              3.9053
+            ],
+            "back_gap_witness_missing_mm3": 0,
+            "intentional_port_in_back_witness_mm3": 0
+          }
+        ]
+      },
+      {
+        "cell": "B4",
+        "axis": "X",
+        "saddles": [
+          {
+            "sign": -1,
+            "bearing_starts_at_mm": -30.1,
+            "bearing_ends_at_mm": 30.1,
+            "end_wall_overlap_mm3": [
+              3.9053,
+              3.9053
+            ],
+            "back_gap_witness_missing_mm3": 0,
+            "intentional_port_in_back_witness_mm3": 0
+          },
+          {
+            "sign": 1,
+            "bearing_starts_at_mm": -30.1,
+            "bearing_ends_at_mm": 30.1,
+            "end_wall_overlap_mm3": [
+              3.9053,
+              3.9053
+            ],
+            "back_gap_witness_missing_mm3": 0,
+            "intentional_port_in_back_witness_mm3": 0
+          }
+        ]
+      },
+      {
+        "cell": "B5",
+        "axis": "X",
+        "saddles": [
+          {
+            "sign": -1,
+            "bearing_starts_at_mm": -30.1,
+            "bearing_ends_at_mm": 30.1,
+            "end_wall_overlap_mm3": [
+              3.9053,
+              3.9053
+            ],
+            "back_gap_witness_missing_mm3": 0,
+            "intentional_port_in_back_witness_mm3": 0
+          },
+          {
+            "sign": 1,
+            "bearing_starts_at_mm": -30.1,
+            "bearing_ends_at_mm": 30.1,
+            "end_wall_overlap_mm3": [
+              3.9053,
+              3.9053
+            ],
+            "back_gap_witness_missing_mm3": 0,
+            "intentional_port_in_back_witness_mm3": 0
+          }
+        ]
+      },
+      {
+        "cell": "B8",
+        "axis": "X",
+        "saddles": [
+          {
+            "sign": -1,
+            "bearing_starts_at_mm": -30.1,
+            "bearing_ends_at_mm": 30.1,
+            "end_wall_overlap_mm3": [
+              3.9053,
+              3.9053
+            ],
+            "back_gap_witness_missing_mm3": 0,
+            "intentional_port_in_back_witness_mm3": 0
+          },
+          {
+            "sign": 1,
+            "bearing_starts_at_mm": -30.1,
+            "bearing_ends_at_mm": 30.1,
+            "end_wall_overlap_mm3": [
+              4.61834,
+              4.61834
+            ],
+            "back_gap_witness_missing_mm3": 0,
+            "intentional_port_in_back_witness_mm3": 0
+          }
+        ]
+      },
+      {
+        "cell": "B6",
+        "axis": "Y",
+        "saddles": [
+          {
+            "sign": -1,
+            "bearing_starts_at_mm": -30.1,
+            "bearing_ends_at_mm": 30.1,
+            "end_wall_overlap_mm3": [
+              4.61834,
+              4.61834
+            ],
+            "back_gap_witness_missing_mm3": 0,
+            "intentional_port_in_back_witness_mm3": 0
+          },
+          {
+            "sign": 1,
+            "bearing_starts_at_mm": -30.1,
+            "bearing_ends_at_mm": 30.1,
+            "end_wall_overlap_mm3": [
+              0.23164,
+              0.23164
+            ],
+            "back_gap_witness_missing_mm3": 0,
+            "intentional_port_in_back_witness_mm3": 9.404018
+          }
+        ]
+      },
+      {
+        "cell": "B7",
+        "axis": "Y",
+        "saddles": [
+          {
+            "sign": -1,
+            "bearing_starts_at_mm": -30.1,
+            "bearing_ends_at_mm": 30.1,
+            "end_wall_overlap_mm3": [
+              0.23164,
+              0.23164
+            ],
+            "back_gap_witness_missing_mm3": 0,
+            "intentional_port_in_back_witness_mm3": 9.404018
+          },
+          {
+            "sign": 1,
+            "bearing_starts_at_mm": -30.1,
+            "bearing_ends_at_mm": 30.1,
+            "end_wall_overlap_mm3": [
+              4.61834,
+              4.61834
+            ],
+            "back_gap_witness_missing_mm3": 0,
+            "intentional_port_in_back_witness_mm3": 0
+          }
+        ]
+      }
+    ]
   },
   "screw_holes": 0,
   "snap_hooks": 0,
   "housing_cutouts_added": 0,
   "scope": "precise geometric fit and internal stops; attachment between halves and to housing left for owner",
-  "carrier_z_change_mm": -1
+  "carrier_z_change_mm": -1,
+  "lower_arc_pads_per_cell": 2,
+  "upper_long_arc_pads_per_cell": 0,
+  "separate_endpoint_union_checks": 32,
+  "min_end_overlap_mm3": 0.23164,
+  "max_end_overlap_mm3": 4.61834
 }

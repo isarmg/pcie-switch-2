@@ -1,0 +1,618 @@
+{
+  "storage-mini-upright.stp": {
+    "original_git_blob": "b52573eaeb8331955cb6b234c9c0e20809581399",
+    "new_sha256": "74a4beb099f03b834a7c8d2221001a6b87483e4be32311b4634353099eb12b69",
+    "new_bytes": 7960221,
+    "reopened_solids": 50,
+    "untouched": [
+      {
+        "index": 0,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 1,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 2,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 3,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 4,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 5,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 6,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 7,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 8,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 9,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 10,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 11,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 12,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 13,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 14,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 15,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 16,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 17,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 18,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 19,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 22,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 23,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 24,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 25,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 26,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 27,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 28,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 29,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 30,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 31,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 32,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 33,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 34,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 35,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 36,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 37,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 38,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 39,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 40,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 41,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 42,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 43,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 44,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 45,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 46,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 47,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 48,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 49,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      }
+    ],
+    "changed": [
+      {
+        "index": 20,
+        "old_volume": 26129.033523361966,
+        "new_volume": 21874.787073781077
+      },
+      {
+        "index": 21,
+        "old_volume": 26249.488913525867,
+        "new_volume": 20842.747397474664
+      }
+    ]
+  },
+  "storage-mini-ssd-down.stp": {
+    "original_git_blob": "1c2257a933bd1f57a6b53250d4300c34a7a42275",
+    "new_sha256": "a67dbc1ec0fae7b45b0fab62e45de9c358c573a50df393b87944b3bfb7338f39",
+    "new_bytes": 8122532,
+    "reopened_solids": 50,
+    "untouched": [
+      {
+        "index": 0,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 1,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 2,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 3,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 4,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 5,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 6,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 7,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 8,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 9,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 10,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 11,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 12,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 13,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 14,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 15,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 16,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 17,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 18,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 19,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 22,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 23,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 24,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 25,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 26,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 27,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 28,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 29,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 30,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 31,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 32,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 33,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 34,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 35,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 36,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 37,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 38,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 39,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 40,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 41,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 42,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 43,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 44,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 45,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 46,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 47,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 48,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      },
+      {
+        "index": 49,
+        "delta_volume_mm3": 0.0,
+        "delta_center_mm": 0.0,
+        "delta_bound_mm": 0.0
+      }
+    ],
+    "changed": [
+      {
+        "index": 20,
+        "old_volume": 26129.033523362068,
+        "new_volume": 21874.787073780124
+      },
+      {
+        "index": 21,
+        "old_volume": 26249.488913525154,
+        "new_volume": 20842.747397473122
+      }
+    ]
+  }
+}
