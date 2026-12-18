@@ -1,0 +1,573 @@
+{
+  "step_git_blob": "b52573eaeb8331955cb6b234c9c0e20809581399",
+  "step_sha256": "efbc57bf3942103e244f1e5d2ff31ab3f9f253d1447ddeea52dcd91ec09ea05d",
+  "solid_count": 50,
+  "reference_positions": {
+    "pcb": [
+      25.2,
+      26.8
+    ],
+    "lower_vc": [
+      32.6,
+      34.6
+    ],
+    "lower_drives": [
+      [
+        34.715,
+        40.485
+      ],
+      [
+        34.715,
+        40.485
+      ],
+      [
+        34.715,
+        40.485
+      ]
+    ],
+    "modeled_pkg_top": 28.4,
+    "cpu_top": 28.066,
+    "middle_vc_bottom": 40.6
+  },
+  "provisional_tolerances": {
+    "seating_and_launch": 0.1,
+    "formed_plate_flatness": 0.1,
+    "pcb": 0.1,
+    "populated_package": 0.15,
+    "loaded_displacement": 0.15
+  },
+  "interface_reserve": 0.35,
+  "residual_keep": 0.2,
+  "conditional_floor": 7.75,
+  "scenarios": [
+    {
+      "card_height": 3.05,
+      "sealed_lower_vc_z": [
+        24.5,
+        26.5
+      ],
+      "worst_pkg_gap": -4.5,
+      "cpu_to_vc_gap": -3.566,
+      "upper_specimen_gap": 7.865,
+      "upper_6mm_nominal_gap": 7.75,
+      "vc_to_pkg_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "drive_to_shell_middle_vc_mm3": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "card_height": 4.05,
+      "sealed_lower_vc_z": [
+        25.5,
+        27.5
+      ],
+      "worst_pkg_gap": -3.5,
+      "cpu_to_vc_gap": -2.566,
+      "upper_specimen_gap": 6.865,
+      "upper_6mm_nominal_gap": 6.75,
+      "vc_to_pkg_mm3": [
+        875.0,
+        105.32424,
+        130.2,
+        130.2,
+        130.2,
+        11.2,
+        5.04,
+        21.0
+      ],
+      "drive_to_shell_middle_vc_mm3": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "card_height": 5.045,
+      "sealed_lower_vc_z": [
+        26.495,
+        28.495
+      ],
+      "worst_pkg_gap": -2.505,
+      "cpu_to_vc_gap": -1.571,
+      "upper_specimen_gap": 5.87,
+      "upper_6mm_nominal_gap": 5.755,
+      "vc_to_pkg_mm3": [
+        1582.5,
+        240.74112,
+        297.6,
+        297.6,
+        297.6,
+        16.0,
+        7.2,
+        30.0
+      ],
+      "drive_to_shell_middle_vc_mm3": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "card_height": 7.75,
+      "sealed_lower_vc_z": [
+        29.2,
+        31.2
+      ],
+      "worst_pkg_gap": 0.2,
+      "cpu_to_vc_gap": 1.134,
+      "upper_specimen_gap": 3.165,
+      "upper_6mm_nominal_gap": 3.05,
+      "vc_to_pkg_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "drive_to_shell_middle_vc_mm3": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "card_height": 7.8,
+      "sealed_lower_vc_z": [
+        29.25,
+        31.25
+      ],
+      "worst_pkg_gap": 0.25,
+      "cpu_to_vc_gap": 1.184,
+      "upper_specimen_gap": 3.115,
+      "upper_6mm_nominal_gap": 3.0,
+      "vc_to_pkg_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "drive_to_shell_middle_vc_mm3": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "card_height": 8.8,
+      "sealed_lower_vc_z": [
+        30.25,
+        32.25
+      ],
+      "worst_pkg_gap": 1.25,
+      "cpu_to_vc_gap": 2.184,
+      "upper_specimen_gap": 2.115,
+      "upper_6mm_nominal_gap": 2.0,
+      "vc_to_pkg_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "drive_to_shell_middle_vc_mm3": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "card_height": 10.8,
+      "sealed_lower_vc_z": [
+        32.6,
+        34.6
+      ],
+      "worst_pkg_gap": 3.6,
+      "cpu_to_vc_gap": 4.534,
+      "upper_specimen_gap": 0.115,
+      "upper_6mm_nominal_gap": 0.0,
+      "vc_to_pkg_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "drive_to_shell_middle_vc_mm3": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "directional_dry_slide": {
+    "7.8": [
+      {
+        "delta_x": 0,
+        "drive_to_shell_and_middle_mm3": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "delta_x": -1,
+        "drive_to_shell_and_middle_mm3": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "delta_x": -2,
+        "drive_to_shell_and_middle_mm3": [
+          [
+            0.26056,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.26056,
+            0.0
+          ]
+        ]
+      },
+      {
+        "delta_x": -3,
+        "drive_to_shell_and_middle_mm3": [
+          [
+            4.34596,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            4.34596,
+            0.0
+          ]
+        ]
+      },
+      {
+        "delta_x": -4,
+        "drive_to_shell_and_middle_mm3": [
+          [
+            21.05075,
+            0.0
+          ],
+          [
+            5.44005,
+            0.0
+          ],
+          [
+            21.05075,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "8.8": [
+      {
+        "delta_x": 0,
+        "drive_to_shell_and_middle_mm3": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "delta_x": -1,
+        "drive_to_shell_and_middle_mm3": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "delta_x": -2,
+        "drive_to_shell_and_middle_mm3": [
+          [
+            0.26056,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.26056,
+            0.0
+          ]
+        ]
+      },
+      {
+        "delta_x": -3,
+        "drive_to_shell_and_middle_mm3": [
+          [
+            4.34596,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            4.34596,
+            0.0
+          ]
+        ]
+      },
+      {
+        "delta_x": -4,
+        "drive_to_shell_and_middle_mm3": [
+          [
+            21.05075,
+            0.0
+          ],
+          [
+            5.44005,
+            0.0
+          ],
+          [
+            21.05075,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "10.8": [
+      {
+        "delta_x": 0,
+        "drive_to_shell_and_middle_mm3": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "delta_x": -1,
+        "drive_to_shell_and_middle_mm3": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "delta_x": -2,
+        "drive_to_shell_and_middle_mm3": [
+          [
+            0.26056,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.26056,
+            0.0
+          ]
+        ]
+      },
+      {
+        "delta_x": -3,
+        "drive_to_shell_and_middle_mm3": [
+          [
+            4.34596,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            4.34596,
+            0.0
+          ]
+        ]
+      },
+      {
+        "delta_x": -4,
+        "drive_to_shell_and_middle_mm3": [
+          [
+            21.05075,
+            0.0
+          ],
+          [
+            5.44005,
+            0.0
+          ],
+          [
+            21.05075,
+            0.0
+          ]
+        ]
+      }
+    ]
+  }
+}

@@ -17,6 +17,8 @@
 
 ## 下排直焊
 
+[实物厂图与现版 STEP 复算](LOWER-E1S-HEIGHT-AUDIT.md)：所核现货仍不能满足原插卡高度；三个高度的固定轴横插试算均发现原壳干涉。该检查不修改整机 STEP 或下排直焊要求。
+
 标准低座参考 [SNIA SFF-TA-1002](https://members.snia.org/document/dl/27231#page=35) 和 [Amphenol 4.05 mm 座高](https://www.amphenol-cs.com/product/me1005610201041.html)。较高的 Gen4 1C 直焊候选为 [Amphenol ME1005610211081](https://www.amphenol-cs.com/product/me1005610211081.html)。其 **7.05 mm 是壳体顶高，实际卡边中心是 5.045 mm**（[厂图尺寸和上排电源压降校核](E1S-IO-QUALIFICATION.md)）。保留主板后置 USB-C 对位，不用转接板迁就下排。
 
 先前六条全用扁平线束的研究不再作为现行接口结构。整机 STEP 现为上一次机械校核基线，未将本页空间研究冒称完整装配；待实际母座与软排线验证通过再替换。
