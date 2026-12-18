@@ -1,0 +1,84 @@
+{
+  "vertical_range_mm": [
+    0,
+    30
+  ],
+  "battery_cradle_to_backing_mm": 0.3,
+  "shell_rigid_body_screen": {
+    "2": {
+      "max_overlap_mm3": 0,
+      "min_nominal_shell_gap_mm": 2
+    },
+    "3": {
+      "max_overlap_mm3": 0,
+      "min_nominal_shell_gap_mm": 2
+    },
+    "4": {
+      "max_overlap_mm3": 0,
+      "min_nominal_shell_gap_mm": 1.25
+    },
+    "11": {
+      "max_overlap_mm3": 0,
+      "min_nominal_shell_gap_mm": 1.51156
+    },
+    "12": {
+      "max_overlap_mm3": 0,
+      "min_nominal_shell_gap_mm": 3.89
+    },
+    "13": {
+      "max_overlap_mm3": 0,
+      "min_nominal_shell_gap_mm": 1.51156
+    },
+    "17": {
+      "max_overlap_mm3": 0,
+      "min_nominal_shell_gap_mm": 1.14191
+    },
+    "18": {
+      "max_overlap_mm3": 0,
+      "min_nominal_shell_gap_mm": 2.27
+    },
+    "19": {
+      "max_overlap_mm3": 0,
+      "min_nominal_shell_gap_mm": 1.14191
+    },
+    "42": {
+      "max_overlap_mm3": 0,
+      "min_nominal_shell_gap_mm": 23.5
+    },
+    "43": {
+      "max_overlap_mm3": 0,
+      "min_nominal_shell_gap_mm": 8.8
+    },
+    "44": {
+      "max_overlap_mm3": 0,
+      "min_nominal_shell_gap_mm": 24.8
+    },
+    "45": {
+      "max_overlap_mm3": 0,
+      "min_nominal_shell_gap_mm": 24.8
+    },
+    "46": {
+      "max_overlap_mm3": 0,
+      "min_nominal_shell_gap_mm": 24.8
+    },
+    "47": {
+      "max_overlap_mm3": 0,
+      "min_nominal_shell_gap_mm": 15.07063
+    },
+    "48": {
+      "max_overlap_mm3": 0,
+      "min_nominal_shell_gap_mm": 8.67996
+    },
+    "49": {
+      "max_overlap_mm3": 0,
+      "min_nominal_shell_gap_mm": 24.34306
+    }
+  },
+  "not_modeled": [
+    "actual USB-C receptacles",
+    "harnesses",
+    "custom E1.S solder terminals",
+    "fixture",
+    "populated tolerance stack"
+  ]
+}

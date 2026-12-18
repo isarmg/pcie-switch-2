@@ -17,6 +17,8 @@
 
 ## 下排直焊
 
+[开盖预装候选](LOWER-E1S-OPEN-TOP-ASSEMBLY.md)：保留原 10.8 mm 卡边中心和下排直焊，先在壳外沿轴逐盘预插，再从上方放入下层总成，中间均热板和上排后装。现有 17 件模型的 30 mm 壳内竖直包络无交叠；真母座、线束与受力未验证，不是生产装配放行。
+
 [实物厂图与现版 STEP 复算](LOWER-E1S-HEIGHT-AUDIT.md)：所核现货仍不能满足原插卡高度；三个高度的固定轴横插试算均发现原壳干涉。该检查不修改整机 STEP 或下排直焊要求。
 
 标准低座参考 [SNIA SFF-TA-1002](https://members.snia.org/document/dl/27231#page=35) 和 [Amphenol 4.05 mm 座高](https://www.amphenol-cs.com/product/me1005610201041.html)。较高的 Gen4 1C 直焊候选为 [Amphenol ME1005610211081](https://www.amphenol-cs.com/product/me1005610211081.html)。其 **7.05 mm 是壳体顶高，实际卡边中心是 5.045 mm**（[厂图尺寸和上排电源压降校核](E1S-IO-QUALIFICATION.md)）。保留主板后置 USB-C 对位，不用转接板迁就下排。
