@@ -12,4 +12,6 @@
 
 - [100 mm 外高的后续选型条件](DOCK-100MM-NEXT-GATES.md)
 
+- [右侧全宽铜管翅片风道试排](DOCK-FULL-FACE.md) · [整机 STEP](cad/studies/studio-dock-full-face-step-study.stp) · [剖切 STEP](cad/studies/studio-dock-full-face-section.stp)
+
 当前是工程方案，冷量、实际风量和市电安全未通过实物验证。

@@ -1,0 +1,56 @@
+{
+  "dimensions_mm": [
+    0.0,
+    0.0,
+    0.0,
+    200.0,
+    200.0,
+    100.0
+  ],
+  "reopened_assembly_solids": 119,
+  "section_reopened_solids": 107,
+  "solids_collision_mm3": {},
+  "discharge_Y_start_end_and_Z_floor_ceiling_mm": [
+    [
+      5,
+      41,
+      42,
+      95
+    ],
+    [
+      41,
+      72,
+      36,
+      95
+    ],
+    [
+      74,
+      195,
+      34,
+      95
+    ]
+  ],
+  "full_face_discharge_gross_total_mm2": 11118,
+  "full_side_aperture_fraction": 0.5559,
+  "fan_count_cold_and_psu": [
+    2,
+    1
+  ],
+  "fin_lane_widths_and_pitch_mm": [
+    64,
+    119,
+    2.45,
+    0.28
+  ],
+  "intake_psu_cold_gross_mm2": [
+    3660,
+    8475
+  ],
+  "warn": [
+    "packaging and airflow study only",
+    "no evaporator or verified QX19 pipe / drive fit",
+    "straight tube segments are nonpressure visual geometry",
+    "service chimney not validated for mains / USB PD protective separation"
+  ],
+  "sha256": "b34cf284cfa554a5afa8fefbaa17c69c892aa39be55db741757f1d4b9f67dc30"
+}

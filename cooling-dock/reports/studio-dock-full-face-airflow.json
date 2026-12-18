@@ -1,0 +1,159 @@
+{
+  "status": "geometry/p-q screen only, coefficients assumptions not calibrated",
+  "manufacturer_fan_graph_48V_100pct_DUTY_CFM_PA_approx": [
+    [
+      0,
+      600
+    ],
+    [
+      10,
+      457
+    ],
+    [
+      20,
+      328
+    ],
+    [
+      23,
+      302
+    ],
+    [
+      25,
+      294
+    ],
+    [
+      30,
+      290
+    ],
+    [
+      35,
+      263
+    ],
+    [
+      40,
+      208
+    ],
+    [
+      45,
+      129
+    ],
+    [
+      50,
+      49
+    ],
+    [
+      53,
+      0
+    ]
+  ],
+  "fan_graph": "https://publish.sanyodenki.com/library/books/San_Ace_E/book/data/San_Ace_E.pdf#page=88",
+  "power_supply_Lop_600_48_600W_CFM_minimum": 23,
+  "cases": {
+    "low_loss_envelope": {
+      "cold_both_fans_CFM": 82.79,
+      "required_uniform_h_to_reach_360_even_ideal_isothermal_W_m2K": 205,
+      "cold_fan_head_Pa": 186.0,
+      "cold_bare_360W_air_rise_C": 8.1,
+      "psu_route_CFM_by_assumed_PSU_drop_Pa_at23CFM": {
+        "40": 36.05,
+        "90": 31.31,
+        "160": 26.35,
+        "250": 22.68
+      },
+      "PSU_max_device_drop_at23_CFM_Pa": 238.4,
+      "48V_sensitivity_40C_intake_Tcond54p4_C_45W_PSU_waste": {
+        "65": {
+          "cold_W": 97.8,
+          "psu_fin_refrigerant_optional_W": 39.1,
+          "sum_W": 136.9
+        },
+        "100": {
+          "cold_W": 144.1,
+          "psu_fin_refrigerant_optional_W": 56.8,
+          "sum_W": 200.9
+        },
+        "150": {
+          "cold_W": 203.5,
+          "psu_fin_refrigerant_optional_W": 78.7,
+          "sum_W": 282.1
+        },
+        "220": {
+          "cold_W": 274.8,
+          "psu_fin_refrigerant_optional_W": 103.7,
+          "sum_W": 378.5
+        }
+      }
+    },
+    "obstructed": {
+      "cold_both_fans_CFM": 48.1,
+      "required_uniform_h_to_reach_360_even_ideal_isothermal_W_m2K": 292,
+      "cold_fan_head_Pa": 297.8,
+      "cold_bare_360W_air_rise_C": 14.0,
+      "psu_route_CFM_by_assumed_PSU_drop_Pa_at23CFM": {
+        "40": 22.51,
+        "90": 21.28,
+        "160": 19.89,
+        "250": 18.58
+      },
+      "PSU_max_device_drop_at23_CFM_Pa": 22.3,
+      "48V_sensitivity_40C_intake_Tcond54p4_C_45W_PSU_waste": {
+        "65": {
+          "cold_W": 92.3,
+          "psu_fin_refrigerant_optional_W": 33.1,
+          "sum_W": 125.5
+        },
+        "100": {
+          "cold_W": 132.1,
+          "psu_fin_refrigerant_optional_W": 47.0,
+          "sum_W": 179.1
+        },
+        "150": {
+          "cold_W": 179.3,
+          "psu_fin_refrigerant_optional_W": 63.0,
+          "sum_W": 242.3
+        },
+        "220": {
+          "cold_W": 230.1,
+          "psu_fin_refrigerant_optional_W": 79.6,
+          "sum_W": 309.8
+        }
+      }
+    },
+    "severe": {
+      "cold_both_fans_CFM": 36.06,
+      "required_uniform_h_to_reach_360_even_ideal_isothermal_W_m2K": 787,
+      "cold_fan_head_Pa": 353.4,
+      "cold_bare_360W_air_rise_C": 18.6,
+      "psu_route_CFM_by_assumed_PSU_drop_Pa_at23CFM": {
+        "40": 17.38,
+        "90": 16.88,
+        "160": 16.25,
+        "250": 15.54
+      },
+      "PSU_max_device_drop_at23_CFM_Pa": -290.5,
+      "48V_sensitivity_40C_intake_Tcond54p4_C_45W_PSU_waste": {
+        "65": {
+          "cold_W": 88.3,
+          "psu_fin_refrigerant_optional_W": 28.7,
+          "sum_W": 117.0
+        },
+        "100": {
+          "cold_W": 123.5,
+          "psu_fin_refrigerant_optional_W": 39.9,
+          "sum_W": 163.5
+        },
+        "150": {
+          "cold_W": 162.9,
+          "psu_fin_refrigerant_optional_W": 52.2,
+          "sum_W": 215.1
+        },
+        "220": {
+          "cold_W": 201.7,
+          "psu_fin_refrigerant_optional_W": 64.0,
+          "sum_W": 265.7
+        }
+      }
+    }
+  },
+  "note": "48 V fan candidate same 60x60x38 footprint, three units. Native power compatibility under transients, in-device PSU loss, fan straightening, circuit leaks and cold-plate / tube transfer have not been measured. Cold air alone must not be declared capable of 360W based on its heat capacity rate."
+}
