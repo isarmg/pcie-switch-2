@@ -8,4 +8,6 @@
 - [200 W 冷凝器筛选与装壳验证](H28-CONDENSER-BUDGET.md)
 - [200 W 冷量核算](PD6-VC-200W.md) · [48 V 供电状态与接口](../mainboard/PD6-EPR-240W-QUALIFICATION.md)
 
+- [100 mm 外壳的两套机械试排和验证](DOCK-MECHANICAL-FIT.md) · [H28 布局 STEP](cad/studies/studio-dock-h28-repack-100-study.stp) · [QX19 布局 STEP](cad/studies/studio-dock-qx19-100-fit-gate.stp)
+
 当前是工程方案，冷量、实际风量和市电安全未通过实物验证。

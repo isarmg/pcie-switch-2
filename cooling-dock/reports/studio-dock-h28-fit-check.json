@@ -1,0 +1,56 @@
+{
+  "status": "Original geometry rejected; STEP intentionally shows overlap. No validated alternative assembled.",
+  "outer_envelope_mm": [
+    200,
+    200,
+    100
+  ],
+  "prior_clear_z_mm": [
+    18,
+    97
+  ],
+  "prior_placeholder_mm": [
+    99,
+    56,
+    66
+  ],
+  "Aspen_H28_mm": [
+    149.1,
+    122.6,
+    81.0
+  ],
+  "Mean_Well_LOP600_48_mm": [
+    127,
+    76.2,
+    33.5
+  ],
+  "Aspen_native_48V_drive_mm": [
+    101.6,
+    78,
+    25.4
+  ],
+  "floor_to_roof_clearance_mm": 79,
+  "part_only_height_margin_mm": -2,
+  "at_old_datum_excess_mm": {
+    "rear": 65.6,
+    "top_above_lid_underface": 4.0,
+    "right": 0.0
+  },
+  "old_datum_intersection_with_case_mm3": 34442.1,
+  "old_datum_intersection_with_cover_mm3": 18335.7,
+  "compressor_outside_old_internal_volume_mm3": 826252.56,
+  "overlap_with_prior_cooling_core_allowance_mm3": 117600.0,
+  "export_reopened_solids": 16,
+  "step_sha256": "74cd7b2b1013dcbf0ba5588ba579e3d29afda10bedaefb55ac4210ee26459ceb",
+  "source_links": {
+    "H28": "https://www.aspencompressor.com/_files/ugd/87858f_7bb0f0bc744344fdbc77687c7d75dcc3.pdf",
+    "LOP600": "https://www.meanwell.com/Upload/PDF/YFC-LOP01_en.pdf",
+    "Sanyo9GA": "https://products.sanyodenki.com/en/sanace/dc/dc-fan/9GA0624P1K03/"
+  },
+  "unverified": [
+    "mechanical fit of an alternative",
+    "finish tolerances and compressor swept movement",
+    "A/C mains protection",
+    "fan flow, condensate and condenser capacity"
+  ]
+}

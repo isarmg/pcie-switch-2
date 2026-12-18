@@ -1,0 +1,53 @@
+{
+  "status": "尺寸参考件，非装配合格。驱动未建模；未量化部位未判通过。",
+  "outer_mm": [
+    200,
+    200,
+    100
+  ],
+  "partition_static_overlap_mm3": {
+    "可拆顶框 / 吸气侧保守投影示意": 494.80084
+  },
+  "lift_projection_conflict_mm3": {},
+  "reopened_valid_solids": 22,
+  "reopened_bbox": [
+    0.0,
+    0.0,
+    0.0,
+    200.0,
+    200.0,
+    100.0
+  ],
+  "only_right_vertical_face_has_penetrations": true,
+  "layout_main_proxy_mm": [
+    51.65,
+    100.65,
+    8.0,
+    108.35,
+    157.35,
+    87.7
+  ],
+  "layout_suction_proxy_mm": [
+    6.5,
+    114.0,
+    8.0,
+    36.5,
+    144.0,
+    97.7
+  ],
+  "remaining_head_clearance_below_top_frame_at_suction_datum": -0.7,
+  "cold_air_opening_gross_mm2": 5280,
+  "cold_air_assumed_grille_65percent_60cfm_velocity_only_m_s": 8.251,
+  "drive": "DC3010 compatibility published; size not documented, not placed.",
+  "drawing_reference": "QX19 body upper datum: 78.7±1 mm; suction shoulder ends at 22.7+67 mm from foot reference; physical crest above that dimension and exact isolation/terminal height not stated.",
+  "thermal_reference": "OEM R134a table, cond 54.4°C evap 1.67°C ambient 35°C, 4500 rpm 233 W cooling/119 W power; 4000 rpm 207 W/114 W. Not rated at 40°C ambient or a whole-system result.",
+  "unknowns": [
+    "mounted isolator and tube cap height",
+    "actual connector/terminal bend envelopes",
+    "thermal bypass and installed fan curve",
+    "mains segregation design",
+    "cold contact condensation control",
+    "controller size and access"
+  ],
+  "step_sha256": "35ffd0d7142c9bfa72731f436afc358b0c1c5b735fa5ab90d02f5afe45e6c37c"
+}

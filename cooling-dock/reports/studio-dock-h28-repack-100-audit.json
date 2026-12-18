@@ -1,0 +1,97 @@
+{
+  "scope": "100 mm exact H28-series installed solid check and OEM-drive placement screen, no full fit signoff.",
+  "compressor_reference_SHA256": "7fae21a1f028c6eadee6f977234473abfbd75a8d0285f37b172b41c88c9c8141",
+  "compressor_reference_29_solids": true,
+  "exact_installed_compressor_bounds": [
+    5.0,
+    45.0,
+    9.7,
+    127.55983664165164,
+    194.34514864747769,
+    90.75546139044445
+  ],
+  "compressor_clear_of_static_parts": true,
+  "compressor_collision_volume_mm3": {},
+  "designed_static_pair_collision_mm3": {},
+  "compressor_vertical_lift_after_lid_removal_without_tubes_pass": true,
+  "compressor_headroom_to_contact_plate_underside": 3.244539,
+  "compressor_lowest_point_above_pan_mm": 0.7,
+  "pan_above_desk_mm": 6,
+  "compressor_rear_clearance_mm": 2.654851,
+  "original_cold_side_gross_floor_cut_mm2": 7986,
+  "front_conservative_bottom_aperture_mm2": 2277,
+  "front_air_velocity_at_23_CFM_and_65pct_free_m_s": 7.334,
+  "revised_cold_side_gross_floor_cut_mm2": 2586.3999999999987,
+  "revised_cold_side_air_velocity_at_60_CFM_and_65pct_free_m_s": 16.844,
+  "drive_envelope_positions_by_height_at_2mm_grid_in_same_layout": [
+    {
+      "height": 100.0,
+      "candidate_count": 0,
+      "best": null
+    },
+    {
+      "height": 105.0,
+      "candidate_count": 0,
+      "best": null
+    },
+    {
+      "height": 110.0,
+      "candidate_count": 0,
+      "best": null
+    },
+    {
+      "height": 115.0,
+      "candidate_count": 0,
+      "best": null
+    },
+    {
+      "height": 120.0,
+      "candidate_count": 0,
+      "best": null
+    },
+    {
+      "height": 125.0,
+      "candidate_count": 1288,
+      "best": [
+        1.2445386095555477,
+        [
+          52.0,
+          94.0,
+          92.0
+        ],
+        [
+          78.0,
+          101.6,
+          25.4
+        ]
+      ]
+    },
+    {
+      "height": 130.0,
+      "candidate_count": 9308,
+      "best": [
+        3.2445386095555477,
+        [
+          52.0,
+          94.0,
+          94.0
+        ],
+        [
+          78.0,
+          101.6,
+          25.4
+        ]
+      ]
+    }
+  ],
+  "warnings": [
+    "100 mm installed mechanical layout does not include a verified controller fit unless grid count supports it",
+    "AABB test is conservative; no-fit only for this sampled layout, not proof that every 100 mm concept is impossible",
+    "OEM STEP archive filename refers to 24 V exemplar; 48 V variant and pigtails need verification",
+    "the copper pipes / fin stack are a differentiated geometry concept, not a quoted or thermally verified condenser",
+    "mated AC, line bends, mount vibration, wiring and ingress paths are unvalidated",
+    "no material license presumed for redistribution of OEM CAD; STEP includes only our own traces and envelopes"
+  ],
+  "public_STEP_solids": 70,
+  "sha256_STEP": "5dc092692f371cb2173e0e686943f9fe68fc5d4d5353f57cd8130e697f2d2e41"
+}

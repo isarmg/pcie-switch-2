@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 706">
+<defs><marker id="a" markerWidth="8" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0 0L8 3.5L0 7Z" fill="#267d7b"/></marker></defs>
+<style>text{font-family:'Noto Sans CJK SC',sans-serif;fill:#173249}.h{font-size:29px;font-weight:bold}.s{font-size:18px}.k{font-size:16px}.m{font-size:13px}.dim{stroke:#4e6676;stroke-width:1.4;fill:none}.part{stroke-width:1.5}.frame{fill:#eff5f9;stroke:#688ba3;stroke-width:3}.air{stroke:#267d7b;fill:none;stroke-width:4;marker-end:url(#a)}</style>
+<rect width="960" height="706" fill="#fff"/>
+<text x="38" y="48" class="h">Mac Studio 制冷底座｜重新排布校核</text>
+<text x="38" y="81" class="s">200 × 200 × 100 mm 外包络不变　•　这里是机械试排，不是可生产装配</text>
+<g transform="translate(74,139) scale(1.92)">
+<rect x="0" y="0" width="200" height="200" rx="3" class="frame"/>
+<rect x="5" y="45" width="122.56" height="149.35" rx="3" fill="#ffe6ad" stroke="#c69538" class="part" stroke-dasharray="4 2"/>
+<rect x="7" y="5" width="127" height="33.5" rx="1" fill="#d7eacc" stroke="#78a861" class="part"/>
+<rect x="133" y="68" width="25" height="126" fill="#abc8ce" stroke="#56838c" class="part"/>
+<g fill="#dfe4ef" stroke="#6a82a6" class="part"><rect x="137" y="4" width="38" height="60"/><rect x="159" y="68" width="38" height="60"/><rect x="159" y="134" width="38" height="60"/></g>
+<path d="M172 36H216 M177 98H216 M177 164H216" class="air"/>
+<g font-size="9" text-anchor="middle"><text x="70" y="18">明纬 LOP-600-48</text><text x="70" y="30">侧立电源包络</text><text x="64" y="116">原厂水平 H28</text><text x="64" y="130">方向在平面转 90°</text><text x="64" y="144">虚线为总包络</text><text x="147" y="133" transform="rotate(-90 147 133)">规划冷凝器</text><text x="173" y="87">风扇 A</text><text x="173" y="150">风扇 B</text></g>
+</g>
+<text x="69" y="116" class="s">俯视：右侧共三路排风</text>
+<text x="37" y="546" class="k">三处进排风与服务口的内部导风罩尚待完成。</text>
+<g transform="translate(510,144)">
+<text x="0" y="-28" class="s">穿压缩机轴线的高度剖面（示意）</text>
+<rect x="0" y="0" width="385" height="308" rx="3" class="frame"/>
+<rect x="1" y="1" width="383" height="9" fill="#d6e2e8"/>
+<rect x="74" y="0" width="245" height="18" fill="#bd7254"/>
+<text x="196" y="17" text-anchor="middle" class="m">SSD 接触冷板</text>
+<rect x="22" y="30" width="233" height="250" rx="7" fill="#ffe6ad" stroke="#c69538" class="part" stroke-dasharray="5 3"/>
+<rect x="15" y="281" width="252" height="9" fill="#82a2b4"/>
+<path d="M0 263H15 M267 263H385" class="dim"/>
+<text x="274" y="260" class="m">原底面高度</text>
+<text x="274" y="280" class="m">局部压机下沉槽</text>
+<path d="M0 308H385" class="dim"/>
+<text x="133" y="302" class="m">桌面脚隙内利用空间</text>
+<text x="137" y="147" text-anchor="middle" class="s">压缩机净高 81.06 mm</text>
+<text x="137" y="178" text-anchor="middle" class="m">原壳安装区只有 79 mm</text>
+</g>
+<rect x="37" y="583" width="886" height="84" rx="8" fill="#fff3d7" stroke="#e4c581"/>
+<text x="55" y="615" class="s">尚未装进 100 mm：原厂驱动板 + 真实线束/端口 + 导风罩。</text>
+<text x="55" y="644" class="k">下沉不等于装得完；保留 240 W PD 和 200 W 制冷热目标，当前没有整机验证。</text>
+</svg>
