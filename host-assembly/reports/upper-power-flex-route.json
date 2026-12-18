@@ -1,0 +1,213 @@
+{
+  "bend_center_radius_mm": 1.65,
+  "flex_outline_width_mm": 4.5,
+  "flex_thickness_mm": 0.16,
+  "qualified_production_assembly": false,
+  "records": [
+    {
+      "backing": [
+        {
+          "closest": "host[0]",
+          "minimum_mm": 0.289819,
+          "positive_overlap_mm3": {}
+        },
+        {
+          "closest": "signal1-flex",
+          "minimum_mm": 0.55109,
+          "positive_overlap_mm3": {}
+        }
+      ],
+      "clearance_after_allowance_mm": 0.016614,
+      "flex_to_end_contact_nudge_mm3": [
+        0.12792,
+        0.12792
+      ],
+      "lane": 1,
+      "lower_approach_towards_negative_z_2mm": {
+        "closest": "signal1-flex",
+        "minimum_mm": 0.54,
+        "positive_overlap_mm3": {}
+      },
+      "nominal": {
+        "closest": "host[0]",
+        "minimum_mm": 0.459871,
+        "positive_overlap_mm3": {}
+      },
+      "nominal_flex_to_lid_mm": 2.4,
+      "nominal_flex_to_shell_mm": 0.459871,
+      "upper_approach_towards_positive_x": {
+        "0.48": {
+          "closest": "host[0]",
+          "minimum_mm": 0.289819,
+          "positive_overlap_mm3": {}
+        },
+        "0.68": {
+          "closest": "host[0]",
+          "minimum_mm": 0.089819,
+          "positive_overlap_mm3": {}
+        },
+        "0.78": {
+          "closest": "host[0]",
+          "minimum_mm": 0.0,
+          "positive_overlap_mm3": {
+            "host[0]": 0.128174
+          }
+        },
+        "0.88": {
+          "closest": "host[0]",
+          "minimum_mm": 0.0,
+          "positive_overlap_mm3": {
+            "host[0]": 1.407374
+          }
+        },
+        "1.0": {
+          "closest": "host[0]",
+          "minimum_mm": 0.0,
+          "positive_overlap_mm3": {
+            "host[0]": 2.942414
+          }
+        }
+      },
+      "y": -24.8
+    },
+    {
+      "backing": [
+        {
+          "closest": "host[0]",
+          "minimum_mm": 0.29,
+          "positive_overlap_mm3": {}
+        },
+        {
+          "closest": "signal2-flex",
+          "minimum_mm": 0.55109,
+          "positive_overlap_mm3": {}
+        }
+      ],
+      "clearance_after_allowance_mm": 0.016795,
+      "flex_to_end_contact_nudge_mm3": [
+        0.12792,
+        0.12792
+      ],
+      "lane": 2,
+      "lower_approach_towards_negative_z_2mm": {
+        "closest": "signal2-flex",
+        "minimum_mm": 0.54,
+        "positive_overlap_mm3": {}
+      },
+      "nominal": {
+        "closest": "host[0]",
+        "minimum_mm": 0.46,
+        "positive_overlap_mm3": {}
+      },
+      "nominal_flex_to_lid_mm": 2.4,
+      "nominal_flex_to_shell_mm": 0.46,
+      "upper_approach_towards_positive_x": {
+        "0.48": {
+          "closest": "host[0]",
+          "minimum_mm": 0.29,
+          "positive_overlap_mm3": {}
+        },
+        "0.68": {
+          "closest": "host[0]",
+          "minimum_mm": 0.09,
+          "positive_overlap_mm3": {}
+        },
+        "0.78": {
+          "closest": "host[0]",
+          "minimum_mm": 0.0,
+          "positive_overlap_mm3": {
+            "host[0]": 0.12792
+          }
+        },
+        "0.88": {
+          "closest": "host[0]",
+          "minimum_mm": 0.0,
+          "positive_overlap_mm3": {
+            "host[0]": 1.40712
+          }
+        },
+        "1.0": {
+          "closest": "host[0]",
+          "minimum_mm": 0.0,
+          "positive_overlap_mm3": {
+            "host[0]": 2.94216
+          }
+        }
+      },
+      "y": 7.5
+    },
+    {
+      "backing": [
+        {
+          "closest": "host[0]",
+          "minimum_mm": 0.289819,
+          "positive_overlap_mm3": {}
+        },
+        {
+          "closest": "signal3-flex",
+          "minimum_mm": 0.55109,
+          "positive_overlap_mm3": {}
+        }
+      ],
+      "clearance_after_allowance_mm": 0.016614,
+      "flex_to_end_contact_nudge_mm3": [
+        0.12792,
+        0.12792
+      ],
+      "lane": 3,
+      "lower_approach_towards_negative_z_2mm": {
+        "closest": "signal3-flex",
+        "minimum_mm": 0.54,
+        "positive_overlap_mm3": {}
+      },
+      "nominal": {
+        "closest": "host[0]",
+        "minimum_mm": 0.459871,
+        "positive_overlap_mm3": {}
+      },
+      "nominal_flex_to_lid_mm": 2.4,
+      "nominal_flex_to_shell_mm": 0.459871,
+      "upper_approach_towards_positive_x": {
+        "0.48": {
+          "closest": "host[0]",
+          "minimum_mm": 0.289819,
+          "positive_overlap_mm3": {}
+        },
+        "0.68": {
+          "closest": "host[0]",
+          "minimum_mm": 0.089819,
+          "positive_overlap_mm3": {}
+        },
+        "0.78": {
+          "closest": "host[0]",
+          "minimum_mm": 0.0,
+          "positive_overlap_mm3": {
+            "host[0]": 0.128174
+          }
+        },
+        "0.88": {
+          "closest": "host[0]",
+          "minimum_mm": 0.0,
+          "positive_overlap_mm3": {
+            "host[0]": 1.407374
+          }
+        },
+        "1.0": {
+          "closest": "host[0]",
+          "minimum_mm": 0.0,
+          "positive_overlap_mm3": {
+            "host[0]": 2.942414
+          }
+        }
+      },
+      "y": 24.8
+    }
+  ],
+  "source_sha256": "8ace5be16fb27d453f946b7a57aea85388e8177a0929ed5866a78d0c0538913c",
+  "stiffener_and_adhesive_mm": 0.32,
+  "stiffener_outline_mm": [
+    4.92,
+    2.6
+  ],
+  "without_supplier_body_or_tooling_validation": true
+}
