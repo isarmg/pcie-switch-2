@@ -1,8 +1,6 @@
 """Give STEP files a stable, labeled, layered assembly tree."""
-import argparse
-from pathlib import Path
 import cadquery as cq
-from battery_host_check import read
+from step_io import read
 
 def export_groups(src, dst):
     solids=read(src)
@@ -17,7 +15,7 @@ def export_groups(src, dst):
                    enumerate([(tier,row) for tier in ('Upper','Lower') for row in (1,2,3)],8)]),
         ('Unselected socket envelopes', [(f'{tier} receptacle envelope {row}',i) for i,(tier,row) in
                    enumerate([(tier,row) for tier in ('Upper','Lower') for row in (1,2,3)],14)]),
-        ('Battery assembly', [('Lower continuous cell cradle',20),('Upper continuous cell cradle',21)] +
+        ('Battery assembly', [('Lower battery holder half',20),('Upper battery holder half',21)] +
                            [(f'Cell B{n}',i) for i,n in enumerate((1,2,3,4,5,8,6,7),22)] +
                            [(f'Protection card {n}',i) for i,n in enumerate(range(1,5),30)] +
                            [(f'Protection card component envelope {n}',i) for i,n in enumerate(range(1,9),34)]),
@@ -40,12 +38,3 @@ def export_groups(src, dst):
     text=dst.read_text()
     assert all(f"'{g}'" in text for g,_ in groups)
     print(dst.name,len(groups),len(again))
-
-if __name__=='__main__':
-    p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('source_dir',type=Path)
-    p.add_argument('--out',type=Path,required=True)
-    args=p.parse_args()
-    args.out.mkdir(parents=True,exist_ok=True)
-    for name in ('storage-mini-upright.stp','storage-mini-ssd-down.stp'):
-        export_groups(args.source_dir/name,args.out/name)

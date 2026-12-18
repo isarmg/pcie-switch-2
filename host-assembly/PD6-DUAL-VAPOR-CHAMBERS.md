@@ -1,8 +1,8 @@
-# Two separate 2 mm sealed vapor chambers, PD6 host candidate
+# Two separate 2 mm sealed vapor chambers: PD6 thermal-stack study
 
-现行无台阶 2 mm 平盖与上移 1 mm 后的上层铜件名义接触；下文的温度数据不等同于实测接触热阻。CPU 上方净高增加 1 mm，导热连接不在本次几何验收范围内。
+本页主体为固定旧版的双均热板结构研究；其中 3 mm 外壳、支架、层叠位置和整机干涉数值不是现行机械结果。[现行整机 STEP](README.md)使用 2 mm 外壳。现行无台阶 2 mm 平盖与上移 1 mm 后的上层铜件名义接触；下文的温度数据不等同于实测接触热阻。CPU 上方净高增加 1 mm，导热连接不在本次几何验收范围内。
 
-The latest configuration substitutes two full layer parts, not heat pipes
+The study configuration substitutes two full layer parts, not heat pipes
 stacked on solid copper: one at service Z 31.6–33.6 mm (CPU/lower drive
 bay), one at Z 39.6–41.6 mm (between E1.S layers). The two existing
 6 mm drive tiers, 19 mm cell bay, 1 mm battery-facing board backing, 3 mm
@@ -29,9 +29,7 @@ heat rejection, device-to-chamber contact, and the complete dock interface.
 Do not reuse the numerical temperatures from the earlier solid copper
 thermal network as predicted performance of this option.
 
-Reproduce and reopen:
-`python pd6_dock_mount.py --out /tmp/pd6-vc`.
-Output STEP is an external fit model, not the commercial chamber construction.
+For the original fit study, see the [pinned model-generation source](https://github.com/isarmg/storage-mini/blob/436685b16140cd2a5233afe9f16dba9884d6f45e/host-assembly/source/pd6_dock_mount.py) and [pinned readback report](https://github.com/isarmg/storage-mini/blob/436685b16140cd2a5233afe9f16dba9884d6f45e/host-assembly/reports/pd6-dual-vapor-chambers.json). Its output is a study envelope, not the current host or a commercial chamber construction.
 
 The space above the middle vapor chamber around the upper E1.S is occupied
 by two solid copper infills of 6.2 mm nominal height (Z41.6–47.8). All three
@@ -41,14 +39,8 @@ the cards or creating fragile sub-mm copper webs. Geometry asserts that
 both infills reach the cold lid and middle chamber at nonzero face area.
 Actual interface material, loading, flatness and retention remain open.
 
-## 整机装配核对
+## 研究版整机回读
 
-以同一套 G4 坐标将[电池和保护板支架](BATTERY-CONTOUR-CRADLE.md)放入整机，取代旧版零散支撑和矩形保护板占位。保留原外壳，两片支架、八节 18650 和四块保护板尺寸样件均进入整机；不改用户自定的固定方式。386H、四个内存和三个电源/接口器件的封装包络按当前主板装配高度放入。在未选定真实保护板和 USB-C 插座前，尺寸样件不能当作最终零件。
+旧研究版的两份 STEP 各 51 个实体，记录了当时双均热板与配合包络的几何。旧模型两个后置 USB‑C 候选包络各与旧上半支架相交 18.534 mm³（Z20.9–23.8 mm）；旧 CPU 量规至第一块均热板名义间距 3.534 mm。两项均见[固定版本报告](https://github.com/isarmg/storage-mini/blob/436685b16140cd2a5233afe9f16dba9884d6f45e/host-assembly/reports/pd6-dual-vapor-chambers.json)，不转用到现行支架或整机。
 
-同一命令输出两个 STEP：`Storage-Mini-host.upright.study.step` 为维修正放视角，`Storage-Mini-host.study.step` 为 SSD 一侧向下、与制冷底座接触的视角。两者都从 STEP 重读验证，记录在 [装配检查](reports/pd6-dual-vapor-chambers.json)。
-
-此项只检查几何。CPU 量规顶面到第一块均热板的距离是结构预算，尚无实物接触或热阻数据，不能当作导热垫厚度；压紧结构、CPU 热接触和温升还需验证。
-
-后置 USB‑C 的壳体开口保留原位；插座为未定型预留包络，不进入实体 STEP。若报告中的 `rear_USB_C_battery_interference` 显示相交，不能据此批准插座：下一步以真实料号和装配图重验下缘，不能把相交视为已由外壳开孔解决。
-
-本次两个端口各与上半支架相交 **18.534 mm³**，相交段为壳底基准 **Z20.9–23.8 mm**；未与八个电芯或保护板尺寸样件相交。CPU 封装顶面量规至均热板的名义距离为 **3.534 mm**。两份 STEP 各 51 个实体，原外壳和支架不改。
+[现行电芯与保护板支架](BATTERY-CONTOUR-CRADLE.md)与[现行整机](README.md)分别提供更新后的机械文件。导热件压紧、热阻和温升须用实际硬件验证；未定型 USB‑C 插座不在实体 STEP 内，实体尺寸及插拔仍须另验。

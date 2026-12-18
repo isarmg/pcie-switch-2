@@ -1,9 +1,11 @@
-# Storage Mini 电池固定支架
+# Storage Mini 电池支架
 
 [支架 STEP](cad/parts/storage-mini-battery-holder.stp) · [装壳验配 STEP](cad/assemblies/storage-mini-battery-holder-fit.stp) · [整机正放 STEP](cad/assemblies/storage-mini-upright.stp) · [硬盘朝下 STEP](cad/assemblies/storage-mini-ssd-down.stp)
 
-8 节 18650 保持原排布。每节在同一块下支架内由左下、右下两条圆弧承托；每条约 17.6°，沿电芯轴向连续 60.2 mm，末端各留 2.5 mm。弧托背面与邻近侧壁连成实体，背托延伸接到前、后端壁。上架只用短平面限位，不增加弧托。原端子和走线开口保留，四角保护板继续由同一托架定位（13 × 10 × 1.6 mm 工程占位）。不增设卡扣、螺孔或机壳开孔。
+按 2 mm 外壳的内轮廓生成一整块材料，布尔减去 8 道 Ø19 mm 电芯圆柱槽、原端子通道及四角保护板槽，再在电芯轴线高度 Z13.50 mm 水平分成上下两件。不加独立托片、卡扣、螺孔或凸台。
 
-沿用 2 mm G4 外壳、19 mm 电池舱和 18.6 mm 支架高度。两份整机均重开验证七组、50 个实体；只有支架两件改变，其他 48 件各自的位置、六面包络和体积与原基线一致。16 条弧托的前后端分别验证搭接，最小几何搭接体积约 0.232 mm³；它不是受力强度值。仍需样件检验绝缘皮、实际线束净空、泄压、装配公差及机械强度。
+支架高度范围为 Z4.20–22.80 mm，电芯原位不变。圆柱在主体截面自然贯通顶底，各开口约 3.88 mm，不向电芯上方或下方铺料。主体孔互不相交，局部最薄孔间材料 0.60 mm；在 B6/B7 附近仅保留必要的既有端子通道，局部有意连通。保护板槽验证了底托与横向限位，未验证向上止退，不拿元器件干涉当限位。
 
-[支架几何验收](reports/battery-contour-check.json) · [整机逐件差分](reports/battery-host-replacement-check.json) · [现行复算入口](README.md)
+正放、硬盘朝下均按原分组重开，50 个实体，仅两块支架改变，其余 48 件位置、尺寸包络、体积不变（含电芯及保护板）。这是 CAD 几何复核，不替代实物装配、振动或绝缘测试。
+
+[现行生成入口](README.md) · [支架几何校核](reports/battery-contour-check.json) · [整机逐件报告](reports/battery-host-replacement-check.json) · [STEP 校验值](reports/SHA256SUMS)

@@ -1,9 +1,9 @@
-4e3cf231db352d34c9004298265bafd0acbc36f8b9788ae344fd3401e202b089  ../cad/assemblies/storage-mini-battery-holder-fit.stp
-a67dbc1ec0fae7b45b0fab62e45de9c358c573a50df393b87944b3bfb7338f39  ../cad/assemblies/storage-mini-ssd-down.stp
-74a4beb099f03b834a7c8d2221001a6b87483e4be32311b4634353099eb12b69  ../cad/assemblies/storage-mini-upright.stp
+325de6f710a1041d743f10736300cf04ffc39b4b8109d66414cc856a0f6e8388  ../cad/assemblies/storage-mini-battery-holder-fit.stp
+4413630ab35d87d1e783362ecd3dbb187e7b957891a1ed65e2fb31c8d8cf7513  ../cad/assemblies/storage-mini-ssd-down.stp
+8ace5be16fb27d453f946b7a57aea85388e8177a0929ed5866a78d0c0538913c  ../cad/assemblies/storage-mini-upright.stp
 9067e8f6a51b08db52ebd3d8560dabcdf4324013b305c04f304e215850abd5bf  ../cad/parts/e1s-5.9mm-reference-pcb.stp
 71cf50f5547a3cc94b89e6eeb76b6056dc6733f232fbbdd11b95a5182ca0317c  ../cad/parts/micron-7450-e1s-mechanical-reference.stp
-d952f842e6deb5ae38394ef7e2a822cad6dd9f2183cdf47f00fe97e532a578ae  ../cad/parts/storage-mini-battery-holder.stp
+b9e9d88dcf16106727a739585223d61fa71dc20c62ed0e28478f1747f0082b72  ../cad/parts/storage-mini-battery-holder.stp
 056100d73aef8e7b78cfb474d1b71abcbce23e826f88b0ca387fc9542a0a6917  ../cad/parts/storage-mini-middle-vapor-chamber-copper.stp
 dc15cb96d5f888924389cd3272a7cdf6b0708c6199b79202e052ee253dce253c  ../cad/reference/lower-direct-solder-space-study.stp
 adc8c230be5e640164155260d2415c5198e7577844d4b44628c48fb5012b679f  ../cad/reference/upper-c-flex-btb-space.stp

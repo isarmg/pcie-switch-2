@@ -1,19 +1,17 @@
-"""Inset independent top panel into the full-height G4 shell with no ledge."""
+"""Generate the flush inset shell/cover parts, or verify them in a full host STEP."""
 import argparse
 import json
 from pathlib import Path
 
-import cadquery as cq
-from battery_host_check import LABELS, read
-from flat_housing import WALL, JOINT, geometry as flat_geometry, overlap
+from flat_housing import WALL, JOINT, shell_below_joint, overlap
 from full_contour import HEIGHT, prism, export
-from ssd_cover import write_assembly
+from step_io import read
 
 TOL = 1e-5
 
 
 def geometry():
-    base, _ = flat_geometry()
+    base = shell_below_joint()
     rim = prism(0,JOINT,HEIGHT).cut(prism(WALL,JOINT-.01,HEIGHT+.01),tol=1e-7)
     body=base.fuse(rim,tol=1e-7).clean()
     cover=prism(WALL,JOINT,HEIGHT)
@@ -46,51 +44,29 @@ def check(parts,inverted=False):
     assert cover.cut(target,tol=1e-7).Volume()<.01
     return overlap(parts,[0,1])
 
+def export_parts(out):
+    out.mkdir(parents=True, exist_ok=True)
+    paths = [out / name for name in ("storage-mini-housing-body.stp", "storage-mini-ssd-cover.stp")]
+    for solid, path in zip(geometry(), paths, strict=True):
+        export(solid, path)
+    parts = [read(path) for path in paths]
+    assert all(len(part) == 1 for part in parts)
+    return check([part[0] for part in parts])
 
-def shape_datum(s):
-    b=s.BoundingBox()
-    return [getattr(b,k) for k in ('xmin','xmax','ymin','ymax','zmin','zmax')]+[s.Volume()]
 
-
-def run(source,old_fit,out):
-    parts=read(source)
-    original_internals=[shape_datum(s) for s in parts[2:]]
-    assert len(parts)==52
-    body,cover=geometry()
-    parts[:2]=[body,cover]
-    # All inside parts stay where they were. The two copper contact pads
-    # must still meet the inset plate in the reopened geometry.
-    out.mkdir(parents=True,exist_ok=True)
-    up,down=(out/f'storage-mini-{p}.stp' for p in ('upright','ssd-down'))
-    write_assembly(parts,up,LABELS)
-    write_assembly([s.rotate((0,0,0),(0,1,0),180).translate((0,0,HEIGHT))
-                    for s in parts],down,LABELS)
-    u,d=read(up),read(down)
-    for s,old in zip(u[2:],original_internals,strict=True):
-        assert max(abs(a-b) for a,b in zip(shape_datum(s),old,strict=True))<.01
-    for s in u[8:10]:
-        assert abs(s.BoundingBox().zmax-u[1].BoundingBox().zmin)<TOL
-        assert s.translate((0,0,.01)).intersect(u[1],tol=1e-7).Volume()>1
-    checks=(check(u),check(d,True))
-    export(body,out/'storage-mini-housing-body.stp')
-    export(cover,out/'storage-mini-ssd-cover.stp')
-    fit=read(old_fit)
-    assert len(fit)==23
-    fit[0]=body
-    overlap(fit,[0])
-    export(cq.Compound.makeCompound(fit),out/'storage-mini-battery-holder-fit.stp')
-    report=dict(outer_mm=[127,127,50.8],top_panel_mm=[123,123,2],
-                inset_per_side_mm=2,step=False,top_surfaces_flush=True,
-                nominal_lateral_fit_clearance_mm=0,internal_parts_unchanged=50,
-                enclosure_pair_checks_upright=checks[0],enclosure_pair_checks_ssd_down=checks[1],
-                copper_cover_contact_restored=True)
-    (out/'inset-cover-check.json').write_text(json.dumps(report,indent=2)+'\n')
-    print(report)
-
-if __name__=='__main__':
-    p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('source',type=Path)
-    p.add_argument('old_fit',type=Path)
-    p.add_argument('--out',type=Path,required=True)
-    args=p.parse_args()
-    run(args.source,args.old_fit,args.out)
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--parts-out", type=Path, help="Export separate shell and cover STEP files")
+    mode.add_argument("--assembly", type=Path, help="Check only; do not modify an existing full host STEP")
+    parser.add_argument("--ssd-down", action="store_true")
+    args = parser.parse_args()
+    if args.parts_out:
+        if args.ssd_down:
+            parser.error("--ssd-down applies only to --assembly")
+        checks = export_parts(args.parts_out)
+    else:
+        parts = read(args.assembly)
+        assert len(parts) == 50, "Expected the current grouped host, with 50 solids"
+        checks = check(parts, args.ssd_down)
+    print(json.dumps({"enclosure_boolean_pair_checks": checks, "wall_mm": WALL, "inset_mm": WALL}))

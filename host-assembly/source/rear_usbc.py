@@ -2,6 +2,7 @@
 import argparse, json
 from pathlib import Path
 import cadquery as cq
+from flat_housing import rear_slot
 from full_contour import WALL, HEIGHT, prism, export, profile, wire
 from host_placement import BOARD_TOP, layout, CPU
 from cable_direct import make
@@ -13,10 +14,6 @@ PORTS={
  'J1':(-PORT_PITCH/2,'USB-C data / integrated Thunderbolt 4 candidate'),
  'J2':( PORT_PITCH/2,'USB-C EPR input, 48 V / 5 A target'),
 }
-
-def rear_slot(x,y,z,long,short,run):
-    plane=cq.Plane(origin=(x,y,z), xDir=(1,0,0), normal=(0,-1,0))
-    return cq.Workplane(plane).slot2D(long,short,90).extrude(-run).val()
 
 def build(out):
     p=out/'pd6-assembly-with-host-placement.step'

@@ -3,7 +3,7 @@ import argparse
 import json
 from pathlib import Path
 import cadquery as cq
-from battery_host_check import read
+from step_io import read
 from full_contour import export
 
 TOL=1e-4

@@ -1,6 +1,6 @@
 # Lower E1.S direct-SMT card-height screen
 
-Baseline: isarmg/storage-mini fc38fc7b4ad221212e1f0294f0454d18161b8ac6, host-assembly/cad/assemblies/storage-mini-upright.stp. Git blob b52573eaeb8331955cb6b234c9c0e20809581399. SHA-256 efbc57bf3942103e244f1e5d2ff31ab3f9f253d1447ddeea52dcd91ec09ea05d. Run `python host-assembly/source/lower_height_audit.py /path/to/storage-mini-upright.stp --sweep` with CadQuery. Geometry and screening only, not a part approval.
+Pinned input: [upright STEP at `fc38fc7b`](https://github.com/isarmg/storage-mini/blob/fc38fc7b4ad221212e1f0294f0454d18161b8ac6/host-assembly/cad/assemblies/storage-mini-upright.stp). Obtain that exact file; [current main](README.md) has a revised battery assembly and is not accepted by this replay. Git blob b52573eaeb8331955cb6b234c9c0e20809581399. SHA-256 efbc57bf3942103e244f1e5d2ff31ab3f9f253d1447ddeea52dcd91ec09ea05d. Run `python host-assembly/source/lower_height_audit.py /path/to/storage-mini-upright.stp --sweep` with CadQuery. Geometry and screening only, not a part approval.
 
 ## Official drawing cross-check
 
@@ -16,7 +16,7 @@ No current manufacturer offering was verified as both a fitting high-stack singl
 
 ## Geometry and assumptions
 
-PCB top Z26.8, current packaged placeholders peak Z28.400 (CPU 28.066), existing lower 2 mm VC Z32.60–34.60. Current lower units Z34.715–40.485 and card center Z37.6. Fixed middle VC planar lower face at Z40.60; its side rail projections start lower but are outside current drive lanes. 6 mm symmetric envelope for alternate SSD is an assumption, not evidence of product tolerance.
+PCB top Z26.8, current packaged placeholders peak Z28.400 (CPU 28.066), existing lower 2 mm VC Z32.60–34.60. Pinned-study lower units Z34.715–40.485 and card center Z37.6. Fixed middle VC planar lower face at Z40.60; its side rail projections start lower but are outside the pinned drive lanes. 6 mm symmetric envelope for alternate SSD is an assumption, not evidence of product tolerance.
 
 A proposed relocated lower VC plane with worst-case residual 0.20: H >= (28.40−26.80)+3.00+.35+2.00+.60+.20 = 7.75 mm. Nominal interface .35 = .15 remaining combined clearance/TIM and .20 local budget; additional .60 arithmetic tolerance .10 connector siting + .10 VC flatness + .10 PCB + .15 occupied component + .15 mating/load displacement. Numbers are engineering allowances, not controlled manufacturing data. No thinning/milling the sealed VC. Do not combine the assumed stack with real sign-off without replacing these numbers.
 
