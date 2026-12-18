@@ -1,0 +1,126 @@
+{
+  "current_battery_max_z_mm": 22.8,
+  "input_step_sha256": "8ace5be16fb27d453f946b7a57aea85388e8177a0929ed5866a78d0c0538913c",
+  "lower_parts": [
+    2,
+    3,
+    4,
+    11,
+    12,
+    13,
+    17,
+    18,
+    19,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "lower_vs_current_battery_min_z_separation_mm": 0.3,
+  "lower_vs_shell": {
+    "11": {
+      "max_swept_intersection_mm3": 0.0,
+      "minimum_swept_gap_mm": 1.511564
+    },
+    "12": {
+      "max_swept_intersection_mm3": 0.0,
+      "minimum_swept_gap_mm": 3.89
+    },
+    "13": {
+      "max_swept_intersection_mm3": 0.0,
+      "minimum_swept_gap_mm": 1.511564
+    },
+    "17": {
+      "max_swept_intersection_mm3": 0.0,
+      "minimum_swept_gap_mm": 1.141911
+    },
+    "18": {
+      "max_swept_intersection_mm3": 0.0,
+      "minimum_swept_gap_mm": 2.27
+    },
+    "19": {
+      "max_swept_intersection_mm3": 0.0,
+      "minimum_swept_gap_mm": 1.141911
+    },
+    "2": {
+      "max_swept_intersection_mm3": 0.0,
+      "minimum_swept_gap_mm": 2.0
+    },
+    "3": {
+      "max_swept_intersection_mm3": 0.0,
+      "minimum_swept_gap_mm": 2.0
+    },
+    "4": {
+      "max_swept_intersection_mm3": 0.0,
+      "minimum_swept_gap_mm": 1.25
+    },
+    "42": {
+      "max_swept_intersection_mm3": 0.0,
+      "minimum_swept_gap_mm": 23.5
+    },
+    "43": {
+      "max_swept_intersection_mm3": 0.0,
+      "minimum_swept_gap_mm": 8.8
+    },
+    "44": {
+      "max_swept_intersection_mm3": 0.0,
+      "minimum_swept_gap_mm": 24.8
+    },
+    "45": {
+      "max_swept_intersection_mm3": 0.0,
+      "minimum_swept_gap_mm": 24.8
+    },
+    "46": {
+      "max_swept_intersection_mm3": 0.0,
+      "minimum_swept_gap_mm": 24.8
+    },
+    "47": {
+      "max_swept_intersection_mm3": 0.0,
+      "minimum_swept_gap_mm": 15.070631
+    },
+    "48": {
+      "max_swept_intersection_mm3": 0.0,
+      "minimum_swept_gap_mm": 8.679961
+    },
+    "49": {
+      "max_swept_intersection_mm3": 0.0,
+      "minimum_swept_gap_mm": 24.34306
+    }
+  },
+  "production_released": false,
+  "solids": 50,
+  "straight_vertical_connector_corridors": [
+    {
+      "complete_vertical_corridor_copper_intersection_mm3": 0.0,
+      "same_xy_plate_covered_section_mm2": 0.0,
+      "same_xy_unblocked_section_mm2": 226.083,
+      "socket_bbox_footprint_mm2": 226.083,
+      "socket_index": 17,
+      "solder_plane_to_socket_bottom_mm": 7.69
+    },
+    {
+      "complete_vertical_corridor_copper_intersection_mm3": 0.0,
+      "same_xy_plate_covered_section_mm2": 0.0,
+      "same_xy_unblocked_section_mm2": 226.083,
+      "socket_bbox_footprint_mm2": 226.083,
+      "socket_index": 18,
+      "solder_plane_to_socket_bottom_mm": 7.69
+    },
+    {
+      "complete_vertical_corridor_copper_intersection_mm3": 0.0,
+      "same_xy_plate_covered_section_mm2": 0.0,
+      "same_xy_unblocked_section_mm2": 226.083,
+      "socket_bbox_footprint_mm2": 226.083,
+      "socket_index": 19,
+      "solder_plane_to_socket_bottom_mm": 7.69
+    }
+  ],
+  "sweep_z_mm": [
+    0,
+    30
+  ]
+}

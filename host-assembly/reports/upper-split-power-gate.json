@@ -1,0 +1,88 @@
+{
+  "dc_screen": {
+    "peak_37p5w": {
+      "copper_W": 0.453923,
+      "current_A": 3.369119,
+      "drive_V": 11.130505,
+      "each_contact_W": 0.056755,
+      "input_minimum_for_10p8_V": 11.077742,
+      "loop_ohm": 0.079989789
+    },
+    "peak_stressed_contacts": {
+      "copper_W": 0.459645,
+      "current_A": 3.390288,
+      "drive_V": 11.061006,
+      "each_contact_W": 0.114941,
+      "input_minimum_for_10p8_V": 11.147187,
+      "loop_ohm": 0.099989789
+    },
+    "peak_thin_flex": {
+      "copper_W": 1.517684,
+      "current_A": 3.464724,
+      "drive_V": 10.823372,
+      "each_contact_W": 0.060022,
+      "input_minimum_for_10p8_V": 11.377876,
+      "loop_ohm": 0.166428199
+    },
+    "run_25w": {
+      "copper_W": 0.198474,
+      "current_A": 2.227807,
+      "drive_V": 11.221798,
+      "each_contact_W": 0.024816,
+      "input_minimum_for_10p8_V": 10.985162,
+      "loop_ohm": 0.079989789
+    }
+  },
+  "input_step_sha256": "8ace5be16fb27d453f946b7a57aea85388e8177a0929ed5866a78d0c0538913c",
+  "landing_stencil_mm": [
+    4.92,
+    2.6
+  ],
+  "mating_stack_mm": 0.7,
+  "no_new_flex_trace_layout_or_mating_tool_test": true,
+  "placements": [
+    {
+      "assembly_conflicts": [],
+      "end": "upper",
+      "land_contact_nudge_mm3": 0.12792,
+      "shell_gap_mm": 0.769819,
+      "y_center_mm": -24.8
+    },
+    {
+      "assembly_conflicts": [],
+      "end": "mainboard",
+      "land_contact_nudge_mm3": 0.12792,
+      "shell_gap_mm": 3.149819,
+      "y_center_mm": -24.8
+    },
+    {
+      "assembly_conflicts": [],
+      "end": "upper",
+      "land_contact_nudge_mm3": 0.12792,
+      "shell_gap_mm": 0.77,
+      "y_center_mm": 7.5
+    },
+    {
+      "assembly_conflicts": [],
+      "end": "mainboard",
+      "land_contact_nudge_mm3": 0.12792,
+      "shell_gap_mm": 3.15,
+      "y_center_mm": 7.5
+    },
+    {
+      "assembly_conflicts": [],
+      "end": "upper",
+      "land_contact_nudge_mm3": 0.12792,
+      "shell_gap_mm": 0.769819,
+      "y_center_mm": 24.8
+    },
+    {
+      "assembly_conflicts": [],
+      "end": "mainboard",
+      "land_contact_nudge_mm3": 0.12792,
+      "shell_gap_mm": 3.149819,
+      "y_center_mm": 24.8
+    }
+  ],
+  "upper_z_center_mm": 45.1
+}

@@ -7,6 +7,8 @@
 | 下排 3 盘 | 1C 母座直接焊在主板，不用转接板或排线 | 原卡边中心高出板顶 10.8 mm，普通 4.05 mm 直焊母座无法对位；高款母座与下盘独立做适配 |
 | 上排 3 盘 | 三个 1C 母座装在一块小板，软排线回主板 | 已校核一块 91 × 6.05 × 0.8 mm 的小板、三条 C 形软板路径及两端按压式 BTB 子母座包络；实际料号和电气未定版 |
 
+[最新现版整机验配与上排独立供电候选](SIX-DRIVE-INTEGRATION-GATE.md)：以 50 实体正放 STEP 重测下排开盖路径及直焊穿越空间，对上排六个独立电源插接位置完成名义包络检查。仍是工程校核，不代替正式器件选型与整机布线。
+
 ## 上排：C 形软排线与按压子母座
 
 [上排小板、子母座包络及 C 形软板 STEP](cad/reference/upper-c-flex-btb-space.stp) · [侧向示意](cad/reference/upper-c-flex-btb-section.svg) · [校核](reports/upper-c-flex-btb-check.json) · [生成源码](source/upper_btb_c_loop.py)
