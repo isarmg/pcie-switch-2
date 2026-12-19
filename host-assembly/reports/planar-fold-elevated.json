@@ -1,0 +1,790 @@
+{
+  "already_raised_before_this_check_mm": 0.3,
+  "battery_witness_top_nominal_z_mm": 22.8,
+  "cannot_count_elevated_path_as_full_path": true,
+  "checked_upper_support_under_pivot_stations": 4,
+  "lowest_engaged_bearing_z_mm": 23.1,
+  "parts": {
+    "x+12.1_+1_isolation": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+12.1_+1_pcb": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+12.1_+1_stem": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.435,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.4,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+12.1_+1_vapor": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+12.1_-1_isolation": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+12.1_-1_pcb": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+12.1_-1_stem": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.435,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.4,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+12.1_-1_vapor": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+14.7_+1_isolation": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+14.7_+1_pcb": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+14.7_+1_stem": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.435,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.4,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+14.7_+1_vapor": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+14.7_-1_isolation": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+14.7_-1_pcb": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+14.7_-1_stem": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.435,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.4,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+14.7_-1_vapor": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+17.3_+1_isolation": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+17.3_+1_pcb": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+17.3_+1_stem": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.435,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.4,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+17.3_+1_vapor": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+17.3_-1_isolation": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+17.3_-1_pcb": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+17.3_-1_stem": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.435,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.4,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+17.3_-1_vapor": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+19.9_+1_isolation": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+19.9_+1_pcb": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+19.9_+1_stem": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.435,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.4,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+19.9_+1_vapor": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+19.9_-1_isolation": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+19.9_-1_pcb": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+19.9_-1_stem": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.435,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.4,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+19.9_-1_vapor": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-12.1_+1_isolation": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-12.1_+1_pcb": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-12.1_+1_stem": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.435,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.4,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-12.1_+1_vapor": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-12.1_-1_isolation": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-12.1_-1_pcb": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-12.1_-1_stem": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.435,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.4,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-12.1_-1_vapor": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-14.7_+1_isolation": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-14.7_+1_pcb": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-14.7_+1_stem": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.435,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.4,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-14.7_+1_vapor": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-14.7_-1_isolation": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-14.7_-1_pcb": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-14.7_-1_stem": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.435,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.4,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-14.7_-1_vapor": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-17.3_+1_isolation": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-17.3_+1_pcb": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-17.3_+1_stem": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.435,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.4,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-17.3_+1_vapor": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-17.3_-1_isolation": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-17.3_-1_pcb": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-17.3_-1_stem": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.435,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.4,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-17.3_-1_vapor": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-19.9_+1_isolation": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-19.9_+1_pcb": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-19.9_+1_stem": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.435,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.4,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-19.9_+1_vapor": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-19.9_-1_isolation": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-19.9_-1_pcb": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-19.9_-1_stem": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.435,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.4,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-19.9_-1_vapor": {
+      "side_walls_and_vapor_chambers_only": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "whole_host": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    }
+  },
+  "phase_minimums": {
+    "side_walls_and_vapor_chambers_only": [
+      0.3421809,
+      "x+12.1_+1_isolation",
+      "shell"
+    ],
+    "whole_host": [
+      0.3421809,
+      "x+12.1_+1_isolation",
+      "shell"
+    ]
+  },
+  "within_final_angle_deg": 2.0
+}

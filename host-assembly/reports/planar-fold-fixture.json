@@ -1,0 +1,2699 @@
+{
+  "actuator_retention_strength_or_final_pack_fastening_verified": false,
+  "angle_error_deg_in_closed_attitude": 2.0,
+  "blade_width_mm": 0.44,
+  "bore_radius_mm": 0.113,
+  "candidate_positive_hits": [],
+  "collar_radius_mm": 0.19,
+  "component_count": 64,
+  "four_station_minimum_install_fold_reposition_lift_mm": {
+    "engaged": [
+      0.1,
+      "x+16_side+1_ax+12.1_stem",
+      "host[21]"
+    ],
+    "fold": [
+      0.1,
+      "x+16_side+1_ax+12.1_stem",
+      "host[21]"
+    ],
+    "install": [
+      0.1,
+      "x+16_side+1_ax+12.1_stem",
+      "host[21]"
+    ],
+    "lift": [
+      0.1,
+      "x+16_side+1_ax+12.1_stem",
+      "host[21]"
+    ],
+    "lift_with_fold_angle_error": [
+      0.1,
+      "x+16_side+1_ax+12.1_stem",
+      "host[21]"
+    ],
+    "shift": [
+      0.1,
+      "x+16_side+1_ax+12.1_stem",
+      "host[21]"
+    ],
+    "shift_with_fold_angle_error": [
+      0.1353286,
+      "x+16_side+1_ax+12.1_vapor",
+      "lower-vapor-chamber"
+    ]
+  },
+  "host_and_power_reference_unchanged": true,
+  "host_sha256": "8ace5be16fb27d453f946b7a57aea85388e8177a0929ed5866a78d0c0538913c",
+  "hub_radius_mm": 0.185,
+  "illustrative_old_reference_not_manufacturing_tolerance_mm": 0.2732051,
+  "independent_jaw_records": {
+    "jaw+18_+1": {
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 2.27,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.91,
+        "nearest": "upper-E1S-socket-3",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.15,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "jaw+18_-1": {
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 1.22,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 1.2116518,
+        "nearest": "upper-E1S-socket-3",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.15,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "jaw-18_+1": {
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 2.27,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.91,
+        "nearest": "upper-E1S-socket-1",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.15,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "jaw-18_-1": {
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 1.22,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 1.2116518,
+        "nearest": "upper-E1S-socket-1",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.15,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      }
+    }
+  },
+  "inter_pivot_swept_box_clearance_lower_bound_mm": 0.5666054,
+  "outward_mm_after_swing": 0.225,
+  "pivot_abs_y_mm": 60.65,
+  "pivot_radius_mm": 0.105,
+  "power_reference_sha256": "14b00ae6eb03749a41f700686997902aa15fa7aece380ee018033f3219c8f5fe",
+  "station_bearing_area_mm2": {
+    "x+16_side+1": {
+      "isolation": 1.144,
+      "pcb": 1.144,
+      "vapor": 1.5488
+    },
+    "x+16_side-1": {
+      "isolation": 1.144,
+      "pcb": 1.144,
+      "vapor": 1.5488
+    },
+    "x-16_side+1": {
+      "isolation": 1.144,
+      "pcb": 1.144,
+      "vapor": 1.5488
+    },
+    "x-16_side-1": {
+      "isolation": 1.144,
+      "pcb": 1.144,
+      "vapor": 1.5488
+    }
+  },
+  "swing_deg": 90.0,
+  "tool_components": {
+    "x+16_side+1_ax+12.1_isolation": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side+1_ax+12.1_pcb": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side+1_ax+12.1_stem": {
+      "engaged": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side+1_ax+12.1_vapor": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.18,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.1353286,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side+1_ax+14.7_isolation": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side+1_ax+14.7_pcb": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side+1_ax+14.7_stem": {
+      "engaged": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side+1_ax+14.7_vapor": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.18,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.1353286,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side+1_ax+17.3_isolation": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side+1_ax+17.3_pcb": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side+1_ax+17.3_stem": {
+      "engaged": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side+1_ax+17.3_vapor": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.18,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.1353286,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side+1_ax+19.9_isolation": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side+1_ax+19.9_pcb": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side+1_ax+19.9_stem": {
+      "engaged": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side+1_ax+19.9_vapor": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.18,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.1353286,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side-1_ax+12.1_isolation": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side-1_ax+12.1_pcb": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side-1_ax+12.1_stem": {
+      "engaged": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side-1_ax+12.1_vapor": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.18,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.1353286,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side-1_ax+14.7_isolation": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side-1_ax+14.7_pcb": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side-1_ax+14.7_stem": {
+      "engaged": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side-1_ax+14.7_vapor": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.18,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.1353286,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side-1_ax+17.3_isolation": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side-1_ax+17.3_pcb": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side-1_ax+17.3_stem": {
+      "engaged": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side-1_ax+17.3_vapor": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.18,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.1353286,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side-1_ax+19.9_isolation": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side-1_ax+19.9_pcb": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side-1_ax+19.9_stem": {
+      "engaged": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x+16_side-1_ax+19.9_vapor": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.18,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.1353286,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side+1_ax-12.1_isolation": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side+1_ax-12.1_pcb": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side+1_ax-12.1_stem": {
+      "engaged": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side+1_ax-12.1_vapor": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.18,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.1353286,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side+1_ax-14.7_isolation": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side+1_ax-14.7_pcb": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side+1_ax-14.7_stem": {
+      "engaged": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side+1_ax-14.7_vapor": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.18,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.1353286,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side+1_ax-17.3_isolation": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side+1_ax-17.3_pcb": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side+1_ax-17.3_stem": {
+      "engaged": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side+1_ax-17.3_vapor": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.18,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.1353286,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side+1_ax-19.9_isolation": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side+1_ax-19.9_pcb": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side+1_ax-19.9_stem": {
+      "engaged": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side+1_ax-19.9_vapor": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.18,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.1353286,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side-1_ax-12.1_isolation": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side-1_ax-12.1_pcb": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side-1_ax-12.1_stem": {
+      "engaged": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side-1_ax-12.1_vapor": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.18,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.1353286,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side-1_ax-14.7_isolation": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side-1_ax-14.7_pcb": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side-1_ax-14.7_stem": {
+      "engaged": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side-1_ax-14.7_vapor": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.18,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.1353286,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side-1_ax-17.3_isolation": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side-1_ax-17.3_pcb": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side-1_ax-17.3_stem": {
+      "engaged": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side-1_ax-17.3_vapor": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.18,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.1353286,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side-1_ax-19.9_isolation": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side-1_ax-19.9_pcb": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.3421809,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side-1_ax-19.9_stem": {
+      "engaged": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.1,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "x-16_side-1_ax-19.9_vapor": {
+      "bearing_plane_overlap_during_fold": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "engaged": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "fold": {
+        "gap_mm": 0.63,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "install": {
+        "gap_mm": 0.665,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift": {
+        "gap_mm": 0.405,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "lift_with_fold_angle_error": {
+        "gap_mm": 0.3603286,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "shift": {
+        "gap_mm": 0.18,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "shift_with_fold_angle_error": {
+        "gap_mm": 0.1353286,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      }
+    }
+  },
+  "vertical_travel_mm": 31.0
+}
