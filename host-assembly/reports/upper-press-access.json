@@ -1,0 +1,118 @@
+{
+  "lid_removed": true,
+  "path_from_z_mm": 50.8,
+  "press_direction": "-Z",
+  "records": [
+    {
+      "family": "BK35",
+      "illustrative_7_by_11_local_2mm_overlap_mm3": {
+        "power1-flex": 0.210671,
+        "signal1-flex": 0.914617
+      },
+      "landing_top_z_mm": 27.55,
+      "lane": 1,
+      "nominal_pad_local_2mm_overlap_mm3": {},
+      "nominal_pad_to_open_top_overlap_mm3": {
+        "host[11]": 22.54363,
+        "host[14]": 118.3666
+      },
+      "pad_dimensions_xy_mm": [
+        2.2,
+        8.65
+      ]
+    },
+    {
+      "family": "BK35",
+      "illustrative_7_by_11_local_2mm_overlap_mm3": {
+        "power2-flex": 0.210671,
+        "signal2-flex": 0.914617
+      },
+      "landing_top_z_mm": 27.55,
+      "lane": 2,
+      "nominal_pad_local_2mm_overlap_mm3": {},
+      "nominal_pad_to_open_top_overlap_mm3": {
+        "host[12]": 22.54363,
+        "host[15]": 118.3666
+      },
+      "pad_dimensions_xy_mm": [
+        2.2,
+        8.65
+      ]
+    },
+    {
+      "family": "BK35",
+      "illustrative_7_by_11_local_2mm_overlap_mm3": {
+        "power3-flex": 0.210671,
+        "signal3-flex": 0.914617
+      },
+      "landing_top_z_mm": 27.55,
+      "lane": 3,
+      "nominal_pad_local_2mm_overlap_mm3": {},
+      "nominal_pad_to_open_top_overlap_mm3": {
+        "host[13]": 22.54363,
+        "host[16]": 118.3666
+      },
+      "pad_dimensions_xy_mm": [
+        2.2,
+        8.65
+      ]
+    },
+    {
+      "family": "BM25",
+      "illustrative_7_by_11_local_2mm_overlap_mm3": {
+        "power1-flex": 0.166742,
+        "signal1-flex": 0.010696
+      },
+      "landing_top_z_mm": 27.98,
+      "lane": 1,
+      "nominal_pad_local_2mm_overlap_mm3": {},
+      "nominal_pad_to_open_top_overlap_mm3": {
+        "host[11]": 14.367384,
+        "host[14]": 79.56624
+      },
+      "pad_dimensions_xy_mm": [
+        2.6,
+        4.92
+      ]
+    },
+    {
+      "family": "BM25",
+      "illustrative_7_by_11_local_2mm_overlap_mm3": {
+        "power2-flex": 0.166742,
+        "signal2-flex": 0.010696
+      },
+      "landing_top_z_mm": 27.98,
+      "lane": 2,
+      "nominal_pad_local_2mm_overlap_mm3": {},
+      "nominal_pad_to_open_top_overlap_mm3": {
+        "host[12]": 14.367384,
+        "host[15]": 79.56624
+      },
+      "pad_dimensions_xy_mm": [
+        2.6,
+        4.92
+      ]
+    },
+    {
+      "family": "BM25",
+      "illustrative_7_by_11_local_2mm_overlap_mm3": {
+        "power3-flex": 0.166742,
+        "signal3-flex": 0.010696
+      },
+      "landing_top_z_mm": 27.98,
+      "lane": 3,
+      "nominal_pad_local_2mm_overlap_mm3": {},
+      "nominal_pad_to_open_top_overlap_mm3": {
+        "host[13]": 14.367384,
+        "host[16]": 79.56624
+      },
+      "pad_dimensions_xy_mm": [
+        2.6,
+        4.92
+      ]
+    }
+  ],
+  "source_sha256": "8ace5be16fb27d453f946b7a57aea85388e8177a0929ed5866a78d0c0538913c",
+  "tool_or_mating_clearance_certified": false,
+  "upper_sockets_and_lower_ssds_in_place": true
+}

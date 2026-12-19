@@ -1,0 +1,102 @@
+{
+  "connector_real_engagement_travel_given": false,
+  "lower_ssd_unseat_in_negative_x_pose_checks": {
+    "11": {
+      "2.0": {
+        "flex_positive_mm3": {},
+        "shell_mm3": 0.260563
+      },
+      "3.2": {
+        "flex_positive_mm3": {},
+        "shell_mm3": 5.955412
+      },
+      "3.3": {
+        "flex_positive_mm3": {
+          "power1-flex": 0.21195
+        },
+        "shell_mm3": 6.896973
+      },
+      "3.35": {
+        "flex_positive_mm3": {
+          "power1-flex": 0.5652,
+          "signal1-flex": 0.38465
+        },
+        "shell_mm3": 7.406656
+      }
+    },
+    "12": {
+      "2.0": {
+        "flex_positive_mm3": {},
+        "shell_mm3": 0.0
+      },
+      "3.2": {
+        "flex_positive_mm3": {},
+        "shell_mm3": 0.0
+      },
+      "3.3": {
+        "flex_positive_mm3": {
+          "power2-flex": 0.21195
+        },
+        "shell_mm3": 0.0
+      },
+      "3.35": {
+        "flex_positive_mm3": {
+          "power2-flex": 0.5652,
+          "signal2-flex": 0.38465
+        },
+        "shell_mm3": 0.0
+      }
+    },
+    "13": {
+      "2.0": {
+        "flex_positive_mm3": {},
+        "shell_mm3": 0.260563
+      },
+      "3.2": {
+        "flex_positive_mm3": {},
+        "shell_mm3": 5.955412
+      },
+      "3.3": {
+        "flex_positive_mm3": {
+          "power3-flex": 0.21195
+        },
+        "shell_mm3": 6.896973
+      },
+      "3.35": {
+        "flex_positive_mm3": {
+          "power3-flex": 0.5652,
+          "signal3-flex": 0.38465
+        },
+        "shell_mm3": 7.406656
+      }
+    }
+  },
+  "sampled_poses_only": true,
+  "source_sha256": "8ace5be16fb27d453f946b7a57aea85388e8177a0929ed5866a78d0c0538913c",
+  "top_drop_fixed_upper_and_lower_storage": [
+    {
+      "above_seated_mm": 18.0,
+      "collision_mm3": 4.215,
+      "fixed_step_index": 14,
+      "moving": "signal1-flex"
+    },
+    {
+      "above_seated_mm": 18.0,
+      "collision_mm3": 2.68032,
+      "fixed_step_index": 14,
+      "moving": "power1-flex"
+    },
+    {
+      "above_seated_mm": 10.0,
+      "collision_mm3": 2.349,
+      "fixed_step_index": 11,
+      "moving": "signal1-flex"
+    },
+    {
+      "above_seated_mm": 18.0,
+      "collision_mm3": 11.418,
+      "fixed_step_index": 14,
+      "moving": "signal1-lower"
+    }
+  ]
+}

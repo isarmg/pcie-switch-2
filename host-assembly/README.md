@@ -29,3 +29,5 @@ python update_battery_holder_assembly.py --baseline-dir /path/to/4f7921b-hosts -
 只保留现行主机与制冷底座；内部工程代号保留以兼容已复算的生成和 KiCad 文件。**当前不是制造发布版**：整板布局和布线、精确厂商资料、线束/接口、热测及电气安全台架待完成。
 
 - [整块开孔支架与验配 STEP](BATTERY-CONTOUR-CRADLE.md)：不移动电芯，不使用电芯上下的空间。
+
+- [上排排线下装与主板端压合校验](UPPER-TOP-INSTALL.md) · [干涉实模 STEP](cad/fit-studies/storage-mini-upper-press-access.stp)
