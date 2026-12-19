@@ -148,10 +148,10 @@ def run(host,power):
             'manufacturing_released':False},tools,st
 
 
-def export(tool,st,path):
+def export(tool,st,path,centers=(-26,26)):
     asm=cq.Assembly(name='Storage Mini removable fixture envelopes - not manufacturing')
     physical={n:s for n,s in tool.items() if n.startswith('daughter')}
-    for x in (-26,26):
+    for x in centers:
         for side in (-1,1):
             prefix=f'edge{x:+d}_{side:+d}'
             pieces=[s for n,s in tool.items() if n.startswith(prefix)]

@@ -1,0 +1,1328 @@
+{
+  "absolute_retention_strength_and_final_fasteners_verified": false,
+  "candidates": {
+    "area_preserving": {
+      "bearing_proxy_matches_reference_all_twelve": true,
+      "components": {
+        "edge+16_+1_isolation-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.12,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.145,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_+1_lower-vc-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.54,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.145,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_+1_main-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.12,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.64,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "mainboard",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.145,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_+1_shank": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": null,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.145,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_-1_isolation-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.12,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.145,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_-1_lower-vc-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.54,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.145,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_-1_main-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.12,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.64,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "mainboard",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.145,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_-1_shank": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": null,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.145,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_+1_isolation-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.12,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.145,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_+1_lower-vc-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.54,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.145,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_+1_main-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.12,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.64,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "mainboard",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.145,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_+1_shank": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": null,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.145,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_-1_isolation-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.12,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.145,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_-1_lower-vc-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.54,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.145,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_-1_main-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.12,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.64,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "mainboard",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.145,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_-1_shank": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": null,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.145,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        }
+      },
+      "dimensions": {
+        "abs_x_center_mm": 16,
+        "half_width_x_mm": 7.0,
+        "low_tip_abs_y_mm": 59.42,
+        "outward_y_mm": 0.975,
+        "stem_inner_abs_y_mm": 60.28,
+        "stem_outer_abs_y_mm": 60.38,
+        "vc_tip_abs_y_mm": 60.14
+      },
+      "install_minimum": [
+        0.16,
+        "edge+16_+1_isolation-toe",
+        "host[21]"
+      ],
+      "positioned_minimum_excludes_own_bearing": [
+        0.03,
+        "edge+16_+1_shank",
+        "lower-vapor-chamber"
+      ],
+      "positive_overlap_witnesses": [],
+      "withdrawal_minimum": [
+        0.145,
+        "edge+16_+1_isolation-toe",
+        "shell"
+      ]
+    },
+    "narrower_toes": {
+      "bearing_proxy_matches_reference_all_twelve": false,
+      "components": {
+        "edge+16_+1_isolation-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 0.56,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_+1_lower-vc-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.54,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.165,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_+1_main-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 0.56,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.64,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "mainboard",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.165,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_+1_shank": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": null,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.165,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_-1_isolation-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 0.56,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_-1_lower-vc-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.54,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.165,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_-1_main-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 0.56,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.64,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "mainboard",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.165,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_-1_shank": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": null,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.165,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_+1_isolation-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 0.56,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_+1_lower-vc-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.54,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.165,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_+1_main-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 0.56,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.64,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "mainboard",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.165,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_+1_shank": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": null,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.165,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_-1_isolation-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 0.56,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_-1_lower-vc-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.54,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.165,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_-1_main-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.12,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 0.56,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.64,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "mainboard",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.165,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_-1_shank": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": null,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.165,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        }
+      },
+      "dimensions": {
+        "abs_x_center_mm": 16,
+        "half_width_x_mm": 7.0,
+        "low_tip_abs_y_mm": 59.46,
+        "outward_y_mm": 0.955,
+        "stem_inner_abs_y_mm": 60.28,
+        "stem_outer_abs_y_mm": 60.38,
+        "vc_tip_abs_y_mm": 60.14
+      },
+      "install_minimum": [
+        0.16,
+        "edge+16_+1_isolation-toe",
+        "host[21]"
+      ],
+      "positioned_minimum_excludes_own_bearing": [
+        0.03,
+        "edge+16_+1_shank",
+        "lower-vapor-chamber"
+      ],
+      "positive_overlap_witnesses": [],
+      "withdrawal_minimum": [
+        0.16,
+        "edge+16_+1_isolation-toe",
+        "host[21]"
+      ]
+    },
+    "thicker_stem": {
+      "bearing_proxy_matches_reference_all_twelve": true,
+      "components": {
+        "edge+16_+1_isolation-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.12,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.095,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_+1_lower-vc-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.02,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.54,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 1.02,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.095,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_+1_main-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.02,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.12,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.64,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "mainboard",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.095,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_+1_shank": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": null,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.095,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_-1_isolation-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.12,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.095,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_-1_lower-vc-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.02,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.54,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 1.02,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.095,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_-1_main-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.02,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.12,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.64,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "mainboard",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.095,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge+16_-1_shank": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": null,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.095,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_+1_isolation-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.12,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.095,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_+1_lower-vc-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.02,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.54,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 1.02,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.095,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_+1_main-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.02,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.12,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.64,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "mainboard",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.095,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_+1_shank": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": null,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.095,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_-1_isolation-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.12,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.095,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_-1_lower-vc-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.02,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.54,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 1.02,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.095,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_-1_main-toe": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 1.02,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": 1.12,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.64,
+            "nearest": "isolation-copper",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.0,
+            "nearest": "mainboard",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.095,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          }
+        },
+        "edge-16_-1_shank": {
+          "co_travel_down_vs_fixed": {
+            "gap_mm": 0.16,
+            "nearest": "host[21]",
+            "positive_overlap_mm3": {}
+          },
+          "nominal_bearing_area_mm2": null,
+          "nominal_grip_clearance_excludes_contact": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "release_sideways_vs_fixed_pack": {
+            "gap_mm": 0.03,
+            "nearest": "lower-vapor-chamber",
+            "positive_overlap_mm3": {}
+          },
+          "withdraw_up_vs_fixed_pack": {
+            "gap_mm": 0.095,
+            "nearest": "shell",
+            "positive_overlap_mm3": {}
+          }
+        }
+      },
+      "dimensions": {
+        "abs_x_center_mm": 16,
+        "half_width_x_mm": 7.0,
+        "low_tip_abs_y_mm": 59.42,
+        "outward_y_mm": 0.925,
+        "stem_inner_abs_y_mm": 60.28,
+        "stem_outer_abs_y_mm": 60.48,
+        "vc_tip_abs_y_mm": 60.14
+      },
+      "install_minimum": [
+        0.16,
+        "edge+16_+1_isolation-toe",
+        "host[21]"
+      ],
+      "positioned_minimum_excludes_own_bearing": [
+        0.03,
+        "edge+16_+1_shank",
+        "lower-vapor-chamber"
+      ],
+      "positive_overlap_witnesses": [],
+      "withdrawal_minimum": [
+        0.095,
+        "edge+16_+1_isolation-toe",
+        "lower-vapor-chamber"
+      ]
+    }
+  },
+  "chosen_envelope": "area_preserving",
+  "flat_section_symmetric_exit_gap_upper_bound_mm": 0.145,
+  "ideal_rigid_common_stem_zero_thickness_zero_engagement_upper_bound_mm": 0.25,
+  "jaw_records": {
+    "daughter+18_+1": {
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 2.27,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.91,
+        "nearest": "upper-E1S-socket-3",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.15,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "daughter+18_-1": {
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 1.22,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 1.2116518,
+        "nearest": "upper-E1S-socket-3",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.15,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "daughter-18_+1": {
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 2.27,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.91,
+        "nearest": "upper-E1S-socket-1",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.15,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "daughter-18_-1": {
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 1.22,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 1.2116518,
+        "nearest": "upper-E1S-socket-1",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.15,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      }
+    }
+  },
+  "old_example_reserve_reference_mm_not_purchase_tolerance": 0.2732051,
+  "power_reference_sha256": "14b00ae6eb03749a41f700686997902aa15fa7aece380ee018033f3219c8f5fe",
+  "same_y_stroke_error_witness_mm": {
+    "-0.16": {
+      "max_component_overlap_mm3": 0.42,
+      "minimum_gap_mm": 0.0,
+      "positive_overlap_count": 16
+    },
+    "-0.15": {
+      "max_component_overlap_mm3": 0.14,
+      "minimum_gap_mm": 0.0,
+      "positive_overlap_count": 16
+    },
+    "-0.1": {
+      "max_component_overlap_mm3": 0,
+      "minimum_gap_mm": 0.045,
+      "positive_overlap_count": 0
+    },
+    "0.1": {
+      "max_component_overlap_mm3": 0,
+      "minimum_gap_mm": 0.045,
+      "positive_overlap_count": 0
+    },
+    "0.15": {
+      "max_component_overlap_mm3": 1.9488,
+      "minimum_gap_mm": 0.0,
+      "positive_overlap_count": 16
+    },
+    "0.16": {
+      "max_component_overlap_mm3": 5.8464,
+      "minimum_gap_mm": 0.0,
+      "positive_overlap_count": 16
+    }
+  },
+  "source_host_sha256": "8ace5be16fb27d453f946b7a57aea85388e8177a0929ed5866a78d0c0538913c",
+  "unchanged_production_host": true
+}
