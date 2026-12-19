@@ -1,0 +1,66 @@
+{
+  "alternate_edge_sites_avoid_retainer": false,
+  "board_and_copper_outline_identical": true,
+  "board_holes_in_bottom_face": 0,
+  "comparison_allowance_mm": 0.273205081,
+  "continuous_closed_perimeter_witness": {
+    "inside_actual_retainer_mm3": 182.175665,
+    "offset_each_side_mm": 1.0,
+    "outside_actual_retainer_mm3": 0.0,
+    "volume_mm3": 182.175665,
+    "z_range_mm": [
+      22.6,
+      22.8
+    ]
+  },
+  "copper_edge_to_enclosing_retainer_outline_mm": 1.6,
+  "copper_underside_z_mm": 23.1,
+  "fixed_load_handoff_verified": false,
+  "host_sha256": "8ace5be16fb27d453f946b7a57aea85388e8177a0929ed5866a78d0c0538913c",
+  "host_solids": 50,
+  "host_step_modified": false,
+  "interior_window_distance_and_area": [
+    [
+      4.914982,
+      255.492119
+    ],
+    [
+      8.535027,
+      255.492119
+    ],
+    [
+      11.534724,
+      255.492119
+    ],
+    [
+      11.534724,
+      255.492119
+    ],
+    [
+      23.739954,
+      255.492119
+    ],
+    [
+      26.54967,
+      255.492119
+    ],
+    [
+      26.56,
+      255.492119
+    ],
+    [
+      26.56,
+      255.492119
+    ]
+  ],
+  "interior_window_nearest_edge_distance_mm": 4.914982,
+  "max_total_below_bearing_for_comparison_mm": 0.026794919,
+  "perimeter_headroom_mm": 0.3,
+  "released_for_manufacturing": false,
+  "retainer_internal_not_edge_window_count": 8,
+  "scope": "continuously obstructed conventional edge entry below retainer top; not all possible revised assembly architectures",
+  "solid_bottom_footprint_height_mm": 2.0,
+  "solid_bottom_footprint_missing_mm3": 0.0,
+  "upper_cell_retainer_surface_z_mm": 22.8,
+  "window_faces_touch_a_cell_at_z22_8_count": 8
+}
