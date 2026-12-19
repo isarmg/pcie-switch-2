@@ -1,0 +1,357 @@
+{
+  "adhesive_is_sensitivity_only": true,
+  "existing_route_solids": 25,
+  "host_count": 50,
+  "host_sha256": "8ace5be16fb27d453f946b7a57aea85388e8177a0929ed5866a78d0c0538913c",
+  "travel_mm": 31.0,
+  "variants": {
+    "glass-epoxy/0.00": {
+      "adhesive_mm": 0.0,
+      "installed_overlaps_mm3": {},
+      "minimum_shell_mm": 0.285417,
+      "stiffener_mm": 0.3,
+      "sweeps": {
+        "signal-1-lower-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-1-upper-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.285417,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-lower-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-upper-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.42,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-lower-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-upper-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.285417,
+          "witness_prism_overlap_mm3": {}
+        }
+      }
+    },
+    "glass-epoxy/0.02": {
+      "adhesive_mm": 0.02,
+      "installed_overlaps_mm3": {},
+      "minimum_shell_mm": 0.265441,
+      "stiffener_mm": 0.3,
+      "sweeps": {
+        "signal-1-lower-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-1-lower-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-1-upper-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-1-upper-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.265441,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-lower-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-lower-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-upper-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-upper-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.4,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-lower-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-lower-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-upper-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-upper-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.265441,
+          "witness_prism_overlap_mm3": {}
+        }
+      }
+    },
+    "glass-epoxy/0.05": {
+      "adhesive_mm": 0.05,
+      "installed_overlaps_mm3": {},
+      "minimum_shell_mm": 0.235476,
+      "stiffener_mm": 0.3,
+      "sweeps": {
+        "signal-1-lower-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-1-lower-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-1-upper-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.535121,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-1-upper-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.235476,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-lower-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-lower-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-upper-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-upper-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.37,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-lower-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-lower-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-upper-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.535121,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-upper-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.235476,
+          "witness_prism_overlap_mm3": {}
+        }
+      }
+    },
+    "stainless/0.00": {
+      "adhesive_mm": 0.0,
+      "installed_overlaps_mm3": {},
+      "minimum_shell_mm": 0.385299,
+      "stiffener_mm": 0.2,
+      "sweeps": {
+        "signal-1-lower-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-1-upper-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.385299,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-lower-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-upper-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.52,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-lower-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-upper-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.385299,
+          "witness_prism_overlap_mm3": {}
+        }
+      }
+    },
+    "stainless/0.02": {
+      "adhesive_mm": 0.02,
+      "installed_overlaps_mm3": {},
+      "minimum_shell_mm": 0.365323,
+      "stiffener_mm": 0.2,
+      "sweeps": {
+        "signal-1-lower-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-1-lower-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-1-upper-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-1-upper-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.365323,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-lower-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-lower-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-upper-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-upper-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.5,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-lower-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-lower-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-upper-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-upper-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.365323,
+          "witness_prism_overlap_mm3": {}
+        }
+      }
+    },
+    "stainless/0.05": {
+      "adhesive_mm": 0.05,
+      "installed_overlaps_mm3": {},
+      "minimum_shell_mm": 0.335358,
+      "stiffener_mm": 0.2,
+      "sweeps": {
+        "signal-1-lower-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-1-lower-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-1-upper-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.535121,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-1-upper-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.335358,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-lower-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-lower-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-upper-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-2-upper-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.47,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-lower-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-lower-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": null,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-upper-adhesive": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.535121,
+          "witness_prism_overlap_mm3": {}
+        },
+        "signal-3-upper-stiffener": {
+          "prism_count": 3,
+          "within_reserve_distance_mm": 0.335358,
+          "witness_prism_overlap_mm3": {}
+        }
+      }
+    }
+  }
+}

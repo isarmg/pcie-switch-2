@@ -1,0 +1,695 @@
+{
+  "complete_pack_independent_mechanical_load_path_verified": false,
+  "existing_reference_motion_clearance_allowance_mm": 0.273205,
+  "fixture_solids_are_component_envelopes_not_shop_drawings": true,
+  "host_sha256": "8ace5be16fb27d453f946b7a57aea85388e8177a0929ed5866a78d0c0538913c",
+  "lower_and_withdraw_z_mm": 31.0,
+  "manufacturing_released": false,
+  "outer_fingers_retract_y_mm": 0.93,
+  "positive_y_position_error_witness_at_plus26_mm_site": {
+    "0.0": {
+      "gap_mm": 0.0522832,
+      "nearest": "shell",
+      "positive_overlap_mm3": {}
+    },
+    "0.05": {
+      "gap_mm": 0.0022839,
+      "nearest": "shell",
+      "positive_overlap_mm3": {}
+    },
+    "0.1": {
+      "gap_mm": 0.0,
+      "nearest": "shell",
+      "positive_overlap_mm3": {
+        "shell": 11.392303
+      }
+    },
+    "0.15": {
+      "gap_mm": 0.0,
+      "nearest": "shell",
+      "positive_overlap_mm3": {
+        "shell": 25.3123031
+      }
+    }
+  },
+  "power_reference_sha256": "14b00ae6eb03749a41f700686997902aa15fa7aece380ee018033f3219c8f5fe",
+  "shell_out_without_six_drives_or_vcs_nominal_8mm_pad_approach": {
+    "power1-lower-back": {
+      "gap_mm": 0.32,
+      "nearest": "power1-flex",
+      "positive_overlap_mm3": {}
+    },
+    "power1-upper-back": {
+      "gap_mm": 0.32,
+      "nearest": "power1-flex",
+      "positive_overlap_mm3": {}
+    },
+    "power2-lower-back": {
+      "gap_mm": 0.32,
+      "nearest": "power2-flex",
+      "positive_overlap_mm3": {}
+    },
+    "power2-upper-back": {
+      "gap_mm": 0.32,
+      "nearest": "power2-flex",
+      "positive_overlap_mm3": {}
+    },
+    "power3-lower-back": {
+      "gap_mm": 0.32,
+      "nearest": "power3-flex",
+      "positive_overlap_mm3": {}
+    },
+    "power3-upper-back": {
+      "gap_mm": 0.32,
+      "nearest": "power3-flex",
+      "positive_overlap_mm3": {}
+    },
+    "signal1-lower-back": {
+      "gap_mm": 0.32,
+      "nearest": "signal1-flex",
+      "positive_overlap_mm3": {}
+    },
+    "signal1-upper-back": {
+      "gap_mm": 0.32,
+      "nearest": "signal1-flex",
+      "positive_overlap_mm3": {}
+    },
+    "signal2-lower-back": {
+      "gap_mm": 0.32,
+      "nearest": "signal2-flex",
+      "positive_overlap_mm3": {}
+    },
+    "signal2-upper-back": {
+      "gap_mm": 0.32,
+      "nearest": "signal2-flex",
+      "positive_overlap_mm3": {}
+    },
+    "signal3-lower-back": {
+      "gap_mm": 0.32,
+      "nearest": "signal3-flex",
+      "positive_overlap_mm3": {}
+    },
+    "signal3-upper-back": {
+      "gap_mm": 0.32,
+      "nearest": "signal3-flex",
+      "positive_overlap_mm3": {}
+    }
+  },
+  "signal_backing_sweep_vs_battery_and_shell": {
+    "0.22": {
+      "signal1-lower-back": {
+        "gap_mm": 3.2204527,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "signal1-upper-back": {
+        "gap_mm": 0.3736342,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "signal2-lower-back": {
+        "gap_mm": 3.35,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "signal2-upper-back": {
+        "gap_mm": 0.5,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "signal3-lower-back": {
+        "gap_mm": 3.2204527,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "signal3-upper-back": {
+        "gap_mm": 0.3736342,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "0.32": {
+      "signal1-lower-back": {
+        "gap_mm": 3.2204527,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "signal1-upper-back": {
+        "gap_mm": 0.2737415,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "signal2-lower-back": {
+        "gap_mm": 3.35,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "signal2-upper-back": {
+        "gap_mm": 0.4,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "signal3-lower-back": {
+        "gap_mm": 3.2204527,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "signal3-upper-back": {
+        "gap_mm": 0.2737415,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    }
+  },
+  "signal_stiffener_geometric_thickness_with_example_adhesive_mm": {
+    "0.22": {
+      "signal1-lower-back": {
+        "gap_mm": 0.15,
+        "nearest": "signal1-lower",
+        "positive_overlap_mm3": {}
+      },
+      "signal1-upper-back": {
+        "gap_mm": 0.15,
+        "nearest": "signal1-upper",
+        "positive_overlap_mm3": {}
+      },
+      "signal2-lower-back": {
+        "gap_mm": 0.15,
+        "nearest": "signal2-lower",
+        "positive_overlap_mm3": {}
+      },
+      "signal2-upper-back": {
+        "gap_mm": 0.15,
+        "nearest": "signal2-upper",
+        "positive_overlap_mm3": {}
+      },
+      "signal3-lower-back": {
+        "gap_mm": 0.15,
+        "nearest": "signal3-lower",
+        "positive_overlap_mm3": {}
+      },
+      "signal3-upper-back": {
+        "gap_mm": 0.15,
+        "nearest": "signal3-upper",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "0.32": {
+      "signal1-lower-back": {
+        "gap_mm": 0.15,
+        "nearest": "signal1-lower",
+        "positive_overlap_mm3": {}
+      },
+      "signal1-upper-back": {
+        "gap_mm": 0.15,
+        "nearest": "signal1-upper",
+        "positive_overlap_mm3": {}
+      },
+      "signal2-lower-back": {
+        "gap_mm": 0.15,
+        "nearest": "signal2-lower",
+        "positive_overlap_mm3": {}
+      },
+      "signal2-upper-back": {
+        "gap_mm": 0.15,
+        "nearest": "signal2-upper",
+        "positive_overlap_mm3": {}
+      },
+      "signal3-lower-back": {
+        "gap_mm": 0.15,
+        "nearest": "signal3-lower",
+        "positive_overlap_mm3": {}
+      },
+      "signal3-upper-back": {
+        "gap_mm": 0.15,
+        "nearest": "signal3-upper",
+        "positive_overlap_mm3": {}
+      }
+    }
+  },
+  "tool_component_records": {
+    "daughter+18_+1": {
+      "bearing_nominal_area_mm2": 3.12,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 2.27,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.91,
+        "nearest": "upper-E1S-socket-3",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.15,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "daughter+18_-1": {
+      "bearing_nominal_area_mm2": 3.12,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 1.22,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 1.2116518,
+        "nearest": "upper-E1S-socket-3",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.15,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "daughter-18_+1": {
+      "bearing_nominal_area_mm2": 3.12,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 2.27,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.91,
+        "nearest": "upper-E1S-socket-1",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.15,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "daughter-18_-1": {
+      "bearing_nominal_area_mm2": 3.12,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 1.22,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 1.2116518,
+        "nearest": "upper-E1S-socket-1",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.15,
+        "nearest": "upper-daughterboard",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "edge+26_+1_isolation-toe": {
+      "bearing_nominal_area_mm2": 1.0907713,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.0522832,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "edge+26_+1_lower-vc-toe": {
+      "bearing_nominal_area_mm2": 1.4907797,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 0.98227,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.98227,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.0522832,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "edge+26_+1_main-toe": {
+      "bearing_nominal_area_mm2": 1.0907713,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 0.98227,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.0522832,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "edge+26_+1_shank": {
+      "bearing_nominal_area_mm2": null,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.05,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.05,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.0522832,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "edge+26_-1_isolation-toe": {
+      "bearing_nominal_area_mm2": 1.0907713,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.0522832,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "edge+26_-1_lower-vc-toe": {
+      "bearing_nominal_area_mm2": 1.4907797,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 0.98227,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.98227,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.0522832,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "edge+26_-1_main-toe": {
+      "bearing_nominal_area_mm2": 1.0907713,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 0.98227,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.0522832,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "edge+26_-1_shank": {
+      "bearing_nominal_area_mm2": null,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.05,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.05,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.0522832,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "edge-26_+1_isolation-toe": {
+      "bearing_nominal_area_mm2": 1.0907713,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.0522832,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "edge-26_+1_lower-vc-toe": {
+      "bearing_nominal_area_mm2": 1.4907797,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 0.98227,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.98227,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.0522832,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "edge-26_+1_main-toe": {
+      "bearing_nominal_area_mm2": 1.0907713,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 0.98227,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.0522832,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "edge-26_+1_shank": {
+      "bearing_nominal_area_mm2": null,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.05,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.05,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.0522832,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "edge-26_-1_isolation-toe": {
+      "bearing_nominal_area_mm2": 1.0907713,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.0522832,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "edge-26_-1_lower-vc-toe": {
+      "bearing_nominal_area_mm2": 1.4907797,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 0.98227,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.98227,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.0522832,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "edge-26_-1_main-toe": {
+      "bearing_nominal_area_mm2": 1.0907713,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 0.98227,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.64,
+        "nearest": "isolation-copper",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.0,
+        "nearest": "mainboard",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.0522832,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    },
+    "edge-26_-1_shank": {
+      "bearing_nominal_area_mm2": null,
+      "co_travel_down_vs_fixed": {
+        "gap_mm": 0.16,
+        "nearest": "host[21]",
+        "positive_overlap_mm3": {}
+      },
+      "nominal_grip_clearance_excludes_contact": {
+        "gap_mm": 0.05,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "release_sideways_vs_fixed_pack": {
+        "gap_mm": 0.05,
+        "nearest": "lower-vapor-chamber",
+        "positive_overlap_mm3": {}
+      },
+      "withdraw_up_vs_fixed_pack": {
+        "gap_mm": 0.0522832,
+        "nearest": "shell",
+        "positive_overlap_mm3": {}
+      }
+    }
+  },
+  "tool_extraction_after_fixture_removal_host_supported_by_fasteners_verified": false,
+  "tool_trajectory_positive_hits": [],
+  "upper_jaw_retract_x_mm": 0.15
+}

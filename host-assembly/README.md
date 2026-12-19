@@ -31,3 +31,6 @@ python update_battery_holder_assembly.py --baseline-dir /path/to/4f7921b-hosts -
 - [整块开孔支架与验配 STEP](BATTERY-CONTOUR-CRADLE.md)：不移动电芯，不使用电芯上下的空间。
 
 - [上排排线下装与主板端压合校验](UPPER-TOP-INSTALL.md) · [干涉实模 STEP](cad/fit-studies/storage-mini-upper-press-access.stp)
+
+- [可撤工装拟合与装入/退场](REMOVABLE-TOP-FIXTURE.md) · [独立工装拟合件 STEP](cad/fit-studies/storage-mini-top-fixture-envelopes.stp)
+- [BK35 补强选型与胶层敏感性](UPPER-SIGNAL-STIFFENER-GATE.md) · [复算结果](reports/upper-signal-stiffener-gate.json)
